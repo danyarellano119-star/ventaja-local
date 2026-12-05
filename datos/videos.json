@@ -26,6 +26,24 @@
 },
 {
 "c": "CazéTV",
+"f": "2026-12-05",
+"id": "4ZFGs5WKFuA",
+"t": "(SOM AMBIENTE): JUDÔ | GRAND SLAM DE TÓQUIO 2026 | 1º DIA"
+},
+{
+"c": "CazéTV",
+"f": "2026-12-05",
+"id": "HVVcRH53C9k",
+"t": "(SOM AMBIENTE): TÊNIS DE MESA | COREIA X JAPÃO | COPA DO MUNDO POR EQUIPES MISTAS | SEMI"
+},
+{
+"c": "CazéTV",
+"f": "2026-12-05",
+"id": "zoSDq3mSC7U",
+"t": "REPRISE: PALMEIRAS X BOTAFOGO | COPA DO MUNDO DE CLUBES FIFA 2025"
+},
+{
+"c": "CazéTV",
 "f": "2026-12-04",
 "id": "IpcChafsS6A",
 "t": "TÊNIS DE MESA (SOM AMBIENTE): COPA DO MUNDO POR EQUIPES MISTAS | CHENGDU 2026"
@@ -71,12 +89,6 @@
 "f": "2026-12-04",
 "id": "qlV3HENK8vg",
 "t": "AO VIVO (SOM AMBIENTE): JUDÔ | GRAND SLAM DE TÓQUIO 2026 | 2º DIA"
-},
-{
-"c": "CazéTV",
-"f": "2026-12-04",
-"id": "4ZFGs5WKFuA",
-"t": "AO VIVO (SOM AMBIENTE): JUDÔ | GRAND SLAM DE TÓQUIO 2026 | 1º DIA"
 },
 {
 "c": "CazéTV",
@@ -131,12 +143,6 @@
 "f": "2026-12-04",
 "id": "WS5Giw3uqX8",
 "t": "AO VIVO (SOM AMBIENTE): TÊNIS DE MESA | CHINA X ALEMANHA | COPA DO MUNDO POR EQUIPES MISTAS | SEMI"
-},
-{
-"c": "CazéTV",
-"f": "2026-12-04",
-"id": "HVVcRH53C9k",
-"t": "AO VIVO (SOM AMBIENTE): TÊNIS DE MESA | COREIA X JAPÃO | COPA DO MUNDO POR EQUIPES MISTAS | SEMI"
 },
 {
 "c": "CazéTV",
@@ -5393,12 +5399,6 @@
 "f": "2026-10-18",
 "id": "GDnYKayCOOU",
 "t": "MELHORES MOMENTOS: MILAN 3 X 2 ATALANTA | SERIE A 26/27 | 7ª RODADA"
-},
-{
-"c": "CazéTV",
-"f": "2026-10-18",
-"id": "mtYByvnZFUk",
-"t": "MELHORES MOMENTOS: MÁLAGA 2 X 5 REAL SOCIEDAD | LALIGA 26/27 | 9ª RODADA"
 }
 ],
 "bundesliga": [
@@ -10910,6 +10910,30 @@
 "eredivisie": [
 {
 "c": "ESPN NL",
+"f": "2026-12-05",
+"id": "Zsd4EE5ftds",
+"t": "Doelpunt 9️⃣8️⃣8️⃣ voor Cristiano Ronaldo ✨👀"
+},
+{
+"c": "ESPN NL",
+"f": "2026-12-05",
+"id": "PENFflJ9BYM",
+"t": "Tijjani Reijnders denkt een assist te geven... 🫣🚀"
+},
+{
+"c": "ESPN NL",
+"f": "2026-12-05",
+"id": "nU0bA_As9wE",
+"t": "Peer Koopmeiners straalt bij het zien van zijn doelpunt in de bekerfinale ❤️🏆"
+},
+{
+"c": "ESPN NL",
+"f": "2026-12-05",
+"id": "zV0jPYCxVAo",
+"t": "🔍 Peer Koopmeiners vertrouwt op INZICHT en DROOMT van Italië en Arsenal 💭🇮🇹🏴󠁧󠁢󠁥󠁮󠁧󠁿 | Spelinzicht"
+},
+{
+"c": "ESPN NL",
 "f": "2026-12-04",
 "id": "Defi4z4C2qY",
 "t": "✨ Het ALLERBESTE van 𝐈𝐋𝐘𝐄𝐒 𝐇𝐀𝐌𝐀𝐂𝐇𝐄 🪄💫"
@@ -16283,33 +16307,15 @@
 "f": "2026-10-17",
 "id": "ao25BUeFa8U",
 "t": "Het Kasteel viert 110 jaar historie 🥳🏰"
-},
-{
-"c": "ESPN NL",
-"f": "2026-10-16",
-"id": "KOtLaxVho7I",
-"t": "🫣 Dweilen met de kraan open voor AJAX: \"HEMELTERGEND SLECHT\" | Voetbalpraat"
-},
-{
-"c": "ESPN NL",
-"f": "2026-10-16",
-"id": "dkXHAo_ymII",
-"t": "De terugkeer van Sami Ouaissa lijkt aanstaande 🔙👀"
-},
-{
-"c": "ESPN NL",
-"f": "2026-10-16",
-"id": "BjdKItMJyeY",
-"t": "Toen BAS KUIPERS moest OPTREDEN als HOOFDTRAINER 😅"
-},
-{
-"c": "ESPN NL",
-"f": "2026-10-16",
-"id": "QLVicgGuVjI",
-"t": "Precies 1️⃣5️⃣ jaar geleden: Chanturia 🆚 Conboy 🟥🟥"
 }
 ],
 "laliga": [
+{
+"c": "LALIGA EA SPORTS",
+"f": "2026-12-05",
+"id": "AJfumBN3-lQ",
+"t": "5 Golazos del Atleti 🔥⚽"
+},
 {
 "c": "LALIGA EA SPORTS",
 "f": "2026-12-04",
@@ -21703,15 +21709,21 @@
 "f": "2026-09-21",
 "id": "7VRdxpA7aXc",
 "t": "Un golpeo para recordar 💥"
-},
-{
-"c": "LALIGA EA SPORTS",
-"f": "2026-09-21",
-"id": "rWB9ZROTMsw",
-"t": "Este sombrero de YEREMAY..."
 }
 ],
 "ligue1": [
+{
+"c": "Ligue 1",
+"f": "2026-12-05",
+"id": "2jQ71G5q7Aw",
+"t": "Thauvin's hattrick against Amiens🇫🇷🤯 #football #ligue1 #sports #foot #soccer #footballshorts #shorts"
+},
+{
+"c": "Ligue 1",
+"f": "2026-12-05",
+"id": "l88TEIyMqEo",
+"t": "BANGERS only 😮‍💨  #football #ligue1 #psg #foot #sports #soccer #footballshorts #shorts #goals"
+},
 {
 "c": "Ligue 1",
 "f": "2026-12-04",
@@ -25448,6 +25460,12 @@
 "premier": [
 {
 "c": "Premier League",
+"f": "2026-12-05",
+"id": "vKm7qbAx2gk",
+"t": "FPL Deadline Countdown | Last-Minute Advice | GW14"
+},
+{
+"c": "Premier League",
 "f": "2026-12-04",
 "id": "_ySYnsbuXtE",
 "t": "EVERY Goal from Matchweek 13 | 2026/27 Premier League Highlights"
@@ -25481,12 +25499,6 @@
 "f": "2026-12-04",
 "id": "6iLZgM0mu2Q",
 "t": "Cesc Fabregas Reacts To His BEST Premier League Moments! | Hall of Fame 2026"
-},
-{
-"c": "Premier League",
-"f": "2026-12-04",
-"id": "vKm7qbAx2gk",
-"t": "FPL Deadline Countdown | Last-Minute Advice | GW14"
 },
 {
 "c": "Premier League",
@@ -27931,6 +27943,18 @@
 "f": "2026-12-05",
 "id": "znUn4DYtdWA",
 "t": "Pobega Gela La Roma | BOLOGNA-ROMA | HIGHLIGHTS | SERIE A ENILIVE 2026/27"
+},
+{
+"c": "Serie A",
+"f": "2026-12-05",
+"id": "vgVuocWYoJk",
+"t": "⚽🔊🏟️ #BolognaRoma #SerieAEnilive"
+},
+{
+"c": "Serie A",
+"f": "2026-12-05",
+"id": "5tp8lHjT0Z8",
+"t": "Skorupski won the mind game 🧠🧤 #BolognaRoma #SerieAEnilive"
 },
 {
 "c": "Serie A",
