@@ -14858,6 +14858,25 @@
 "pv": 0.4928,
 "v": "Sparta Rotterdam"
 },
+"eredivisie|2027-02-20|ajax|go ahead eagles": {
+"btts": 0.6363,
+"clave_l": "AFC Ajax",
+"clave_liga": "eredivisie",
+"clave_v": "Go Ahead Eagles",
+"fecha": "2027-02-20",
+"l": "Ajax",
+"liga": "Eredivisie",
+"marcador": "2-1",
+"o15": 0.8683,
+"o25": 0.6702,
+"o35": 0.4529,
+"p_marcador": 0.0964,
+"pe": 0.2154,
+"pl": 0.5981,
+"publicado": "2026-12-05T01:54Z",
+"pv": 0.1865,
+"v": "Go Ahead Eagles"
+},
 "eredivisie|2027-02-20|heerenveen|willem ii tilburg": {
 "btts": 0.5094,
 "clave_l": "SC Heerenveen",
