@@ -40,7 +40,7 @@
 "c": "CazéTV",
 "f": "2026-12-06",
 "id": "6lDcpVY8a_8",
-"t": "AO VIVO (SOM AMBIENTE): TÊNIS DE MESA | ALEMANHA X COREIA | EQUIPES MISTAS | DISPUTA DE BRONZE"
+"t": "TÊNIS DE MESA: (SOM AMBIENTE): ALEMANHA X COREIA | EQUIPES MISTAS | DISPUTA DE BRONZE"
 },
 {
 "c": "CazéTV",
@@ -53,6 +53,12 @@
 "f": "2026-12-06",
 "id": "7nSGu1bDqKQ",
 "t": "ROGER FEDERER X JOÃO FONSECA | ENCONTRO DE GERAÇÕES"
+},
+{
+"c": "CazéTV",
+"f": "2026-12-06",
+"id": "qlV3HENK8vg",
+"t": "JUDÔ (SOM AMBIENTE): GRAND SLAM DE TÓQUIO 2026 | 2º DIA"
 },
 {
 "c": "CazéTV",
@@ -221,12 +227,6 @@
 "f": "2026-12-04",
 "id": "e5vrPfUyEvs",
 "t": "O CRESCIMENTO DE LAMINE YAMAL! DE CRIANÇA A ÍDOLO DO BARCELONA"
-},
-{
-"c": "CazéTV",
-"f": "2026-12-04",
-"id": "qlV3HENK8vg",
-"t": "AO VIVO (SOM AMBIENTE): JUDÔ | GRAND SLAM DE TÓQUIO 2026 | 2º DIA"
 },
 {
 "c": "CazéTV",
@@ -10994,6 +10994,18 @@
 "eredivisie": [
 {
 "c": "ESPN NL",
+"f": "2026-12-06",
+"id": "PFByrAoMv_M",
+"t": "De Friese derby is een garantie voor 𝙧𝙖𝙯𝙚𝙣𝙙𝙨𝙣𝙚𝙡𝙡𝙚 goals 👀🥵"
+},
+{
+"c": "ESPN NL",
+"f": "2026-12-06",
+"id": "IIDajxLgYmU",
+"t": "Shaqueel van Persie 😱🚲"
+},
+{
+"c": "ESPN NL",
 "f": "2026-12-05",
 "id": "Zsd4EE5ftds",
 "t": "Doelpunt 9️⃣8️⃣8️⃣ voor Cristiano Ronaldo ✨👀"
@@ -16379,21 +16391,15 @@
 "f": "2026-10-18",
 "id": "zm2fU9LEPF8",
 "t": "KENNETH PEREZ ZIET ZWAKTE BIJ PSV🧐 \"Dat vind ik problematisch\""
-},
-{
-"c": "ESPN NL",
-"f": "2026-10-17",
-"id": "rLDmep6O7jk",
-"t": "ADO Den Haag 🆚 PSV in 2015: “Hansen met de hak”😱💥"
-},
-{
-"c": "ESPN NL",
-"f": "2026-10-17",
-"id": "78HAadr7myE",
-"t": "Geen zomertransfer voor Youri Baas, maar 'gewoon' basisspeler bij Ajax 🛫❌"
 }
 ],
 "laliga": [
+{
+"c": "LALIGA EA SPORTS",
+"f": "2026-12-06",
+"id": "BZ_qolwssmQ",
+"t": "Head in the Game!"
+},
 {
 "c": "LALIGA EA SPORTS",
 "f": "2026-12-05",
@@ -21787,15 +21793,21 @@
 "f": "2026-09-25",
 "id": "W87QFhGt75w",
 "t": "Kang-In Lee 🌟"
-},
-{
-"c": "LALIGA EA SPORTS",
-"f": "2026-09-24",
-"id": "rlZhhMeDL-w",
-"t": "El Atleti se lleva el Derbi, Raphinha firma un hat-trick y Celta golea | JORNADA DE TRES"
 }
 ],
 "ligue1": [
+{
+"c": "Ligue 1",
+"f": "2026-12-06",
+"id": "j5lD00qbYs8",
+"t": "Under control 🧘 #ligue1mcdonalds #ligue1 #football #sports #foot #soccer #footballshorts #shorts"
+},
+{
+"c": "Ligue 1",
+"f": "2026-12-06",
+"id": "ZDW63blZ5yo",
+"t": "Mara-Dønnum? 😳🇳🇴 #football #ligue1 #psg #sports #foot #soccer #footballshorts #ligue1mcdonalds"
+},
 {
 "c": "Ligue 1",
 "f": "2026-12-05",
@@ -25562,6 +25574,12 @@
 "premier": [
 {
 "c": "Premier League",
+"f": "2026-12-06",
+"id": "ZL0U4X2AMjs",
+"t": "Unai Emery Is The Aura King 😎"
+},
+{
+"c": "Premier League",
 "f": "2026-12-05",
 "id": "vKm7qbAx2gk",
 "t": "FPL Deadline Countdown | Last-Minute Advice | GW14"
@@ -25600,7 +25618,7 @@
 "c": "Premier League",
 "f": "2026-12-04",
 "id": "nro0-3h11KI",
-"t": "'THEY HAD EVERYTHING!' 😮‍💨 Van der Vaart, Okocha & Gilberto Silva Pick Their All-Time PL Squad"
+"t": "Premier League Legends Pick Their All-Time PL Squad 😮‍💨"
 },
 {
 "c": "Premier League",
@@ -28063,6 +28081,12 @@
 "f": "2026-12-06",
 "id": "0iYuwH_iccY",
 "t": "Lecce Corsaro al Diego Maradona | NAPOLI-LECCE | HIGHLIGHTS | SERIE A ENILIVE 2026/27"
+},
+{
+"c": "Serie A",
+"f": "2026-12-06",
+"id": "HNBPDDGvGsE",
+"t": "The MADDEST game you'll see all year 🤯"
 },
 {
 "c": "Serie A",
