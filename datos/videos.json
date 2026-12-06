@@ -2,6 +2,60 @@
 "brasileirao": [
 {
 "c": "CazéTV",
+"f": "2026-12-06",
+"id": "_7rJUWuXuQc",
+"t": "ROGER FEDERER NO BRASIL PARA O DUELO CONTRA JOÃO FONSECA | QUADRA ABERTA"
+},
+{
+"c": "CazéTV",
+"f": "2026-12-06",
+"id": "nR43IXxGxww",
+"t": "COPA DO BRASIL EM DECISÃO E O SUPER BARCELONA ENTRA EM CAMPO! | SEIS EM UM"
+},
+{
+"c": "CazéTV",
+"f": "2026-12-06",
+"id": "jMBsT7vt__Y",
+"t": "MELHORES MOMENTOS:  FLUMINENSE 2 (7) X (6) 2 CORINTHIANS | COPINHA F 2026 | QUARTAS DE FINAL"
+},
+{
+"c": "CazéTV",
+"f": "2026-12-06",
+"id": "nGoLtf_cRRE",
+"t": "REPRISE: INTER MIAMI X PALMEIRAS | COPA DO MUNDO DE CLUBES FIFA 2025 | FASE DE GRUPOS"
+},
+{
+"c": "CazéTV",
+"f": "2026-12-06",
+"id": "nWXy43SXpVs",
+"t": "JOGO COMPLETO: BARCELONA X CELTA | LALIGA 26/27 | 15ª RODADA"
+},
+{
+"c": "CazéTV",
+"f": "2026-12-06",
+"id": "w_aW6jWAqVc",
+"t": "AO VIVO (SOM AMBIENTE): TÊNIS DE MESA | CHINA X JAPÃO | COPA DO MUNDO POR EQUIPES MISTAS | FINAL"
+},
+{
+"c": "CazéTV",
+"f": "2026-12-06",
+"id": "6lDcpVY8a_8",
+"t": "AO VIVO (SOM AMBIENTE): TÊNIS DE MESA | ALEMANHA X COREIA | EQUIPES MISTAS | DISPUTA DE BRONZE"
+},
+{
+"c": "CazéTV",
+"f": "2026-12-06",
+"id": "4cCpLfh_QJ4",
+"t": "JOGO COMPLETO: FLUMINENSE X CORINTHIANS | COPINHA F 2026 | QUARTAS DE FINAL"
+},
+{
+"c": "CazéTV",
+"f": "2026-12-06",
+"id": "7nSGu1bDqKQ",
+"t": "ROGER FEDERER X JOÃO FONSECA | ENCONTRO DE GERAÇÕES"
+},
+{
+"c": "CazéTV",
 "f": "2026-12-05",
 "id": "vCszEE7rxhA",
 "t": "JOGO COMPLETO: TOULOUSE X PARIS SAINT-GERMAIN | LIGUE 1 26/27 | 13ª RODADA"
@@ -104,15 +158,45 @@
 },
 {
 "c": "CazéTV",
-"f": "2026-12-04",
-"id": "IpcChafsS6A",
-"t": "TÊNIS DE MESA (SOM AMBIENTE): COPA DO MUNDO POR EQUIPES MISTAS | CHENGDU 2026"
+"f": "2026-12-05",
+"id": "q6FZ19e3U6w",
+"t": "COMPACTO: BARCELONA 4 X 1 CELTA DE VIGO | LALIGA 26/27 | 15ª RODADA"
+},
+{
+"c": "CazéTV",
+"f": "2026-12-05",
+"id": "1fYhqlkf7oo",
+"t": "MELHORES MOMENTOS: BARCELONA 4 X 1 CELTA DE VIGO | LALIGA 26/27 | 15ª RODADA"
+},
+{
+"c": "CazéTV",
+"f": "2026-12-05",
+"id": "VUo6WrlHcJI",
+"t": "GOOOOOOOL DO CELTA DE VIGO! TIME DIMINUI CONTRA O BARCELONA!"
+},
+{
+"c": "CazéTV",
+"f": "2026-12-05",
+"id": "55fFJ1uv2RU",
+"t": "MELHORES MOMENTOS: MÔNACO 2 X 1 ANGERS | LIGUE 1 26/27 | 13ª RODADA"
+},
+{
+"c": "CazéTV",
+"f": "2026-12-05",
+"id": "531OYBzUQVU",
+"t": "GOOOOOOOL DO BARCELONA! RAPHINHA CHEGA AOS 100 GOLS PELO CLUBE!"
+},
+{
+"c": "CazéTV",
+"f": "2026-12-05",
+"id": "sFmE5bWIjvw",
+"t": "AO VIVO (SOM AMBIENTE): STRASBOURG X FC LORIENT | LIGUE 1 26/27 | 13ª RODADA"
 },
 {
 "c": "CazéTV",
 "f": "2026-12-04",
-"id": "_7rJUWuXuQc",
-"t": "ROGER FEDERER NO BRASIL PARA O DUELO CONTRA JOÃO FONSECA | QUADRA ABERTA"
+"id": "IpcChafsS6A",
+"t": "TÊNIS DE MESA (SOM AMBIENTE): COPA DO MUNDO POR EQUIPES MISTAS | CHENGDU 2026"
 },
 {
 "c": "CazéTV",
@@ -131,12 +215,6 @@
 "f": "2026-12-04",
 "id": "z9iSIFnOCs8",
 "t": "FALTAM 12 GOLS PARA OS 1000 ⏳RESPEITEM CRISTIANO RONALDO! 🐐🇵🇹"
-},
-{
-"c": "CazéTV",
-"f": "2026-12-04",
-"id": "nR43IXxGxww",
-"t": "AO VIVO: COPA DO BRASIL EM DECISÃO E O SUPER BARCELONA ENTRA EM CAMPO! | SEIS EM UM"
 },
 {
 "c": "CazéTV",
@@ -5321,84 +5399,6 @@
 "f": "2026-10-19",
 "id": "wzRsIOapcAQ",
 "t": "MELHROES MOMENTOS: CRUZEIRO 3 X 0 BOLIVAR | LIBERTADORES FEMININA 2026 | 2ª RODADA"
-},
-{
-"c": "CazéTV",
-"f": "2026-10-19",
-"id": "4njHiU2a5YU",
-"t": "MELHORES MOMENTOS: PODPAH FUNKBOL 10 X 3 NYVELADOS | KINGS CUP BRASIL 2026 | 1ª RODADA"
-},
-{
-"c": "CazéTV",
-"f": "2026-10-19",
-"id": "rQnCIMhHpNc",
-"t": "JOGO COMPLETO: GETAFE X RAYO VALLECANO | LALIGA 26/27 | 9ª RODADA"
-},
-{
-"c": "CazéTV",
-"f": "2026-10-19",
-"id": "MFvaNwDjMcU",
-"t": "MELHORES MOMENTOS: GETAFE 1 X 1 RAYO VALLECANO | LALIGA 26/27 | 9ª RODADA"
-},
-{
-"c": "CazéTV",
-"f": "2026-10-19",
-"id": "xt5Mc1Vw6E4",
-"t": "MELHORES MOMENTOS: ESTADOS UNIDOS 17 X 0 SAMOA | COPA DO MUNDO FEMININA SUB-17 FIFA 2026 | 1ª RODADA"
-},
-{
-"c": "CazéTV",
-"f": "2026-10-19",
-"id": "Oyxo7SvPluw",
-"t": "AO VIVO: GINÁSTICA ARTÍSTICA | TIME BRASIL NA FINAL FEMININA INDIVIDUAL DO MUNDIAL | 4º DIA"
-},
-{
-"c": "CazéTV",
-"f": "2026-10-19",
-"id": "yytK9-ZjCsc",
-"t": "AO VIVO: GINÁSTICA ARTÍSTICA | FINAL MASCULINA INDIVIDUAL DO MUNDIAL DA HOLANDA | 3º DIA"
-},
-{
-"c": "CazéTV",
-"f": "2026-10-19",
-"id": "Cw4xcF7l_zE",
-"t": "MELHORES MOMENTOS: FLUXO 3 (3) X 3 (2) FURIA | KINGS CUP BRASIL 2026 | 1ª RODADA"
-},
-{
-"c": "CazéTV",
-"f": "2026-10-19",
-"id": "5JY9AzhnjeM",
-"t": "PROGRAMA COMPLETO: CORINTHIANS ENCARA O VITÓRIA EM JOGO DECISIVO AINDA SEM SEEDORF | GERAL CAZÉTV"
-},
-{
-"c": "CazéTV",
-"f": "2026-10-19",
-"id": "WeDDTWO_Meo",
-"t": "TODOS OS LANCES DE MBAPPÉ CONTRA O BARCELONA"
-},
-{
-"c": "CazéTV",
-"f": "2026-10-18",
-"id": "iOq8Z6k0g8I",
-"t": "MELHORES MOMENTOS: THIAGO WILD 2 X 1 FRANCISCO COMESAÑA | ATP CHALLENGER DA BOLÍVIA | SEMIFINAL"
-},
-{
-"c": "CazéTV",
-"f": "2026-10-18",
-"id": "Dj0eqJB30kk",
-"t": "PEDRI X BELLINGHAM: DUELO DE MEIO-CAMPISTAS"
-},
-{
-"c": "CazéTV",
-"f": "2026-10-18",
-"id": "Zw6PS9iDgBk",
-"t": "BOTAFOGO VENCE A CHAPE COM GOL DE TIQUINHO E TITE VENCE A SUA 1ª | RODA DE BOBO"
-},
-{
-"c": "CazéTV",
-"f": "2026-10-18",
-"id": "sqVKVSbJs5w",
-"t": "TÊNIS: THIAGO WILD X FRANCISCO COMESANA | ATP CHALLENGER SANTA CRUZ 2 | SEMIFINAL"
 }
 ],
 "bundesliga": [
@@ -5467,6 +5467,42 @@
 "f": "2026-12-05",
 "id": "SO-qSDrHaXA",
 "t": "Drop your guesses in the comments! 👉🧐"
+},
+{
+"c": "Bundesliga",
+"f": "2026-12-05",
+"id": "4fSLLXCBpjU",
+"t": "Hannover 96 vs. Hertha BSC | Matchday 14 - Bundesliga 2 2026/27"
+},
+{
+"c": "Bundesliga",
+"f": "2026-12-05",
+"id": "d5sSQsPWED0",
+"t": "Eintracht Frankfurt vs. SV Werder Bremen | Matchday 12 - Bundesliga 2026/27"
+},
+{
+"c": "Bundesliga",
+"f": "2026-12-05",
+"id": "mMR4ZGL4e4I",
+"t": "GOALKEEPER Scores Equalizer! 😳💥"
+},
+{
+"c": "Bundesliga",
+"f": "2026-12-05",
+"id": "4NyldUiA41U",
+"t": "KEEPER SCORES In LAST Minute! | HANNOVER 96 - HERTHA BSC | Highlights | Matchday 14 – Bundesliga 2"
+},
+{
+"c": "Bundesliga",
+"f": "2026-12-05",
+"id": "aqYy8_uYU6A",
+"t": "POV: You score the first goal of the game but don't get rewarded in the end 🥲"
+},
+{
+"c": "Bundesliga",
+"f": "2026-12-05",
+"id": "YZradnSYexs",
+"t": "Comeback! Another WIN! | EINTRACHT FRANKFURT - WERDER BREMEN | Highlights | Matchday 12 – Bundesliga"
 },
 {
 "c": "Bundesliga",
@@ -5551,18 +5587,6 @@
 "f": "2026-11-30",
 "id": "hdvRPi4zRJE",
 "t": "LIVE 🔴 VfL Wolfsburg vs. 1. FC Magdeburg | Matchday 14 - Bundesliga 2 2026/27"
-},
-{
-"c": "Bundesliga",
-"f": "2026-11-30",
-"id": "4fSLLXCBpjU",
-"t": "LIVE 🔴 Hannover 96 vs. Hertha BSC | Matchday 14 - Bundesliga 2 2026/27"
-},
-{
-"c": "Bundesliga",
-"f": "2026-11-30",
-"id": "d5sSQsPWED0",
-"t": "LIVE 🔴 Eintracht Frankfurt vs. SV Werder Bremen | Matchday 12 - Bundesliga 2026/27"
 },
 {
 "c": "Bundesliga",
@@ -11048,6 +11072,96 @@
 },
 {
 "c": "ESPN NL",
+"f": "2026-12-05",
+"id": "0SiJ6AtHl8I",
+"t": "FEYENOORD 9️⃣ WEDSTRIJDEN ZONDER ZEGE 😳 | Samenvatting Willem II - Feyenoord"
+},
+{
+"c": "ESPN NL",
+"f": "2026-12-05",
+"id": "qOI66DxDeV0",
+"t": "SCRIMMAGE IN ABSOLUTE SLOTFASE BESLIST DE WEDSTRIJD 🤯 | Samenvatting AZ - PSV"
+},
+{
+"c": "ESPN NL",
+"f": "2026-12-05",
+"id": "4tLeEJvsZOc",
+"t": "Houdt PEC ZWOLLE STIJGENDE LIJN vast in SITTARD? 📈 | Samenvatting Fortuna Sittard - PEC Zwolle"
+},
+{
+"c": "ESPN NL",
+"f": "2026-12-05",
+"id": "xKwYA96x0uc",
+"t": "N.E.C. beleeft een HEERLIJKE PAKJESAVOND op HET KASTEEL 🏰🎁 | Samenvatting Sparta Rotterdam - N.E.C."
+},
+{
+"c": "ESPN NL",
+"f": "2026-12-05",
+"id": "u2BdCzTynDY",
+"t": "Peter Bosz snapt niet dat er discussie is over de winnende goal 🙅‍♂️"
+},
+{
+"c": "ESPN NL",
+"f": "2026-12-05",
+"id": "Bpm19cQfAAY",
+"t": "ARMANDO OBISPO vond het VELD in Alkmaar MOEILIJK BESPEELBAAR 🌱 | Interview"
+},
+{
+"c": "ESPN NL",
+"f": "2026-12-05",
+"id": "R5DU7D2elyc",
+"t": "PETER BOSZ heilig overtuigd: “Er wordt NIET vastgehouden!” 🤨 | Interview"
+},
+{
+"c": "ESPN NL",
+"f": "2026-12-05",
+"id": "MwkMzfFW23o",
+"t": "🔥🍳 Vlam in de pan bij Fortuna - PEC Zwolle"
+},
+{
+"c": "ESPN NL",
+"f": "2026-12-05",
+"id": "v8QepeEUUmE",
+"t": "\"Kijk goed, Hans. Dit is gewoon hands!\" 🖐️"
+},
+{
+"c": "ESPN NL",
+"f": "2026-12-05",
+"id": "rlsrYXYOsdE",
+"t": "RUBEN VAN BOMMEL kreeg KRANKZINNIGE SCRIMMAGE niet mee 🙈 | Interview"
+},
+{
+"c": "ESPN NL",
+"f": "2026-12-05",
+"id": "HfJx8O_ToEo",
+"t": "GUUS TIL heeft GEEN IDEE wie het WINNENDE DOELPUNT maakt 🤔 | Interview"
+},
+{
+"c": "ESPN NL",
+"f": "2026-12-05",
+"id": "wLI1FWovffo",
+"t": "Leeroy Echteld en de vierde official zijn voorlopig nog geen vrienden 🤬"
+},
+{
+"c": "ESPN NL",
+"f": "2026-12-05",
+"id": "nx9PFxQAjt8",
+"t": "Ongelofelijk: PSV wint nog in de 98e (!) minuut van AZ 🫨"
+},
+{
+"c": "ESPN NL",
+"f": "2026-12-05",
+"id": "YRw2XYqfta4",
+"t": "Mexx Meerdink in blessuretijd! 🥵"
+},
+{
+"c": "ESPN NL",
+"f": "2026-12-05",
+"id": "KRe0PF1YUIY",
+"t": "Doelpunt van Wouter Goes wordt afgekeurd door de VAR 🖥️🚩"
+},
+{
+"c": "ESPN NL",
 "f": "2026-12-04",
 "id": "Defi4z4C2qY",
 "t": "✨ Het ALLERBESTE van 𝐈𝐋𝐘𝐄𝐒 𝐇𝐀𝐌𝐀𝐂𝐇𝐄 🪄💫"
@@ -16277,96 +16391,6 @@
 "f": "2026-10-17",
 "id": "78HAadr7myE",
 "t": "Geen zomertransfer voor Youri Baas, maar 'gewoon' basisspeler bij Ajax 🛫❌"
-},
-{
-"c": "ESPN NL",
-"f": "2026-10-17",
-"id": "R1S84a0TJ6Y",
-"t": "💪 YOURI BAAS houdt VERTROUWEN ondanks MINDERE FASE \"We moeten dicht bij onszelf blijven\" | Interview"
-},
-{
-"c": "ESPN NL",
-"f": "2026-10-17",
-"id": "0qw4CSEfMhs",
-"t": "Van BALLET naar AJAX: Lina TOUZANI over haar vader en en 'oom' SOUFIANE | Portret"
-},
-{
-"c": "ESPN NL",
-"f": "2026-10-17",
-"id": "yZeQzSzWaY4",
-"t": "Armando Obispo GEFRUSTREERD na nederlaag 😤 | Interview"
-},
-{
-"c": "ESPN NL",
-"f": "2026-10-17",
-"id": "BdueLaOEGSI",
-"t": "Matěj Šín kopt ADO in de absolute slotfase langs PSV 🔰🤯"
-},
-{
-"c": "ESPN NL",
-"f": "2026-10-17",
-"id": "4NpUQ3cJ3f4",
-"t": "🟨+🟨 Sven Mijnans pakt in de eerste helft al zijn tweede gele kaart: \"Oliedom…\" 🫣"
-},
-{
-"c": "ESPN NL",
-"f": "2026-10-17",
-"id": "LMHyLOJSOpU",
-"t": "Sven Mijnans drukt heerlijk af 😮‍💨🪄"
-},
-{
-"c": "ESPN NL",
-"f": "2026-10-17",
-"id": "SfNxuka-wYo",
-"t": "Cadeautje van Wessel Speel al na zes minuten, uitgepakt door Jack Cooper-Love 🎁🫶"
-},
-{
-"c": "ESPN NL",
-"f": "2026-10-17",
-"id": "rEDqNfoJ4_A",
-"t": "Wie hebben we daar! Tonny Vilhena prikt raak ⚽️"
-},
-{
-"c": "ESPN NL",
-"f": "2026-10-17",
-"id": "kG4-121-bZk",
-"t": "Hands of geen hands? 🔎✋︎  Na de VAR-review blijft de beslissing staan: penalty voor Feyenoord 🅿️"
-},
-{
-"c": "ESPN NL",
-"f": "2026-10-17",
-"id": "4_3F4_rBCBY",
-"t": "Schitterende goal van Feyenoord 😮‍💨"
-},
-{
-"c": "ESPN NL",
-"f": "2026-10-17",
-"id": "RMuKxk7MzPQ",
-"t": "⚡⏱️ Gaoussou Diarra scoort voor Feyenoord in 25 seconden 🤯"
-},
-{
-"c": "ESPN NL",
-"f": "2026-10-17",
-"id": "IjeSJYmzlqM",
-"t": "Peter Bosz baalt van 'domme' tweede gele kaart 🟨😠 | Interview"
-},
-{
-"c": "ESPN NL",
-"f": "2026-10-17",
-"id": "2MsGeFxbbME",
-"t": "Schuldbewuste Sven Mijnans geeft MERKWAARDIGE verklaring voor RODE kaart ☀️🟥 | Interview"
-},
-{
-"c": "ESPN NL",
-"f": "2026-10-17",
-"id": "jHYEEJpPaqg",
-"t": "Sven Mijnans SCOORT en PAKT ROOD in eerste helft ⚽🟥 | Samenvatting ADO Den Haag - PSV"
-},
-{
-"c": "ESPN NL",
-"f": "2026-10-17",
-"id": "d9N_ITNCIkM",
-"t": "CADEAUTJE van WESSEL SPEEL al na 6️⃣ MINUTEN 🎁 | Samenvatting FC Emmen - Almere City"
 }
 ],
 "laliga": [
@@ -16459,6 +16483,90 @@
 "f": "2026-12-05",
 "id": "IqKJsFANJ2U",
 "t": "🔴 R. RACING CLUB vs RC DEPORTIVO - PREVIA DEL PARTIDO"
+},
+{
+"c": "LALIGA EA SPORTS",
+"f": "2026-12-05",
+"id": "evino8f_KlM",
+"t": "FC BARCELONA vs CELTA | RUEDA DE PRENSA"
+},
+{
+"c": "LALIGA EA SPORTS",
+"f": "2026-12-05",
+"id": "69L-Vm9i-lI",
+"t": "🔴 FC BARCELONA vs CELTA - PREVIA DEL PARTIDO"
+},
+{
+"c": "LALIGA EA SPORTS",
+"f": "2026-12-05",
+"id": "A6VAS2ugM78",
+"t": "VILLARREAL CF vs REAL SOCIEDAD | RUEDA DE PRENSA"
+},
+{
+"c": "LALIGA EA SPORTS",
+"f": "2026-12-05",
+"id": "efAzN43iVMs",
+"t": "FC BARCELONA 4 - 1 CELTA | RESUMEN LALIGA EA SPORTS"
+},
+{
+"c": "LALIGA EA SPORTS",
+"f": "2026-12-05",
+"id": "xNidC3u8yLw",
+"t": "FC BARCELONA 4 - 1 CELTA | RESUMEN LALIGA EA SPORTS"
+},
+{
+"c": "LALIGA EA SPORTS",
+"f": "2026-12-05",
+"id": "B3MFTqZVBTk",
+"t": "2️⃣0️⃣ GOLES EN #LALIGAEASPORTS. 🤯"
+},
+{
+"c": "LALIGA EA SPORTS",
+"f": "2026-12-05",
+"id": "9sE5AnRjjQc",
+"t": "𝐴𝑛𝑡ℎ𝑜𝑛𝑦 𝑀𝑖𝑐ℎ𝑎𝑒𝑙 𝐺𝑜𝑟𝑑𝑜𝑛. 🤯"
+},
+{
+"c": "LALIGA EA SPORTS",
+"f": "2026-12-05",
+"id": "GiX6pRLNSR4",
+"t": "𝟔𝐀𝐕𝐈. ✨"
+},
+{
+"c": "LALIGA EA SPORTS",
+"f": "2026-12-05",
+"id": "k987HvpGmb4",
+"t": "¡Por pocoooo! 🥶"
+},
+{
+"c": "LALIGA EA SPORTS",
+"f": "2026-12-05",
+"id": "T2P88SodXi8",
+"t": "Un noviembre para el recuerdo para Fermín. 🌟"
+},
+{
+"c": "LALIGA EA SPORTS",
+"f": "2026-12-05",
+"id": "dDjdwujPldA",
+"t": "🎥 El sorteo de la moneda previo al partido, grabado por #REFCAM."
+},
+{
+"c": "LALIGA EA SPORTS",
+"f": "2026-12-05",
+"id": "d_Fy5vWP_jA",
+"t": "🤝 Saludos previos al partido desde la perspectiva de #REFCAM."
+},
+{
+"c": "LALIGA EA SPORTS",
+"f": "2026-12-05",
+"id": "WeOwVQOG8Os",
+"t": "VILLARREAL CF 3 - 1 REAL SOCIEDAD | RESUMEN LALIGA EA SPORTS"
+},
+{
+"c": "LALIGA EA SPORTS",
+"f": "2026-12-05",
+"id": "CdH31nHnbwc",
+"t": "Mikautadze y sus clásicas 👓. 💛"
 },
 {
 "c": "LALIGA EA SPORTS",
@@ -16555,24 +16663,6 @@
 "f": "2026-12-04",
 "id": "qseEvlRZRUA",
 "t": "LUCAS BOYÉ. 💙"
-},
-{
-"c": "LALIGA EA SPORTS",
-"f": "2026-12-04",
-"id": "evino8f_KlM",
-"t": "FC BARCELONA vs CELTA | RUEDA DE PRENSA"
-},
-{
-"c": "LALIGA EA SPORTS",
-"f": "2026-12-04",
-"id": "69L-Vm9i-lI",
-"t": "🔴 FC BARCELONA vs CELTA - PREVIA DEL PARTIDO"
-},
-{
-"c": "LALIGA EA SPORTS",
-"f": "2026-12-04",
-"id": "A6VAS2ugM78",
-"t": "VILLARREAL CF vs REAL SOCIEDAD | RUEDA DE PRENSA"
 },
 {
 "c": "LALIGA EA SPORTS",
@@ -21703,72 +21793,6 @@
 "f": "2026-09-24",
 "id": "rlZhhMeDL-w",
 "t": "El Atleti se lleva el Derbi, Raphinha firma un hat-trick y Celta golea | JORNADA DE TRES"
-},
-{
-"c": "LALIGA EA SPORTS",
-"f": "2026-09-24",
-"id": "tn7HbI75Ez8",
-"t": "Así calentaba GIULIANO antes de #ELDERBIDEMADRID"
-},
-{
-"c": "LALIGA EA SPORTS",
-"f": "2026-09-24",
-"id": "-lza66Qbhpw",
-"t": "¡Qué asistencia! 😱"
-},
-{
-"c": "LALIGA EA SPORTS",
-"f": "2026-09-24",
-"id": "zCaca9OJKeY",
-"t": "Ilias Akhomach tiró de magia para inventarse esta asistencia a Moleiro"
-},
-{
-"c": "LALIGA EA SPORTS",
-"f": "2026-09-24",
-"id": "llHYgVtoyMI",
-"t": "LAMINE YAMAL y RAPHINHA: La DUPLA LETAL del FC BARCELONA"
-},
-{
-"c": "LALIGA EA SPORTS",
-"f": "2026-09-24",
-"id": "qAryeY20hIY",
-"t": "El hat-trick perfecto de Raphinha a lo Luis Suárez"
-},
-{
-"c": "LALIGA EA SPORTS",
-"f": "2026-09-23",
-"id": "n452_MvPpwE",
-"t": "Los MEJORES GOLES en LALIGA 2026/27 hasta AHORA"
-},
-{
-"c": "LALIGA EA SPORTS",
-"f": "2026-09-23",
-"id": "vlm2tATNZwI",
-"t": "Este es el ritual con el brazalete entre RAPHINHA y PEDRI"
-},
-{
-"c": "LALIGA EA SPORTS",
-"f": "2026-09-23",
-"id": "HKiDL_zDNpo",
-"t": "De esos goles que no se olvidan ⚽"
-},
-{
-"c": "LALIGA EA SPORTS",
-"f": "2026-09-23",
-"id": "GNdMYccUaJQ",
-"t": "Los 3 jugadores con mejor promedio goleador son…"
-},
-{
-"c": "LALIGA EA SPORTS",
-"f": "2026-09-23",
-"id": "cvTeOSoPUlc",
-"t": "Así está brillando KANG-IN LEE en el ATLETI"
-},
-{
-"c": "LALIGA EA SPORTS",
-"f": "2026-09-23",
-"id": "T-6BddcRXoY",
-"t": "El control perfecto de ABDE 😳"
 }
 ],
 "ligue1": [
@@ -25550,6 +25574,18 @@
 },
 {
 "c": "Premier League",
+"f": "2026-12-05",
+"id": "ey_Xn1AexII",
+"t": "Estevao = VIBES 🎶"
+},
+{
+"c": "Premier League",
+"f": "2026-12-05",
+"id": "FBYXeo4MhxA",
+"t": "Xabi Alonso LOVED Moises Caicedo's Header! 💥"
+},
+{
+"c": "Premier League",
 "f": "2026-12-04",
 "id": "_ySYnsbuXtE",
 "t": "EVERY Goal from Matchweek 13 | 2026/27 Premier League Highlights"
@@ -28024,6 +28060,12 @@
 "seriea": [
 {
 "c": "Serie A",
+"f": "2026-12-06",
+"id": "0iYuwH_iccY",
+"t": "Lecce Corsaro al Diego Maradona | NAPOLI-LECCE | HIGHLIGHTS | SERIE A ENILIVE 2026/27"
+},
+{
+"c": "Serie A",
 "f": "2026-12-05",
 "id": "znUn4DYtdWA",
 "t": "Pobega Gela La Roma | BOLOGNA-ROMA | HIGHLIGHTS | SERIE A ENILIVE 2026/27"
@@ -28057,6 +28099,30 @@
 "f": "2026-12-05",
 "id": "XgGqDoamSvw",
 "t": "Como Stunned By Underdogs | MONZA-COMO | HIGHLIGHTS | Serie A 2026/27"
+},
+{
+"c": "Serie A",
+"f": "2026-12-05",
+"id": "wpYwMzCZWgw",
+"t": "Un’Altra Pazza Rimonta Dell’Inter | FROSINONE-INTER | HIGHLIGHTS | SERIE A ENILIVE 2026/27"
+},
+{
+"c": "Serie A",
+"f": "2026-12-05",
+"id": "h3hgH7RGK20",
+"t": "Napoli Stunned At Home! | NAPOLI-LECCE | HIGHLIGHTS | Serie A 2026/27"
+},
+{
+"c": "Serie A",
+"f": "2026-12-05",
+"id": "qi7FMltwyF0",
+"t": "Como STUNNED 😵‍💫"
+},
+{
+"c": "Serie A",
+"f": "2026-12-05",
+"id": "GaV9B0TDtwc",
+"t": "Another Crazy Inter Comeback! | FROSINONE-INTER | HIGHLIGHTS | Serie A 2026/27"
 },
 {
 "c": "Serie A",
