@@ -2,6 +2,18 @@
 "brasileirao": [
 {
 "c": "CazéTV",
+"f": "2026-12-07",
+"id": "crfZCHoDY3g",
+"t": "JOGO COMPLETO: GETAFE X VALENCIA | LALIGA 26/27 | 15ª RODADA"
+},
+{
+"c": "CazéTV",
+"f": "2026-12-07",
+"id": "fmoxatlDYNA",
+"t": "AO VIVO: AEROPORCO | EMBARQUE DO PALMEIRAS PARA O MUNDIAL DE CLUBES"
+},
+{
+"c": "CazéTV",
 "f": "2026-12-06",
 "id": "_7rJUWuXuQc",
 "t": "ROGER FEDERER NO BRASIL PARA O DUELO CONTRA JOÃO FONSECA | QUADRA ABERTA"
@@ -1385,12 +1397,6 @@
 "f": "2026-11-26",
 "id": "GmthvVgtw8w",
 "t": "AO VIVO: MÔNACO X ANGERS | LIGUE 1 26/27 | 13ª RODADA"
-},
-{
-"c": "CazéTV",
-"f": "2026-11-26",
-"id": "crfZCHoDY3g",
-"t": "AO VIVO: GETAFE X VALENCIA | LALIGA 26/27 | 15ª RODADA"
 },
 {
 "c": "CazéTV",
@@ -5393,15 +5399,21 @@
 "f": "2026-10-21",
 "id": "wpPkYrdWtU4",
 "t": "JOGO COMPLETO: LEVANTE X ATHLETIC BILBAO | LALIGA 26/27 | 6ª RODADA"
-},
-{
-"c": "CazéTV",
-"f": "2026-10-21",
-"id": "RxoxFnVtjAI",
-"t": "GINÁSTICA ARTÍSTICA: A VOLTA DE REBECA ANDRADE E FINAL POR EQUIPES DO MUNDIAL | 2º DIA"
 }
 ],
 "bundesliga": [
+{
+"c": "Bundesliga",
+"f": "2026-12-07",
+"id": "iy2SmQGYuwg",
+"t": "POV: You‘re the ref and a fight breaks out 🤕🫣"
+},
+{
+"c": "Bundesliga",
+"f": "2026-12-07",
+"id": "h0DMD9UcSa0",
+"t": "A Dortmund derby winner 😮‍💨🖤💛"
+},
 {
 "c": "Bundesliga",
 "f": "2026-12-06",
@@ -11084,6 +11096,18 @@
 "eredivisie": [
 {
 "c": "ESPN NL",
+"f": "2026-12-07",
+"id": "Rz_L1KwokG8",
+"t": "Supersub Roberts Uldrikis 🆚 je oude club ⏱️🥵"
+},
+{
+"c": "ESPN NL",
+"f": "2026-12-07",
+"id": "ngDfpk5qyD8",
+"t": "👏😨 Kenneth PEREZ ziet Calvin STENGS uitblinken: \"Waar heeft hij dat opeens vandaan?!\" | DWHW"
+},
+{
+"c": "ESPN NL",
 "f": "2026-12-06",
 "id": "PFByrAoMv_M",
 "t": "De Friese derby is een garantie voor 𝙧𝙖𝙯𝙚𝙣𝙙𝙨𝙣𝙚𝙡𝙡𝙚 goals 👀🥵"
@@ -11194,7 +11218,7 @@
 "c": "ESPN NL",
 "f": "2026-12-06",
 "id": "ffu2rHFd99c",
-"t": "Perez stoort zich aan gedrag Míchel: \"Crazy hoe hij tekeer gaat\" 🤯 | Dit was het Weekend"
+"t": "Perez stoort zich aan gedrag Míchel: \"Crazy hoe hij tekeergaat\" 🤯 | Dit was het Weekend"
 },
 {
 "c": "ESPN NL",
@@ -16469,21 +16493,27 @@
 "f": "2026-10-18",
 "id": "4vlGpN0UGlg",
 "t": "Davy Klaassen eist een penalty op, maar vergeet Ajax op voorsprong te zetten ❌"
-},
-{
-"c": "ESPN NL",
-"f": "2026-10-18",
-"id": "cWzRiyOi9B4",
-"t": "AZ pakt een punt nadat de VAR een strafschop zag in deze situatie📺"
-},
-{
-"c": "ESPN NL",
-"f": "2026-10-18",
-"id": "l5GHld0MSIc",
-"t": "OOSTING 🆚 OOSTING in de IJSSELDERBY ⚔️ | Samenvatting PEC Zwolle - Go Ahead Eagles"
 }
 ],
 "laliga": [
+{
+"c": "LALIGA EA SPORTS",
+"f": "2026-12-07",
+"id": "lHOyFNpXD_k",
+"t": "El IMPARABLE gol de YAN DIOMANDE 🎯 |  ¡Los 10 MEJORES GOLES de NOVIEMBRE!"
+},
+{
+"c": "LALIGA EA SPORTS",
+"f": "2026-12-07",
+"id": "CbZmyHTZZQ8",
+"t": "El regalo de Courtois que nunca olvidará"
+},
+{
+"c": "LALIGA EA SPORTS",
+"f": "2026-12-07",
+"id": "DZtlZ1uOzqY",
+"t": "Abde 😎"
+},
 {
 "c": "LALIGA EA SPORTS",
 "f": "2026-12-06",
@@ -21865,24 +21895,6 @@
 "f": "2026-10-01",
 "id": "J5hok52qHuY",
 "t": "Los mejores momentos de la #REFCAM"
-},
-{
-"c": "LALIGA EA SPORTS",
-"f": "2026-09-30",
-"id": "dBoPCY6hDWQ",
-"t": "ALPHA DRIVE ONE llega a LALIGA en Barcelona | Entrevista exclusiva"
-},
-{
-"c": "LALIGA EA SPORTS",
-"f": "2026-09-30",
-"id": "glmrJV0V75w",
-"t": "Intentar quitarle el balón a ADEYEMI: Misión Imposible"
-},
-{
-"c": "LALIGA EA SPORTS",
-"f": "2026-09-30",
-"id": "AZZmcG_DItA",
-"t": "El gol de SEPTIEMBRE 💥"
 }
 ],
 "ligue1": [
@@ -21909,6 +21921,12 @@
 "f": "2026-12-07",
 "id": "68efhxlDkGY",
 "t": "OLYMPIQUE DE MARSEILLE - OGC NICE (1-0) | Week 13 - Ligue 1 McDonald's 26/27"
+},
+{
+"c": "Ligue 1",
+"f": "2026-12-07",
+"id": "_WXYRuf_Rpo",
+"t": "👨‍🍳 Football, but Lyon. #football #ligue1 #sports #foot #soccer #footballshorts #shorts #skills"
 },
 {
 "c": "Ligue 1",
@@ -21956,7 +21974,7 @@
 "c": "Ligue 1",
 "f": "2026-12-06",
 "id": "uQsrbrlVJA0",
-"t": "☄️ ESTEBAN LEPAUL"
+"t": "☄️ ESTEBAN LEPAUL  #football #ligue1 #sports #footballshorts #soccer #foot #goals #skills #shorts"
 },
 {
 "c": "Ligue 1",
@@ -25780,7 +25798,7 @@
 "c": "Premier League",
 "f": "2026-12-06",
 "id": "9GPipZTFS-Y",
-"t": "Harry Kane Scored From THIS Angle 😳"
+"t": "How Did Harry Kane Score From THIS Angle? 😳"
 },
 {
 "c": "Premier League",
@@ -25792,7 +25810,7 @@
 "c": "Premier League",
 "f": "2026-12-06",
 "id": "jM7Qccvk9f8",
-"t": "One Of The Best North London Derby Goals? 😱"
+"t": "Is This The BEST North London Derby Goal? 😱"
 },
 {
 "c": "Premier League",
@@ -28303,6 +28321,12 @@
 "f": "2026-12-07",
 "id": "oRQMYNbrwgI",
 "t": "Jashari Infiamma San Siro! | MILAN-PARMA | HIGHLIGHTS | SERIE A ENILIVE 2026/27"
+},
+{
+"c": "Serie A",
+"f": "2026-12-07",
+"id": "5siigYLhWXY",
+"t": "Jashari’s BICYCLE KICK MASTERPIECE! 🚲🤯 | Every Angle | Serie A Enilive 2026/27"
 },
 {
 "c": "Serie A",
