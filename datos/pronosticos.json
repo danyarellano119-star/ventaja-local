@@ -39695,6 +39695,25 @@
 "pv": 0.2137,
 "v": "OFI Heraklion"
 },
+"superleague|2027-02-20|iraklis|olympiakos piraeus": {
+"btts": 0.4393,
+"clave_l": "Iraklis 1908",
+"clave_liga": "superleague",
+"clave_v": "Olympiakos Piraeus",
+"fecha": "2027-02-20",
+"l": "Iraklis 1908",
+"liga": "Super League",
+"marcador": "0-2",
+"o15": 0.823,
+"o25": 0.5988,
+"o35": 0.3749,
+"p_marcador": 0.1366,
+"pe": 0.1645,
+"pl": 0.0687,
+"publicado": "2026-12-08T02:18Z",
+"pv": 0.7668,
+"v": "Olympiakos Piraeus"
+},
 "superleague|2027-02-20|panetolikos|panathinaikos": {
 "btts": 0.388,
 "clave_l": "Panetolikos",
