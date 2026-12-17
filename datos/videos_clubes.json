@@ -56,6 +56,24 @@
 },
 {
 "c": "AC Milan",
+"f": "2026-12-17",
+"id": "LCo7sgVuv74",
+"t": "Imparare a donare fin da piccoli ♥️🖤"
+},
+{
+"c": "AC Milan",
+"f": "2026-12-17",
+"id": "RYYnJItDbU8",
+"t": "Dalla cassetta di Natale a San Siro 💌 Con Mike Maignan e Christy Grimshaw ❤️🖤"
+},
+{
+"c": "AC Milan",
+"f": "2026-12-17",
+"id": "RrAiR0G8qpY",
+"t": "Incontrare i propri idoli rossoneri, sognando di diventare un giorno fonte d’ispirazione. ❤️🖤"
+},
+{
+"c": "AC Milan",
 "f": "2026-12-16",
 "id": "k8YDLPKiUL4",
 "t": "Puffete! ⚽️ | Jashari"
@@ -221,24 +239,6 @@
 "f": "2026-12-12",
 "id": "uHyqUseRvik",
 "t": "Highlights | Leon 2-1 Milan Futuro: la perla di Pandolfi nel finale non basta | Serie D"
-},
-{
-"c": "AC Milan",
-"f": "2026-12-12",
-"id": "f3O9fF0dVbs",
-"t": "Grimshaw e Fornes firmano la vittoria! 🔴⚫ | Milan W 2-0 Fiorentina W | Highlights Serie A Women"
-},
-{
-"c": "AC Milan",
-"f": "2026-12-12",
-"id": "HEYrt-TNCSI",
-"t": "Highlights Primavera | Sassuolo 1-1 Milan: la prima rete di Petrone vale il pareggio"
-},
-{
-"c": "AC Milan",
-"f": "2026-12-12",
-"id": "ESV77D-dx6E",
-"t": "Saelemaekers fa impazzire la difesa del Napoli 🌀"
 }
 ],
 "AC Monza": [
@@ -1212,6 +1212,12 @@
 "Atalanta BC": [
 {
 "c": "Atalanta Bergamasca Calcio",
+"f": "2026-12-17",
+"id": "8wQYcMemGAk",
+"t": "Atalanta-Mjallby | Our Starting XI | 2026/27 UECL League Phase MD6"
+},
+{
+"c": "Atalanta Bergamasca Calcio",
 "f": "2026-12-16",
 "id": "CsjrA_Uir3k",
 "t": "Atalanta-Mjallby | L'allenamento della vigilia | UECL League Phase MD6"
@@ -1443,12 +1449,6 @@
 "f": "2026-12-06",
 "id": "Mjlxp9w1Zkc",
 "t": "Pareggio all'Olimpico | Lazio-Atalanta 2-2 | Highlights 14ª Serie A 2026/27"
-},
-{
-"c": "Atalanta Bergamasca Calcio",
-"f": "2026-12-05",
-"id": "HtFyDIgvOqQ",
-"t": "🔴 LIVE 🔴 La conferenza stampa di mister Sarri alla vigilia di Lazio-Atalanta"
 }
 ],
 "Athletico Paranaense": [
@@ -3148,6 +3148,96 @@
 "Corinthians": [
 {
 "c": "Corinthians TV",
+"f": "2026-12-17",
+"id": "DSHuqn2mkKQ",
+"t": "Ele diz que não precisa de nada.Mas tem alguém em casa que repara em tudo. 🖤🤍"
+},
+{
+"c": "Corinthians TV",
+"f": "2026-12-17",
+"id": "filzCT1AqkM",
+"t": "Um dia especial! 🖤🤍"
+},
+{
+"c": "Corinthians TV",
+"f": "2026-12-17",
+"id": "OUHV_JYK_EA",
+"t": "Entre os objetos que integram o acervo do Memorial Corinthians, agora está a obra Raízes Quilombolas"
+},
+{
+"c": "Corinthians TV",
+"f": "2026-12-17",
+"id": "qKe_VcOLwNY",
+"t": "FALTAM 2️⃣ DIAS, FIEL! 🔜"
+},
+{
+"c": "Corinthians TV",
+"f": "2026-12-17",
+"id": "aR3zc1uERec",
+"t": "O Parque São Jorge recebeu uma vivência de patins promovida pelo Departamento de Esportes Radicais!"
+},
+{
+"c": "Corinthians TV",
+"f": "2026-12-17",
+"id": "PfgpcrzFHuk",
+"t": "Dia de #TBT é dia de relembrar o que rolou no final de semana aqui na Neo Química Arena!"
+},
+{
+"c": "Corinthians TV",
+"f": "2026-12-17",
+"id": "P_OXSHB8VlM",
+"t": "Faaaaala, Renatinho! 🗣️"
+},
+{
+"c": "Corinthians TV",
+"f": "2026-12-17",
+"id": "o_YES6KwGmo",
+"t": "Chegou o grande dia da decisão e, ao lado da Fiel, vamos em busca de mais um troféu! 🖤🤍"
+},
+{
+"c": "Corinthians TV",
+"f": "2026-12-17",
+"id": "ogvTsz4gqtY",
+"t": "Resenha, diversão e um rachão pra fechar o ano! 😂⚽"
+},
+{
+"c": "Corinthians TV",
+"f": "2026-12-17",
+"id": "uhhH99xI_Xk",
+"t": "Os gols do título da Supercopa! ⚽️⚽️"
+},
+{
+"c": "Corinthians TV",
+"f": "2026-12-17",
+"id": "6qH7tjYdEgg",
+"t": "A explosão no apito final! 🔛"
+},
+{
+"c": "Corinthians TV",
+"f": "2026-12-17",
+"id": "sGDvpOPezuM",
+"t": "O tradicional banho de gelo no professor! 🧊"
+},
+{
+"c": "Corinthians TV",
+"f": "2026-12-17",
+"id": "urf1vH1DpDA",
+"t": "Nós somos os campeões! 🏆"
+},
+{
+"c": "Corinthians TV",
+"f": "2026-12-17",
+"id": "Ui4pWMQGQbw",
+"t": "Capitão! 🔛"
+},
+{
+"c": "Corinthians TV",
+"f": "2026-12-17",
+"id": "ek7A1RyF398",
+"t": "Só vale campeão na foto! 🤩"
+},
+{
+"c": "Corinthians TV",
 "f": "2026-12-16",
 "id": "lHXRMdJ_wWo",
 "t": "ÍDOLOS DA DEMOCRACIA CORINTHIANA PARTICIPAM DE ALMOÇO NO PARQUE SÃO JORGE."
@@ -3295,96 +3385,6 @@
 "f": "2026-12-04",
 "id": "LzNgSFdcaKY",
 "t": "A Fiel foi especial, como de costume! 🏴🏳️"
-},
-{
-"c": "Corinthians TV",
-"f": "2026-12-04",
-"id": "-JwA0Q9kMPo",
-"t": "Fala, Vic! 🗣️🎙️"
-},
-{
-"c": "Corinthians TV",
-"f": "2026-12-04",
-"id": "dDdIBI_g05A",
-"t": "TREINO DAS BRABAS: CORINTHIANS FAZ ÚLTIMA PREPARAÇÃO PARA A FINAL DA COPA PAULISTA"
-},
-{
-"c": "Corinthians TV",
-"f": "2026-12-03",
-"id": "nO-smnDSwM0",
-"t": "🎶🕺🏽#UmSóCorinthians #VaiCorinthians"
-},
-{
-"c": "Corinthians TV",
-"f": "2026-12-03",
-"id": "wA8fY7bffnY",
-"t": "Fala, professor! 🗣️🎙️"
-},
-{
-"c": "Corinthians TV",
-"f": "2026-12-03",
-"id": "5BpJF3vjxEc",
-"t": "Faltava o dele? Não falta mais! ⚽ Kaio César fechou a conta pro Timão. 🏴🏳️"
-},
-{
-"c": "Corinthians TV",
-"f": "2026-12-03",
-"id": "FLQDgWt60Bo",
-"t": "Yuri Alberto ampliou para o Corinthians! ⚫⚪"
-},
-{
-"c": "Corinthians TV",
-"f": "2026-12-03",
-"id": "ZrKCnj75inc",
-"t": "Matheus Bidu abriu o placar para o Timão! ⚽"
-},
-{
-"c": "Corinthians TV",
-"f": "2026-12-03",
-"id": "DtYcDes6aLo",
-"t": "O vestiário do Timão depois do último jogo em 2026!"
-},
-{
-"c": "Corinthians TV",
-"f": "2026-12-03",
-"id": "V3ApEq5kjcA",
-"t": "COLETIVA PÓS-JOGO | REMO 0 X 3 CORINTHIANS | CLARENCE SEEDORF | BRASILEIRÃO 2026 | 38ª RODADA"
-},
-{
-"c": "Corinthians TV",
-"f": "2026-12-03",
-"id": "B4Dzl5QJBKo",
-"t": "Mais uma vez, a Fiel deu o nome! 🖤🤍 #UmSóCorinthians  #VaiCorinthians #shorts"
-},
-{
-"c": "Corinthians TV",
-"f": "2026-12-03",
-"id": "2IHeSI5H4yg",
-"t": "Bastidores da selfie no vestiário! 📷 #VaiCorinthians #Shorts"
-},
-{
-"c": "Corinthians TV",
-"f": "2026-12-03",
-"id": "WRcqBdRcEFU",
-"t": "Bora, Hugo! 👊🏽👏🏽 #UmSóCorinthians #VaiCorinthians #Shorts"
-},
-{
-"c": "Corinthians TV",
-"f": "2026-12-03",
-"id": "cOfKjT2BFUg",
-"t": "O elenco alvinegro comemorando em campo. 🤝"
-},
-{
-"c": "Corinthians TV",
-"f": "2026-12-03",
-"id": "VSH-YyLVDXw",
-"t": "PROFETIZOU! 🙌🏻O nosso protagonista já sabia o que ia acontecer nesta noite! 🤩"
-},
-{
-"c": "Corinthians TV",
-"f": "2026-12-03",
-"id": "xcuAGNoSd0w",
-"t": "REMO 0 X 3 CORINTHIANS | BRASILEIRÃO 2026 | 38ª RODADA | DIA DE CORINTHIANS"
 }
 ],
 "Coventry City": [
@@ -4382,6 +4382,12 @@
 },
 {
 "c": "FC Barcelona",
+"f": "2026-12-17",
+"id": "4e2JeGUJ898",
+"t": "PEDRI BACK with the group | FC Barcelona Training 🔵🔴"
+},
+{
+"c": "FC Barcelona",
 "f": "2026-12-16",
 "id": "eDsRDwOr3pw",
 "t": "Gabriel Jesus always answers the call 🤙☎️ #fcbarcelona #football #shorts"
@@ -4589,12 +4595,6 @@
 "f": "2026-12-11",
 "id": "Sp4W43O-OY0",
 "t": "Yeah, I saw you! 😎  #fcbarcelona #shorts #short"
-},
-{
-"c": "FC Barcelona",
-"f": "2026-12-10",
-"id": "9v5YZlu_lzc",
-"t": "These two... 🤣🤣 #fcbarcelona  #barca"
 }
 ],
 "Fenerbahçe SK": [
@@ -4602,7 +4602,7 @@
 "c": "Fenerbahçe SK",
 "f": "2026-12-17",
 "id": "ZnRWth8z0Do",
-"t": "🏀 CANLI | Fenerbahçe Tarfin - Maccabi Rapyd Tel Aviv | EuroLeague 18. Hafta"
+"t": "🏀 Fenerbahçe Tarfin 98-85 Maccabi Rapyd Tel Aviv | EuroLeague 18. Hafta"
 },
 {
 "c": "Fenerbahçe SK",
@@ -5368,6 +5368,18 @@
 },
 {
 "c": "Flamengo TV",
+"f": "2026-12-17",
+"id": "HjtMXx8uNWI",
+"t": "\"A gente não vai fazer retranca no filme\" 🔴⚫🎬"
+},
+{
+"c": "Flamengo TV",
+"f": "2026-12-17",
+"id": "0eSWKI-nXHM",
+"t": "#BemVindo, Papa! Veja como foi a chegado do nosso novo treinador ao Rio de Janeiro! 🇺🇾🟥⬛️"
+},
+{
+"c": "Flamengo TV",
 "f": "2026-12-16",
 "id": "QGjAB3D3vAY",
 "t": "🔴 AO VIVO: FLAMENGO x SÃO CAETANO | SUPERLIGA B DE VOLEIBOL FEMININO (22/12/26)"
@@ -5551,18 +5563,6 @@
 "f": "2026-12-12",
 "id": "bQbDUExmU8E",
 "t": "BATE PAPO EXCLUSIVO COM SAMUEL LINO NA FLAMENGO TV"
-},
-{
-"c": "Flamengo TV",
-"f": "2026-12-12",
-"id": "DI1ncR37Dxs",
-"t": "Quem mandou dar o troco em Mário Soto? Os bastidores da Libertadores de 1981"
-},
-{
-"c": "Flamengo TV",
-"f": "2026-12-12",
-"id": "ICYFqN4FeeM",
-"t": "Jorginho explica por que se identificou tão rápido com o Flamengo"
 }
 ],
 "Fluminense": [
@@ -5595,6 +5595,18 @@
 "f": "2026-12-17",
 "id": "Usr4gGNO4og",
 "t": "AO VIVO - ZENIT (RUS) x CRUZ AZUL (MEX) | COPA XERÉM 2026 | 4ª RODADA"
+},
+{
+"c": "Fluminense Football Club",
+"f": "2026-12-17",
+"id": "TGQJwqoW_8k",
+"t": "AO VIVO - FLUMINENSE x MIDTJYLLAND (DIN) | COPA XERÉM 2026 | 3ª RODADA"
+},
+{
+"c": "Fluminense Football Club",
+"f": "2026-12-17",
+"id": "CQ3Vrx3d5Fs",
+"t": "AO VIVO | COLETIVA | PRESIDENTE MATTHEUS MONTENEGRO"
 },
 {
 "c": "Fluminense Football Club",
@@ -5649,12 +5661,6 @@
 "f": "2026-12-12",
 "id": "VpzOYKQpjaE",
 "t": "FLUMINENSE RECEBE LIDERANÇAS INDÍGENAS EM LARANJEIRAS"
-},
-{
-"c": "Fluminense Football Club",
-"f": "2026-12-12",
-"id": "TGQJwqoW_8k",
-"t": "AO VIVO - FLUMINENSE x MIDTJYLLAND (DIN) | COPA XERÉM 2026 | 3ª RODADA"
 },
 {
 "c": "Fluminense Football Club",
@@ -5799,12 +5805,6 @@
 "f": "2026-11-30",
 "id": "ZcOU_f85lcg",
 "t": "É CAMPEÃO! 🏆 FLUMINENSE VENCE O FLAMENGO E CONQUISTA O CAMPEONATO CARIOCA 2026! #GuerreirasDoFluzão"
-},
-{
-"c": "Fluminense Football Club",
-"f": "2026-11-28",
-"id": "BnirAQi4nQo",
-"t": "AO VIVO - FLUMINENSE X CRUZEIRO | CAMPEONATO BRASILEIRO 2026 | 37ª RODADA"
 }
 ],
 "Fulham": [
@@ -6536,6 +6536,12 @@
 "Gremio": [
 {
 "c": "Grêmio FBPA",
+"f": "2026-12-17",
+"id": "eup1U5so9Ik",
+"t": "DANI BARÃO: A HISTÓRIA CONTINUA"
+},
+{
+"c": "Grêmio FBPA",
 "f": "2026-12-16",
 "id": "TwfkcVvQisw",
 "t": "BASTIDORES DO TRICAMPEONATO | GRÊMIO X INTERNACIONAL (CAMPEONATO GAÚCHO FEMININO 2026)"
@@ -6767,12 +6773,6 @@
 "f": "2026-11-22",
 "id": "kxKcwk_2boY",
 "t": "GOLS | GREMIO 5 X 1 BRASIL DE FARROUPILHA (CAMPEONATO GAÚCHO FEMININO)"
-},
-{
-"c": "Grêmio FBPA",
-"f": "2026-11-20",
-"id": "m-K7h1YIWN4",
-"t": "DESTAQUE E RENOVAÇÃO | ENTREVISTA EXCLUSIVA COM CAMILA PINI"
 }
 ],
 "Inter": [
@@ -6799,6 +6799,24 @@
 "f": "2026-12-17",
 "id": "aJRE2shrQwU",
 "t": "TRE CAMPIONI, TRE FIRME D'AUTORE ✨ | LECCE 0-3 INTER 2008/09 | EXTENDED HIGHLIGHTS 📹🖤💙"
+},
+{
+"c": "Inter",
+"f": "2026-12-17",
+"id": "l9ZT9_SKIuc",
+"t": "TERMINA L'AVVENTURA EUROPEA DELLE NERAZZURRE 🖤💙 | INTER 1-6 ARSENAL | UEFA WOMEN'S CHAMPIONS LEAGUE"
+},
+{
+"c": "Inter",
+"f": "2026-12-17",
+"id": "EeprpxVt0m8",
+"t": "This is what happens when Bobo walks into Inter Store Milano 👀🔥"
+},
+{
+"c": "Inter",
+"f": "2026-12-17",
+"id": "07jyD9orszE",
+"t": "Nicola - The Run"
 },
 {
 "c": "Inter",
@@ -6997,24 +7015,6 @@
 "f": "2026-12-13",
 "id": "cIlAKspnO6g",
 "t": "All set 🖤💙"
-},
-{
-"c": "Inter",
-"f": "2026-12-13",
-"id": "Hp5Ksz_Mhbk",
-"t": "CINQUE COLPI DI MAGIA 🪄 | TOP 5 GOL VS TORINO | PRESENTED BY PIRELLI"
-},
-{
-"c": "Inter",
-"f": "2026-12-13",
-"id": "gd3MypdH9gA",
-"t": "INTER U23 PAREGGIA IN CASA DELLA CAVESE | CAVESE 1-1 INTER 📹 | HIGHLIGHTS INTER U23 🖤💙"
-},
-{
-"c": "Inter",
-"f": "2026-12-12",
-"id": "CMpb9KQqico",
-"t": "INTERNATIONAL CORNER S.4️⃣ | EPISODIO 5 – CROWDED STUDIO WITH US TALENTS 💫 🖤💙"
 }
 ],
 "Ipswich Town": [
@@ -9050,6 +9050,18 @@
 },
 {
 "c": "TV Palmeiras Sportingbet",
+"f": "2026-12-17",
+"id": "stHEb4o61GM",
+"t": "CONFIRA TODOS OS GOLS DO PALMEIRAS NA COPA DO BRASIL 2026 🐷🔥"
+},
+{
+"c": "TV Palmeiras Sportingbet",
+"f": "2026-12-17",
+"id": "QHYYw7Kd46Y",
+"t": "TODOS OS GOLS DO PALMEIRAS NA COPA DO BRASIL 2026"
+},
+{
+"c": "TV Palmeiras Sportingbet",
 "f": "2026-12-16",
 "id": "jvTkdK2PsGc",
 "t": "MAIRON CÉSAR CHEGA PARA LIDERAR O SUB-17 DO PALMEIRAS"
@@ -9251,18 +9263,6 @@
 "f": "2026-12-10",
 "id": "o3K4BrSWqF0",
 "t": "BRUNO FUCHS VIROU ADM 🤳📱🤣"
-},
-{
-"c": "TV Palmeiras Sportingbet",
-"f": "2026-12-10",
-"id": "111DRzuXQho",
-"t": "PARTIU, SEMI! 😎💚"
-},
-{
-"c": "TV Palmeiras Sportingbet",
-"f": "2026-12-10",
-"id": "cpyUd25WKbo",
-"t": "TODOS SOMOS UM! 💚"
 }
 ],
 "Paris FC": [
@@ -9765,6 +9765,12 @@
 },
 {
 "c": "Real Betis Balompié",
+"f": "2026-12-17",
+"id": "4-VbeCke1-w",
+"t": "Los HIGHLIGHTS de EZ ABDE de la temporada (por ahora) ⭐🇲🇦"
+},
+{
+"c": "Real Betis Balompié",
 "f": "2026-12-16",
 "id": "fJ18hA3Stdo",
 "t": "🚨 DIRECTO | Real Betis Juvenil DH - Atlético Zabal | CANTERA"
@@ -9984,12 +9990,6 @@
 "f": "2026-12-07",
 "id": "YdWYeiJ0ruA",
 "t": "Todo lo que pasó en el #AtletiRealBetis ⚽📺 | BETIS DAY | Real BETIS Balompié"
-},
-{
-"c": "Real Betis Balompié",
-"f": "2026-12-06",
-"id": "igKFrw9qFYo",
-"t": "🚨 DIRECTO | Atlético de Madrid - Real Betis Balompié ⚽💚 | VÍVELO CON NOSOTROS"
 }
 ],
 "Real Madrid": [
@@ -10016,6 +10016,36 @@
 "f": "2026-12-17",
 "id": "GWYSm4pW6wI",
 "t": "NON-SQUAD players' TRAINING session | REAL MADRID"
+},
+{
+"c": "Real Madrid",
+"f": "2026-12-17",
+"id": "seD6AuieCJU",
+"t": "🏟️ VINI JR CELEBRATED WITH THE FANS IN ÁVILA!"
+},
+{
+"c": "Real Madrid",
+"f": "2026-12-17",
+"id": "Er9a8n1DuZ0",
+"t": "↪️ THE ART OF CROSSING"
+},
+{
+"c": "Real Madrid",
+"f": "2026-12-17",
+"id": "L6AzQ4JziMg",
+"t": "🎯 DUMFRIES’S FIRST GOAL FOR REAL MADRID!"
+},
+{
+"c": "Real Madrid",
+"f": "2026-12-17",
+"id": "bFw8_SCltlo",
+"t": "🙌 REAL MADRID IS ON THE PITCH!"
+},
+{
+"c": "Real Madrid",
+"f": "2026-12-17",
+"id": "7c3lIDhbpRE",
+"t": "📍 REAL MADRID is in ÁVILA!"
 },
 {
 "c": "Real Madrid",
@@ -10202,36 +10232,6 @@
 "f": "2026-12-09",
 "id": "ijx6_HKCjB4",
 "t": "HIGHLIGHTS | Arsenal 2-4 Real Madrid | Champions League"
-},
-{
-"c": "Real Madrid",
-"f": "2026-12-09",
-"id": "N0ZGMlVSPTs",
-"t": "👀 POV: you give MVP’s trophy to Mbappé!"
-},
-{
-"c": "Real Madrid",
-"f": "2026-12-09",
-"id": "NXbhszxFegU",
-"t": "⏱️ MINUTO A MINUTO | Arsenal vs Real Madrid | Champions League"
-},
-{
-"c": "Real Madrid",
-"f": "2026-12-09",
-"id": "N5sGDd9xLEQ",
-"t": "🔥THE FLOOR IS LAVA!"
-},
-{
-"c": "Real Madrid",
-"f": "2026-12-09",
-"id": "43b4Oc89HUw",
-"t": "🏟️ MBAPPE’S AT THE EMIRATES STADIUM!"
-},
-{
-"c": "Real Madrid",
-"f": "2026-12-09",
-"id": "jHgj1352pA0",
-"t": "Jude Bellingham ✅ Dressing Room"
 }
 ],
 "SC Paderborn 07": [
@@ -10987,6 +10987,12 @@
 },
 {
 "c": "Sevilla FC",
+"f": "2026-12-17",
+"id": "tr9vWdTMFRs",
+"t": "📺 Las reacciones al sufrido pase en Copa del Rey 🥵 #sevillafc #copadelrey"
+},
+{
+"c": "Sevilla FC",
 "f": "2026-12-16",
 "id": "6lHZE2pAyhg",
 "t": "😮‍💨 El gran héroe de la noche: 𝙁𝙧𝙖𝙣𝙘𝙞𝙨𝙘𝙤 𝙂𝙤𝙣𝙯𝙖́𝙡𝙚𝙯 𝙋𝙚́𝙧𝙚𝙯 🔝 #copadelrey"
@@ -11194,12 +11200,6 @@
 "f": "2026-12-09",
 "id": "5R05ZAYDYjA",
 "t": "🗣️ La charla del míster antes del Sevilla FC - Málaga 🧠🔝 #sevillafc #laliga #shorts"
-},
-{
-"c": "Sevilla FC",
-"f": "2026-12-09",
-"id": "0g0TVRNor0k",
-"t": "🇨🇱 Seleccionador nacional de Chile, Nicolás Córdova 🤝🏼 Gabriel Suazo 😍 #chile #sevillafc #short"
 }
 ],
 "Sheffield United": [
@@ -12415,6 +12415,12 @@
 "São Paulo": [
 {
 "c": "São Paulo FC",
+"f": "2026-12-17",
+"id": "ZLkRwuqd7bM",
+"t": "⚽️ Golaços do Futebol Feminino Tricolor na temporada!"
+},
+{
+"c": "São Paulo FC",
 "f": "2026-12-11",
 "id": "1bba5dhxFpc",
 "t": "ELEIÇÕES 2026 | SÃO PAULO FC"
@@ -12646,12 +12652,6 @@
 "f": "2026-11-11",
 "id": "ygX9O1t0aHo",
 "t": "DIRETO DO CT: 11/11/2026 | SPFC PLAY"
-},
-{
-"c": "São Paulo FC",
-"f": "2026-11-10",
-"id": "0KEep_RGDqI",
-"t": "DIRETO DO CT: 09/11/2026 | SPFC PLAY"
 }
 ],
 "Tottenham Hotspur": [
