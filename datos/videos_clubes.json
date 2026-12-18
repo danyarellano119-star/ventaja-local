@@ -1218,6 +1218,24 @@
 },
 {
 "c": "Atalanta Bergamasca Calcio",
+"f": "2026-12-17",
+"id": "JwOVK4M8CFQ",
+"t": "Maurizio Sarri: \"I ragazzi sono stati bravi\" | Atalanta-Mjallby 4-0 | UECL MD6 League Phase-ENG SUBs"
+},
+{
+"c": "Atalanta Bergamasca Calcio",
+"f": "2026-12-17",
+"id": "nmtgrCpLYsM",
+"t": "Le dichiarazioni di Éderson e Samardžić | Atalanta-Mjallby 4-0 | UECL MD6 League Phase - ENG SUBs"
+},
+{
+"c": "Atalanta Bergamasca Calcio",
+"f": "2026-12-17",
+"id": "Hn5ORY-he6k",
+"t": "18 dicembre 2026"
+},
+{
+"c": "Atalanta Bergamasca Calcio",
 "f": "2026-12-16",
 "id": "CsjrA_Uir3k",
 "t": "Atalanta-Mjallby | L'allenamento della vigilia | UECL League Phase MD6"
@@ -1431,24 +1449,6 @@
 "f": "2026-12-06",
 "id": "u7sF9XWeSdQ",
 "t": "Terza vittoria di fila. 😎 | Highlights Atalanta-Sassuolo 2-1 | 13ª Primavera 1 2026/27"
-},
-{
-"c": "Atalanta Bergamasca Calcio",
-"f": "2026-12-06",
-"id": "RYMad03HQaI",
-"t": "Lazio-Atalanta | Our Starting XI | 14ª Serie A Enilive 2026/27"
-},
-{
-"c": "Atalanta Bergamasca Calcio",
-"f": "2026-12-06",
-"id": "VMfLswBI7IQ",
-"t": "Highlights Grosseto-Atalanta U23 0-0 | 17ª Serie C Sky Wifi 2026/27"
-},
-{
-"c": "Atalanta Bergamasca Calcio",
-"f": "2026-12-06",
-"id": "Mjlxp9w1Zkc",
-"t": "Pareggio all'Olimpico | Lazio-Atalanta 2-2 | Highlights 14ª Serie A 2026/27"
 }
 ],
 "Athletico Paranaense": [
@@ -2422,7 +2422,7 @@
 "Burnley": [
 {
 "c": "Burnley Football Club",
-"f": "2026-12-17",
+"f": "2026-12-18",
 "id": "sAbsnxZFzn4",
 "t": "Fabio Celestini's Press Conference Ahead Of Potters Clash | PRESS | Burnley v Stoke City"
 },
@@ -4116,6 +4116,12 @@
 "Everton": [
 {
 "c": "Everton Football Club",
+"f": "2026-12-17",
+"id": "BoPxsBmfWiM",
+"t": "FLEETWOOD v EVERTON | Carabao Cup highlights"
+},
+{
+"c": "Everton Football Club",
 "f": "2026-12-16",
 "id": "6mHZTtTWXlI",
 "t": "FLEETWOOD v EVERTON | Carabao Cup press conference"
@@ -4347,12 +4353,6 @@
 "f": "2026-11-07",
 "id": "Epo7tlwEgTk",
 "t": "Thierno Barry's 10th Everton goal of the season... ft. Tyrique George! 😜 #everton #football"
-},
-{
-"c": "Everton Football Club",
-"f": "2026-11-07",
-"id": "gjGxY5I6xn8",
-"t": "Tyrique George shows off his skills again! 😵‍💫 #football #premierleague #skills"
 }
 ],
 "FC Barcelona": [
@@ -5326,6 +5326,24 @@
 "Flamengo": [
 {
 "c": "Flamengo TV",
+"f": "2026-12-18",
+"id": "Nvw49SxBLys",
+"t": "\"É como cobrar um pênalti em final de Brasileiro aos 45 do 2º tempo\": o tamanho da responsabilidade!"
+},
+{
+"c": "Flamengo TV",
+"f": "2026-12-18",
+"id": "rpIaFCrrg1g",
+"t": "\"Um time de futebol vive de torcida\": o legado do avô de José Padilha no Flamengo! 🔴⚫🏛️"
+},
+{
+"c": "Flamengo TV",
+"f": "2026-12-18",
+"id": "c2JoTEz1JyA",
+"t": "\"Zico não vai gostar dessa história\": Padilha conta o causo do nome do estádio na Gávea! 🔴⚫😂"
+},
+{
+"c": "Flamengo TV",
 "f": "2026-12-17",
 "id": "9rip0bxI7P4",
 "t": "PAPO COMPLETO SOBRE O MODELO DE TRABALHO DO MENGÃO! 🔴⚫⚽️"
@@ -5377,6 +5395,18 @@
 "f": "2026-12-17",
 "id": "0eSWKI-nXHM",
 "t": "#BemVindo, Papa! Veja como foi a chegado do nosso novo treinador ao Rio de Janeiro! 🇺🇾🟥⬛️"
+},
+{
+"c": "Flamengo TV",
+"f": "2026-12-17",
+"id": "_AL_lZzwwUQ",
+"t": "Como o Urubu deixou de ser provocação rival e virou o maior símbolo da Nação! 🔴⚫"
+},
+{
+"c": "Flamengo TV",
+"f": "2026-12-17",
+"id": "EReDCqBWLRQ",
+"t": "Wagner Moura no filme do Flamengo? José Padilha abriu o jogo e convocou a Nação! 🔴⚫🎬"
 },
 {
 "c": "Flamengo TV",
@@ -5533,36 +5563,6 @@
 "f": "2026-12-13",
 "id": "EU23GB8hjxU",
 "t": "Diego Ribas e o momento em que viu que Jorge Jesus era diferente"
-},
-{
-"c": "Flamengo TV",
-"f": "2026-12-13",
-"id": "GGV3-0RuXwA",
-"t": "Treino em praça e Disney na véspera: o caminho do Flamengo ao Mundial de 1981"
-},
-{
-"c": "Flamengo TV",
-"f": "2026-12-13",
-"id": "UzNZn5sQt6M",
-"t": "O visual da virada está definido! Garanta a sua camisa de Réveillon em flamengo.com.br/loja"
-},
-{
-"c": "Flamengo TV",
-"f": "2026-12-13",
-"id": "5Aib_YMlGx0",
-"t": "\"SEMPRE FOI UM CARA EXTREMAMENTE DEDICADO, OBCECADO\": O PAPO DO DIEGO SOBRE O FILIPE LUÍS! ❤️🖤"
-},
-{
-"c": "Flamengo TV",
-"f": "2026-12-12",
-"id": "PMHQERAtqy8",
-"t": "FOI ASSIM QUE SAMU LINO DESCOBRIU QUE TINHA VIRADO MÚSICA DA TORCIDA 😂🎶"
-},
-{
-"c": "Flamengo TV",
-"f": "2026-12-12",
-"id": "bQbDUExmU8E",
-"t": "BATE PAPO EXCLUSIVO COM SAMUEL LINO NA FLAMENGO TV"
 }
 ],
 "Fluminense": [
@@ -7988,6 +7988,12 @@
 "Liverpool": [
 {
 "c": "Liverpool FC",
+"f": "2026-12-18",
+"id": "9LKV5L53Wdw",
+"t": "Sooo good, Trey 😮‍💨"
+},
+{
+"c": "Liverpool FC",
 "f": "2026-12-17",
 "id": "vTmSe5Q-Qy0",
 "t": "Extended Highlights: Liverpool 4-2 Bournemouth | Nyoni Brilliance, Munoz double & McConnell strike!"
@@ -8219,12 +8225,6 @@
 "f": "2026-12-10",
 "id": "UuhKu0ikRoE",
 "t": "Highlights: Liverpool 1-2 FC Porto | Wirtz opener, but late heartbreak"
-},
-{
-"c": "Liverpool FC",
-"f": "2026-12-09",
-"id": "_n4tAvZ-96k",
-"t": "More minutes in the tank for Leoni 👏"
 }
 ],
 "Metz": [
@@ -8531,12 +8531,6 @@
 "f": "2026-09-26",
 "id": "0pngbmi5UlI",
 "t": "Unlocking La Dernière Débauche to 100% GTA Online (again)"
-},
-{
-"c": "Millwall",
-"f": "2026-07-20",
-"id": "94K4WKbTObU",
-"t": "Kortz Center Heist Laser Fast Award"
 }
 ],
 "Málaga CF": [
@@ -10049,6 +10043,18 @@
 },
 {
 "c": "Real Madrid",
+"f": "2026-12-17",
+"id": "WiqUpScuZ4w",
+"t": "HIGHLIGHTS | Real Ávila 1-3 Real Madrid | Copa del Rey"
+},
+{
+"c": "Real Madrid",
+"f": "2026-12-17",
+"id": "Ctf6TQh-rXI",
+"t": "HIGHLIGHTS | Real Ávila 1-3 Real Madrid | Copa del Rey"
+},
+{
+"c": "Real Madrid",
 "f": "2026-12-16",
 "id": "nyDpK35C8Hk",
 "t": "READY for our Copa del Rey DEBUT! | Real Madrid Training"
@@ -10220,18 +10226,6 @@
 "f": "2026-12-10",
 "id": "NZA51e42Pec",
 "t": "Lads, can you celebrate in front of Admin next time? 😅"
-},
-{
-"c": "Real Madrid",
-"f": "2026-12-09",
-"id": "HuRpcKtER2s",
-"t": "🔥 BRING ON THE #UCL! #RealMadrid"
-},
-{
-"c": "Real Madrid",
-"f": "2026-12-09",
-"id": "ijx6_HKCjB4",
-"t": "HIGHLIGHTS | Arsenal 2-4 Real Madrid | Champions League"
 }
 ],
 "SC Paderborn 07": [
