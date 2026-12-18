@@ -26,6 +26,18 @@
 },
 {
 "c": "CazéTV",
+"f": "2026-12-18",
+"id": "5g6A7D7FU6I",
+"t": "HANDEBOL | PORTUGUÊS X CASCAVEL | FINAL FOUR DA LIGA NACIONAL 2026 | SEMIFINAL FEMININA"
+},
+{
+"c": "CazéTV",
+"f": "2026-12-18",
+"id": "kvasJTWVCP8",
+"t": "O Santos voltou pra Libertadores... 🥹🔙🎥 @santosfc"
+},
+{
+"c": "CazéTV",
 "f": "2026-12-17",
 "id": "JB0k4-y_EPs",
 "t": "TUDO IGUAL NO JOGO DA IDA! A DECISÃO FICOU PRO FINAL DE SEMANA | SAI JOGANDO"
@@ -1133,12 +1145,6 @@
 "f": "2026-12-09",
 "id": "mOM_k9MEAso",
 "t": "O futebol é foda. 💔😭🎥 Reprodução/Redes Sociais"
-},
-{
-"c": "CazéTV",
-"f": "2026-12-09",
-"id": "5g6A7D7FU6I",
-"t": "AO VIVO: HANDEBOL | PINHEIROS X CRICIÚMA | FINAL FOUR DA LIGA NACIONAL 2026 | SEMIFINAL FEMININA"
 },
 {
 "c": "CazéTV",
@@ -5393,12 +5399,6 @@
 "f": "2026-10-31",
 "id": "EOdp6r7RNbo",
 "t": "JOGO COMPLETO: LE HAVRE X PARIS SAINT-GERMAIN | LIGUE 1 26/27 | 9ª RODADA"
-},
-{
-"c": "CazéTV",
-"f": "2026-10-31",
-"id": "3Cps4H3Ghi8",
-"t": "MELHORES MOMENTOS: CORINTHIANS 2 x 0 MIRASSOL | BRASILEIRÃO 2026 | 33ª RODADA"
 }
 ],
 "bundesliga": [
@@ -11738,6 +11738,18 @@
 "eredivisie": [
 {
 "c": "ESPN NL",
+"f": "2026-12-18",
+"id": "SZM0j-BOwWs",
+"t": "Míchel Sánchez teleurgesteld in rode kaart Tolu en prestaties in de Conference League 😒"
+},
+{
+"c": "ESPN NL",
+"f": "2026-12-18",
+"id": "HE_lZFzVw1o",
+"t": "AJAX ging ONNODIG ONDERUIT: \"Eerste helft heer en meester\" | Voetbalpraat"
+},
+{
+"c": "ESPN NL",
 "f": "2026-12-17",
 "id": "YOage2R2QpU",
 "t": "Geblesseerde Ruud Nijstad denkt niet aan Barcelona en mikt op terugkeer in februari 🔜🗓️"
@@ -11812,7 +11824,7 @@
 "c": "ESPN NL",
 "f": "2026-12-17",
 "id": "_CngqfRJ_1s",
-"t": "BIZARRE BEKERPOT MET 7 DOELPUNTEN 🫨🍿 | Samenvatting Excelsior'31 - N.E.C."
+"t": "BIZARRE BEKERPOT MET 7 DOELPUNTEN 🫨🍿 | Samenvatting Excelsior '31 - N.E.C."
 },
 {
 "c": "ESPN NL",
@@ -17123,18 +17135,6 @@
 "f": "2026-10-27",
 "id": "6-RoQjMwD30",
 "t": "1️⃣ Mokrane BENTOUMI maakt zijn EERSTE voor RODA 🟡⚫ | Samenvatting Roda JC Kerkrade - De Graafschap"
-},
-{
-"c": "ESPN NL",
-"f": "2026-10-27",
-"id": "cfdRKwvQkio",
-"t": "8️⃣ DOELPUNTEN in waar BEKERSPEKTAKEL 🤩 | Samenvatting FC Eindhoven - FC Volendam"
-},
-{
-"c": "ESPN NL",
-"f": "2026-10-27",
-"id": "l2OtMGdPjro",
-"t": "🟥 OPMERKELIJKE RODE KAART doet denken aan ZINEDINE ZIDANE 😳 | Samenvatting Kloetinge - SC Cambuur"
 }
 ],
 "laliga": [
@@ -17143,6 +17143,24 @@
 "f": "2026-12-18",
 "id": "9X1OslxKhEk",
 "t": "Barcelona vs. Real Sociedad, el cierre de año en LALIGA y lo que viene en 2027 | JORNADA DIGITAL"
+},
+{
+"c": "LALIGA EA SPORTS",
+"f": "2026-12-18",
+"id": "uVf4Xxi3V54",
+"t": "El divertido momento entre RAPHINHA y el árbitro"
+},
+{
+"c": "LALIGA EA SPORTS",
+"f": "2026-12-18",
+"id": "lOxHPCAFCoU",
+"t": "El futbol desde otro ángulo. Así se vive desde adentro 👀  #LALIGAAmerica"
+},
+{
+"c": "LALIGA EA SPORTS",
+"f": "2026-12-18",
+"id": "9HdofBhAqGE",
+"t": "The penalty King: Diego Alves  #LALIGAAmerica"
 },
 {
 "c": "LALIGA EA SPORTS",
@@ -22519,27 +22537,15 @@
 "f": "2026-10-15",
 "id": "wDUu9CDLozA",
 "t": "La #REFCAM lo captó TODO en el #BarçaGetafe"
-},
-{
-"c": "LALIGA EA SPORTS",
-"f": "2026-10-15",
-"id": "6rX36F19dLw",
-"t": "REFCAM FC Barcelona vs Getafe CF"
-},
-{
-"c": "LALIGA EA SPORTS",
-"f": "2026-10-14",
-"id": "xtWKnAnnXJY",
-"t": "Así se vio desde la #REFCAM el partido entre Real Madrid y Villarreal"
-},
-{
-"c": "LALIGA EA SPORTS",
-"f": "2026-10-14",
-"id": "fEPsrp20Sf4",
-"t": "Los MEJORES GOLES de ROBERTO FERNÁNDEZ en LALIGA"
 }
 ],
 "ligue1": [
+{
+"c": "Ligue 1",
+"f": "2026-12-18",
+"id": "svEUAj012aI",
+"t": "Best driver in town 🤣🚜 #football #ligue1 #foot #footballshorts #sports #soccer #shorts #ribery"
+},
 {
 "c": "Ligue 1",
 "f": "2026-12-17",
@@ -29654,6 +29660,12 @@
 }
 ],
 "seriea": [
+{
+"c": "Serie A",
+"f": "2026-12-18",
+"id": "eZ1etjTQJQ0",
+"t": "FIORENTINA-BOLOGNA 2-2 | CLASSIC HIGHLIGHTS SERIE A 2025/26"
+},
 {
 "c": "Serie A",
 "f": "2026-12-17",
