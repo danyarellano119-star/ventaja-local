@@ -76,7 +76,7 @@
 "c": "CazéTV",
 "f": "2026-12-18",
 "id": "6ATJdtaBRYk",
-"t": "AO VIVO (SOM AMBIENTE): TÊNIS | EDUARDO RIBEIRO X ORIOL ROCA | ATP CHALLENGER DE BLUMENAU | QUARTAS"
+"t": "TÊNIS (SOM AMBIENTE): EDUARDO RIBEIRO X ORIOL ROCA | ATP CHALLENGER DE BLUMENAU | QUARTAS"
 },
 {
 "c": "CazéTV",
@@ -131,6 +131,30 @@
 "f": "2026-12-18",
 "id": "4JVpc5vHKBs",
 "t": "CONTINUA NO RINGUE QUE É MELHOR, IRMÃO 🤣🥊🎥 @bairromutirao"
+},
+{
+"c": "CazéTV",
+"f": "2026-12-18",
+"id": "o7BAO1ZytPE",
+"t": "PSG NO TOPO DO MUNDO, RICHARLISON NO VASCO? E O CITY NA CAZÉTV | QUEM FEZ, FEZ"
+},
+{
+"c": "CazéTV",
+"f": "2026-12-18",
+"id": "vqBvDeVqlnY",
+"t": "MELHORES MOMENTOS: BAYERN DE MUNIQUE 2 X 0 WERDER BREMEN | BUNDESLIGA 26/27 | 14ª RODADA"
+},
+{
+"c": "CazéTV",
+"f": "2026-12-18",
+"id": "My1nmv2-PdE",
+"t": "Lionel Andrés Messi Cuccittini. 18/12/2022. 🌏🏆🇦🇷🎥 @castro1021"
+},
+{
+"c": "CazéTV",
+"f": "2026-12-18",
+"id": "fivOcaM9SKU",
+"t": "SÓ IMAGINA SE O MBAPPÉ FAZ O GOL NESSE CENÁRIO AQUI: 🤯🇫🇷"
 },
 {
 "c": "CazéTV",
@@ -1246,7 +1270,7 @@
 "c": "CazéTV",
 "f": "2026-12-09",
 "id": "dsJ6fCfLD-4",
-"t": "AO VIVO: BAYERN DE MUNIQUE X WERDER BREMEN | BUNDESLIGA 26/27 | 14ª RODADA"
+"t": "REPRISE: PSG X MAMELODI | FINAL DO MUNDIAL DE CLUBES FIFA | COM IMAGENS NA CAZÉ TV"
 },
 {
 "c": "CazéTV",
@@ -5375,30 +5399,6 @@
 "f": "2026-11-01",
 "id": "sLNxAxlg6_o",
 "t": "GOL DO REAL MADRID! BELLINGHAM AMPLIA COM O SEU SEGUNDO NO JOGO"
-},
-{
-"c": "CazéTV",
-"f": "2026-11-01",
-"id": "SjzobdDY8Hs",
-"t": "GOL DO REAL MADRID! MBAPPÉ ABRE O PLACAR CONTRA O RACING"
-},
-{
-"c": "CazéTV",
-"f": "2026-11-01",
-"id": "hSwG8U4eZcY",
-"t": "JOGO COMPLETO: GETAFE X SEVILLA | LALIGA 26/27 | 11ª RODADA"
-},
-{
-"c": "CazéTV",
-"f": "2026-11-01",
-"id": "werOQftYABY",
-"t": "AS MELHORES JOGADAS DE NICO WILLIAMS EM LALIGA!"
-},
-{
-"c": "CazéTV",
-"f": "2026-11-01",
-"id": "FGU5Z1cG2k0",
-"t": "TÊNIS: ALICE TUBELLO X JULIA GRABHER | FINAL DO WTA DE CURITIBA"
 }
 ],
 "bundesliga": [
@@ -5419,6 +5419,18 @@
 "f": "2026-12-18",
 "id": "eeejeUY5EuY",
 "t": "1. FC Nürnberg vs. VFL Osnabrück | Matchday 16 - Bundesliga 2 2026/27"
+},
+{
+"c": "Bundesliga",
+"f": "2026-12-18",
+"id": "BMYuZNj9Omw",
+"t": "FC Bayern München vs. SV Werder Bremen | Matchday 14 - Bundesliga 2026/27"
+},
+{
+"c": "Bundesliga",
+"f": "2026-12-18",
+"id": "AQIZOXaqyMU",
+"t": "Bayern Are BACK On Track! | FC BAYERN - WERDER BREMEN | Highlights | Matchday 14 – Bundesliga"
 },
 {
 "c": "Bundesliga",
@@ -5448,7 +5460,7 @@
 "c": "Bundesliga",
 "f": "2026-12-16",
 "id": "0e7FWbbF81A",
-"t": "LIVE 🔴 FC Bayern München vs. SV Werder Bremen | Matchday 14 - Bundesliga 2026/27"
+"t": "FC Bayern München vs. SV Werder Bremen | Matchday 14 - Bundesliga 2026/27"
 },
 {
 "c": "Bundesliga",
@@ -5515,12 +5527,6 @@
 "f": "2026-12-16",
 "id": "fQWvbQSvajg",
 "t": "LIVE 🔴 RB Leipzig vs. Borussia Dortmund | Matchday 14 - Bundesliga 2026/27"
-},
-{
-"c": "Bundesliga",
-"f": "2026-12-16",
-"id": "BMYuZNj9Omw",
-"t": "LIVE 🔴 FC Bayern München vs. SV Werder Bremen | Matchday 14 - Bundesliga 2026/27"
 },
 {
 "c": "Bundesliga",
@@ -11888,6 +11894,66 @@
 },
 {
 "c": "ESPN NL",
+"f": "2026-12-18",
+"id": "OkKpAuDuhqA",
+"t": "💫 Een WAANZINNIGE actie van Joey DE BIE 🍿 | Samenvatting FC Dordrecht - FC Den Bosch"
+},
+{
+"c": "ESPN NL",
+"f": "2026-12-18",
+"id": "X84xRmjaGgY",
+"t": "AANVAL UIT HET BOEKJE IN DEGRADATIEKRAKER 👏📚 | Samenvatting Telstar - Willem II"
+},
+{
+"c": "ESPN NL",
+"f": "2026-12-18",
+"id": "DFz6ffJHUGg",
+"t": "❓Maakt FC Emmen een BUITENSPELDOELPUNT? 🤔 | Samenvatting FC Volendam - FC Emmen"
+},
+{
+"c": "ESPN NL",
+"f": "2026-12-18",
+"id": "PD7AFLNIox8",
+"t": "MOUSSA SOUMANO TOONT KLASSE MET TWEE KNAPPE GOALS ✌️ | Samenvatting NAC Breda - Roda JC"
+},
+{
+"c": "ESPN NL",
+"f": "2026-12-18",
+"id": "Dk1L-OOkL8Y",
+"t": "DOELPUNTENFESTIJN en een OPMERKELIJKE RODE KAART 🤨🟥 | Samenvatting RKC Waalwijk - Jong Ajax"
+},
+{
+"c": "ESPN NL",
+"f": "2026-12-18",
+"id": "P0PcbpKNSeI",
+"t": "👀 DOELPUNT met ACHTERHOOFD beslist 'mini-Lichtstadderby' 💡 | Samenvatting Jong PSV - FC Eindhoven"
+},
+{
+"c": "ESPN NL",
+"f": "2026-12-18",
+"id": "06uWJEqYo3w",
+"t": "🍿 Maar liefst 7️⃣ DOELPUNTEN in MAASTRICHT 🔢 | Samenvatting MVV Maastricht - TOP Oss"
+},
+{
+"c": "ESPN NL",
+"f": "2026-12-18",
+"id": "MHItCxx3d8w",
+"t": "TARIK ESSAKKATI RAAKT DE BAL HEERLIJK VAN AFSTAND ☄️ | Samenvatting Helmond Sport - Jong AZ"
+},
+{
+"c": "ESPN NL",
+"f": "2026-12-18",
+"id": "tk5LfIWz8aY",
+"t": "🎯 Jean-Paul N'DJOLI doet het binnen 2️⃣ minuten ⏳ | Samenvatting De Graafschap - Heracles"
+},
+{
+"c": "ESPN NL",
+"f": "2026-12-18",
+"id": "SAldzjCr6wY",
+"t": "Felle discussie tussen aanvoerder Hidde ter Avest en het uitvak 🗣️"
+},
+{
+"c": "ESPN NL",
 "f": "2026-12-17",
 "id": "YOage2R2QpU",
 "t": "Geblesseerde Ruud Nijstad denkt niet aan Barcelona en mikt op terugkeer in februari 🔜🗓️"
@@ -17117,66 +17183,6 @@
 "f": "2026-10-28",
 "id": "XrD09jdN_ds",
 "t": "Luis Suárez speelde ooit met John Heitinga, nu feliciteert hij zijn zoon Lennox 😍🌟"
-},
-{
-"c": "ESPN NL",
-"f": "2026-10-28",
-"id": "tYEv2fW635k",
-"t": "Luis Suárez feliciteert de Ajax-talenten na hun overwinning op Chelsea tijdens de Messi Cup 🤝❤"
-},
-{
-"c": "ESPN NL",
-"f": "2026-10-28",
-"id": "SA0eFD7dWZA",
-"t": "Kees SMIT over FITHEID richting AJAX-uit 👀"
-},
-{
-"c": "ESPN NL",
-"f": "2026-10-28",
-"id": "ZEW95KKZ5LA",
-"t": "🇮🇩🔙 Mees HILGERS is TERUG: \"Heel raar om doorheen te gaan\""
-},
-{
-"c": "ESPN NL",
-"f": "2026-10-28",
-"id": "LzUUhNPI1Gs",
-"t": "MAURESMO HINOKE ook TREFZEKER in ZWOLLE ☑️ | Samenvatting PEC Zwolle - TOP Oss"
-},
-{
-"c": "ESPN NL",
-"f": "2026-10-28",
-"id": "KnKUtqTP7Sw",
-"t": "KOPPELTJE VAN GASSEL-YEGOIAN opnieuw SUCCESVOL 🔥 | Samenvatting MVV Maastricht - Excelsior Rotterdam"
-},
-{
-"c": "ESPN NL",
-"f": "2026-10-28",
-"id": "QJPTsSXAxMc",
-"t": "Gregory KUISCH betrokken bij DRIE DOELPUNTEN 🔥 | Samenvatting Quick Boys - VV Eemdijk"
-},
-{
-"c": "ESPN NL",
-"f": "2026-10-28",
-"id": "RaGiZLSxkDc",
-"t": "😳 TWEE BIZARRE RODE KAARTEN in BLESSURETIJD 🟥 | Samenvatting VVV-Venlo - Vitesse"
-},
-{
-"c": "ESPN NL",
-"f": "2026-10-28",
-"id": "5uBgYKps7t4",
-"t": "DERDEDIVISIONIST GENEMUIDEN maakt er 3️⃣ tegen DORDT 😱  | Samenvatting SC Genemuiden - FC Dordrecht"
-},
-{
-"c": "ESPN NL",
-"f": "2026-10-28",
-"id": "IfMZS0NNo6g",
-"t": "🫣 OPMERKELIJKE KEEPERSBLUNDER & VIERDEDIVISIONIST JOS SCOORT 👏 | Samenvatting JOS - NAC Breda"
-},
-{
-"c": "ESPN NL",
-"f": "2026-10-28",
-"id": "oc14IQsiTcE",
-"t": "Milan ZONNEVELD ook in de BEKER NIET te stoppen 🥵 | Samenvatting Sparta Rotterdam - Fortuna Sittard"
 }
 ],
 "laliga": [
@@ -17239,6 +17245,60 @@
 "f": "2026-12-18",
 "id": "dL1SJO7wyLo",
 "t": "Vini, WHAT WAS THAT?! 🤯🔥⚽ #laligaamerica  #laligaeasports #vinijr"
+},
+{
+"c": "LALIGA EA SPORTS",
+"f": "2026-12-18",
+"id": "4AC4BWVWNPo",
+"t": "GrimalGOAL 🔥⚽ #laligaamerica  #laligaeasports #grimaldo"
+},
+{
+"c": "LALIGA EA SPORTS",
+"f": "2026-12-18",
+"id": "XKwd7-tia2w",
+"t": "FC BARCELONA vs REAL SOCIEDAD | RUEDA DE PRENSA"
+},
+{
+"c": "LALIGA EA SPORTS",
+"f": "2026-12-18",
+"id": "dqOI9A_J0ws",
+"t": "🔴 FC BARCELONA vs REAL SOCIEDAD - PREVIA DEL PARTIDO"
+},
+{
+"c": "LALIGA EA SPORTS",
+"f": "2026-12-18",
+"id": "66uuLJw6DZA",
+"t": "CA OSASUNA vs VILLARREAL CF | RUEDA DE PRENSA"
+},
+{
+"c": "LALIGA EA SPORTS",
+"f": "2026-12-18",
+"id": "tvuRyvM81xU",
+"t": "🔴 CA OSASUNA vs VILLARREAL CF - PREVIA DEL PARTIDO"
+},
+{
+"c": "LALIGA EA SPORTS",
+"f": "2026-12-18",
+"id": "Da3JQ7Zf2iI",
+"t": "VALENCIA CF vs RCD ESPANYOL | RUEDA DE PRENSA"
+},
+{
+"c": "LALIGA EA SPORTS",
+"f": "2026-12-18",
+"id": "mvePbbJIgSw",
+"t": "🔴 VALENCIA CF vs RCD ESPANYOL - PREVIA DEL PARTIDO"
+},
+{
+"c": "LALIGA EA SPORTS",
+"f": "2026-12-18",
+"id": "JLFt0YQ0OfQ",
+"t": "SEVILLA FC vs R. RACING CLUB | RUEDA DE PRENSA"
+},
+{
+"c": "LALIGA EA SPORTS",
+"f": "2026-12-18",
+"id": "AtCUkZc2J2c",
+"t": "🔴 SEVILLA FC vs R. RACING CLUB - PREVIA DEL PARTIDO"
 },
 {
 "c": "LALIGA EA SPORTS",
@@ -22525,60 +22585,6 @@
 "f": "2026-10-16",
 "id": "BYhFnTgwAJU",
 "t": "👀👀👀"
-},
-{
-"c": "LALIGA EA SPORTS",
-"f": "2026-10-16",
-"id": "L7DX6NsvkYU",
-"t": "RC DEPORTIVO 1 - 1 LEVANTE UD | RESUMEN LALIGA EA SPORTS"
-},
-{
-"c": "LALIGA EA SPORTS",
-"f": "2026-10-16",
-"id": "-2JdX9PLtv4",
-"t": "La reacción de Leo Román. 👀"
-},
-{
-"c": "LALIGA EA SPORTS",
-"f": "2026-10-16",
-"id": "pbBx9Pvl9PU",
-"t": "MATHEW RYAN. ✈️✈️✈️"
-},
-{
-"c": "LALIGA EA SPORTS",
-"f": "2026-10-16",
-"id": "4qhyQwmiKpk",
-"t": "🤯YEREMAY🤯"
-},
-{
-"c": "LALIGA EA SPORTS",
-"f": "2026-10-16",
-"id": "mNXRxGowrJw",
-"t": "🔴 RC DEPORTIVO vs LEVANTE UD - PREVIA DEL PARTIDO"
-},
-{
-"c": "LALIGA EA SPORTS",
-"f": "2026-10-16",
-"id": "liXUG9Wjd64",
-"t": "RC DEPORTIVO vs LEVANTE UD | RUEDA DE PRENSA"
-},
-{
-"c": "LALIGA EA SPORTS",
-"f": "2026-10-15",
-"id": "5L-qY8s__dE",
-"t": "The Highlight Hattrick of MD8 by Goalitos LALIGA!"
-},
-{
-"c": "LALIGA EA SPORTS",
-"f": "2026-10-15",
-"id": "ZR4ubCEOLls",
-"t": "Madrid Derby: The 500 Meter Race"
-},
-{
-"c": "LALIGA EA SPORTS",
-"f": "2026-10-15",
-"id": "azEhuA0aWm0",
-"t": "DIOMANDE y GORDON: compras obligatorias | LALIGA FANTASY SHOW #8"
 }
 ],
 "ligue1": [
@@ -29785,6 +29791,18 @@
 "f": "2026-12-18",
 "id": "ZFhFniGKsMY",
 "t": "Game, Set and Match Lazio | FROSINONE-LAZIO | HIGHLIGHTS | Serie A 2026/27"
+},
+{
+"c": "Serie A",
+"f": "2026-12-18",
+"id": "ShQe0nQjMiY",
+"t": "Nerazzurri Calano la Manita | LECCE-INTER | HIGHLIGHTS | SERIE A ENILIVE 2026/27"
+},
+{
+"c": "Serie A",
+"f": "2026-12-18",
+"id": "E3Wwx_HwXUk",
+"t": "The Nerazzurri Strike Five in Lecce | LECCE-INTER | HIGHLIGHTS | Serie A 2026/27"
 },
 {
 "c": "Serie A",

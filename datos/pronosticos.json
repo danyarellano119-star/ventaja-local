@@ -15124,6 +15124,25 @@
 "pv": 0.6225,
 "v": "Groningen"
 },
+"eredivisie|2027-03-06|ado den haag|ajax": {
+"btts": 0.5854,
+"clave_l": "ADO Den Haag",
+"clave_liga": "eredivisie",
+"clave_v": "AFC Ajax",
+"fecha": "2027-03-06",
+"l": "Den Haag",
+"liga": "Eredivisie",
+"marcador": "1-2",
+"o15": 0.8577,
+"o25": 0.6526,
+"o35": 0.4329,
+"p_marcador": 0.097,
+"pe": 0.1997,
+"pl": 0.139,
+"publicado": "2026-12-19T00:40Z",
+"pv": 0.6613,
+"v": "Ajax"
+},
 "eredivisie|2027-03-06|feyenoord rotterdam|heerenveen": {
 "btts": 0.6095,
 "clave_l": "Feyenoord Rotterdam",
