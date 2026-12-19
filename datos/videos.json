@@ -2,6 +2,12 @@
 "brasileirao": [
 {
 "c": "CazéTV",
+"f": "2026-12-19",
+"id": "dsJ6fCfLD-4",
+"t": "JOGO COMPLETO: BAYERN DE MUNIQUE X WERDER BREMEN | BUNDESLIGA 26/27 | 14ª RODADA"
+},
+{
+"c": "CazéTV",
 "f": "2026-12-18",
 "id": "dKfBlRlq2q0",
 "t": "O HOMEM TÁ VIVENDO O MELHOR MOMENTO DA VIDA! 🤩🃏🎥 @bsopoficial"
@@ -1265,12 +1271,6 @@
 "f": "2026-12-09",
 "id": "mOM_k9MEAso",
 "t": "O futebol é foda. 💔😭🎥 Reprodução/Redes Sociais"
-},
-{
-"c": "CazéTV",
-"f": "2026-12-09",
-"id": "dsJ6fCfLD-4",
-"t": "REPRISE: PSG X MAMELODI | FINAL DO MUNDIAL DE CLUBES FIFA | COM IMAGENS NA CAZÉ TV"
 },
 {
 "c": "CazéTV",
@@ -17188,6 +17188,18 @@
 "laliga": [
 {
 "c": "LALIGA EA SPORTS",
+"f": "2026-12-19",
+"id": "B8KBW57UtKI",
+"t": "¿Con quién se queda el 'Conejo' Pérez? 👀🔥⚽ #conlostacosxdelante #laligaamerica #laligaeasports"
+},
+{
+"c": "LALIGA EA SPORTS",
+"f": "2026-12-19",
+"id": "8lNspfXPmcc",
+"t": "El primero de Bernardo Silva"
+},
+{
+"c": "LALIGA EA SPORTS",
 "f": "2026-12-18",
 "id": "9X1OslxKhEk",
 "t": "Barcelona vs. Real Sociedad, el cierre de año en LALIGA y lo que viene en 2027 | JORNADA DIGITAL"
@@ -22573,18 +22585,6 @@
 "f": "2026-10-16",
 "id": "vnFCMYfnVdE",
 "t": "FC Barcelona 5 - 2 Real Betis 2019/20 PARTIDO COMPLETO"
-},
-{
-"c": "LALIGA EA SPORTS",
-"f": "2026-10-16",
-"id": "mrHWk868JFI",
-"t": "El TACONAZO de IÑIGO VICENTE…"
-},
-{
-"c": "LALIGA EA SPORTS",
-"f": "2026-10-16",
-"id": "BYhFnTgwAJU",
-"t": "👀👀👀"
 }
 ],
 "ligue1": [
