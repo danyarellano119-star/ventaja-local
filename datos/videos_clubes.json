@@ -1006,6 +1006,18 @@
 },
 {
 "c": "Arsenal",
+"f": "2026-12-20",
+"id": "ETAebh3rkHs",
+"t": "PERFECT PASSING & KAI HAVERTZ SCORES!"
+},
+{
+"c": "Arsenal",
+"f": "2026-12-20",
+"id": "OFrMw-JMDrs",
+"t": "PIERO HINCAPIE DIVING HEADER VS MAN UTD"
+},
+{
+"c": "Arsenal",
 "f": "2026-12-19",
 "id": "34-yUdMfEBU",
 "t": "ALL SET FOR SHOWDOWN CLASH WITH MANCHESTER UNITED | INSIDE TRAINING | Gunners in full flow"
@@ -1195,21 +1207,27 @@
 "f": "2026-12-12",
 "id": "ELYN922Nhu4",
 "t": "BRINGING THE INTENSITY AHEAD OF BOURNEMOUTH | Inside Training | Back in Premier League action"
-},
-{
-"c": "Arsenal",
-"f": "2026-12-12",
-"id": "lnB65eeQCk8",
-"t": "LATE REISS NELSON HEROICS FOR ARSENAL"
-},
-{
-"c": "Arsenal",
-"f": "2026-12-12",
-"id": "j3ZD9XrxxdA",
-"t": "ALEXIS SANCHEZ FINISHES A COUNTER-ATTACK!"
 }
 ],
 "Atalanta BC": [
+{
+"c": "Atalanta Bergamasca Calcio",
+"f": "2026-12-21",
+"id": "4qODXJUA3A4",
+"t": "Equilibrio alla New Balance Arena | Atalanta-Napoli 2-2 | Highlights 16ª Serie A 2026/27"
+},
+{
+"c": "Atalanta Bergamasca Calcio",
+"f": "2026-12-21",
+"id": "h0DWDvk0n9E",
+"t": "Maurizio Sarri: \"Grande prova caratteriale\" | Atalanta-Napoli 2-2 | 16ª Serie A 26/27-EN SUB"
+},
+{
+"c": "Atalanta Bergamasca Calcio",
+"f": "2026-12-21",
+"id": "6tXIiKJ5RPk",
+"t": "Davide Zappacosta: \"Affrontato una squadra forte\" | Atalanta-Napoli 2-2 | 16ª Serie A 26/27-EN SUB"
+},
 {
 "c": "Atalanta Bergamasca Calcio",
 "f": "2026-12-20",
@@ -1431,24 +1449,6 @@
 "f": "2026-12-09",
 "id": "CmqTQS_oMAw",
 "t": "Riga-Atalanta | Maurizio Sarri: \"Incontri decisivi\" | UECL MD5 League Phase - EN SUB"
-},
-{
-"c": "Atalanta Bergamasca Calcio",
-"f": "2026-12-09",
-"id": "LhY6SIm5QH0",
-"t": "Riga-Atalanta | Gaetano: \"Sarà una partita difficile, come tutte\" | UECL MD5 League Phase - EN SUB"
-},
-{
-"c": "Atalanta Bergamasca Calcio",
-"f": "2026-12-09",
-"id": "KMU1u95OKmU",
-"t": "Riga-Atalanta | L'allenamento della vigilia | UECL League Phase MD5"
-},
-{
-"c": "Atalanta Bergamasca Calcio",
-"f": "2026-12-08",
-"id": "K_2sElUuWfQ",
-"t": "Atalanta e New Balance presentano il Fourth Kit 2026/27! La maglia del Christmas Match 2026!"
 }
 ],
 "Athletico Paranaense": [
@@ -4848,6 +4848,12 @@
 },
 {
 "c": "Feyenoord",
+"f": "2026-12-20",
+"id": "V0VS8gPtdLY",
+"t": "Highlights Feyenoord - FC Twente | Eredivisie 2026-2027"
+},
+{
+"c": "Feyenoord",
 "f": "2026-12-16",
 "id": "RwJEw_5pyyc",
 "t": "WARMING-UP 🔥 | G.V.V.V. - Feyenoord | KNVB Beker 26/27"
@@ -5073,12 +5079,6 @@
 "f": "2026-10-19",
 "id": "rQLOGpACCv8",
 "t": "Highlights De Graafschap - Feyenoord V1 | Eurojackpot Vrouwen Eredivisie 2026-2027"
-},
-{
-"c": "Feyenoord",
-"f": "2026-10-17",
-"id": "hhtk_N5XLuc",
-"t": "Highlights Telstar - Feyenoord | Eredivisie 2026-2027"
 }
 ],
 "Fiorentina": [
@@ -7020,6 +7020,12 @@
 "Ipswich Town": [
 {
 "c": "Ipswich Town FC",
+"f": "2026-12-21",
+"id": "Tp4xTWFcYgs",
+"t": "HIGHLIGHTS | BRIGHTON 4 IPSWICH 0"
+},
+{
+"c": "Ipswich Town FC",
 "f": "2026-12-20",
 "id": "Gt0PWre0fLA",
 "t": "MATCHDAY LIVE | BRIGHTON V TOWN"
@@ -7251,12 +7257,6 @@
 "f": "2026-11-08",
 "id": "NZputnEo6Gs",
 "t": "HIGHLIGHTS | TOWN 1 BOURNEMOUTH 2"
-},
-{
-"c": "Ipswich Town FC",
-"f": "2026-11-07",
-"id": "muoIQD0d4Ek",
-"t": "FLORENTINO AHEAD OF FACING THE CHERRIES"
 }
 ],
 "Juventus": [
@@ -7504,6 +7504,12 @@
 "Leeds United": [
 {
 "c": "Leeds United Official",
+"f": "2026-12-20",
+"id": "nyccGI4BiC4",
+"t": "🎯 DCL pounces on the rebound!"
+},
+{
+"c": "Leeds United Official",
 "f": "2026-12-19",
 "id": "pC19JpkotUc",
 "t": "“A hard fought win” | Daniel Farke reaction | Leeds United 3-0 Fulham"
@@ -7735,12 +7741,6 @@
 "f": "2026-12-05",
 "id": "lhodVnPYiNM",
 "t": "Leeds United 2-1 Ipswich Town | Premier League highlights | Calvert-Lewin 91st-minute winner!"
-},
-{
-"c": "Leeds United Official",
-"f": "2026-12-05",
-"id": "b1nG-vL2Go0",
-"t": "“A top result\" | Dominic Calvert-Lewin reacts to goals | Leeds United 2-1 Ipswich Town"
 }
 ],
 "Lincoln City": [
@@ -7988,6 +7988,12 @@
 "Liverpool": [
 {
 "c": "Liverpool FC",
+"f": "2026-12-21",
+"id": "hTmFH5x741k",
+"t": "Extended Highlights: Liverpool 2-1 Tottenham Hotspur"
+},
+{
+"c": "Liverpool FC",
 "f": "2026-12-20",
 "id": "Iq6_daPdsR0",
 "t": "Cody Gakpo in front of the Kop"
@@ -8219,12 +8225,6 @@
 "f": "2026-12-14",
 "id": "pjRZdBpZm8s",
 "t": "Highlights: Birmingham City 2-4 Liverpool | FOUR Beata Olsson goals in 16 MINUTES! 😳"
-},
-{
-"c": "Liverpool FC",
-"f": "2026-12-14",
-"id": "gcdkjvhOSDU",
-"t": "Coming soon: 'The Kop' | The story of the world's most iconic stand"
 }
 ],
 "Metz": [
@@ -10025,6 +10025,18 @@
 },
 {
 "c": "Real Madrid",
+"f": "2026-12-20",
+"id": "A7DrfZ6e3_A",
+"t": "🤳 JUDE BELLINGHAM HAS A MESSAGE FOR YOU!"
+},
+{
+"c": "Real Madrid",
+"f": "2026-12-20",
+"id": "md9r57AJI7g",
+"t": "HIGHLIGHTS | Deportivo 0-3 Real Madrid | LaLiga"
+},
+{
+"c": "Real Madrid",
 "f": "2026-12-19",
 "id": "rSvNRLdX_jc",
 "t": "🤯 Nothing but screamers at Ciudad Real Madrid!"
@@ -10214,18 +10226,6 @@
 "f": "2026-12-13",
 "id": "n1D4nVQdVj0",
 "t": "⏱️ MINUTO A MINUTO | Real Madrid vs Osasuna | LaLiga"
-},
-{
-"c": "Real Madrid",
-"f": "2026-12-13",
-"id": "xG45UHjwlL8",
-"t": "🫂 When everyone on the team LOVES YOU!"
-},
-{
-"c": "Real Madrid",
-"f": "2026-12-13",
-"id": "dV9FgL5B-J0",
-"t": "🙌 This celebration goes HARD!"
 }
 ],
 "SC Paderborn 07": [
