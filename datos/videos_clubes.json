@@ -970,6 +970,12 @@
 "Arsenal": [
 {
 "c": "Arsenal",
+"f": "2026-12-22",
+"id": "RLaeXE1EaGE",
+"t": "TZOLIS, HINCAPIE AND HAVERTZ SCORE! | EXTENDED HIGHLIGHTS | Arsenal vs Manchester United (3-2) | PL"
+},
+{
+"c": "Arsenal",
 "f": "2026-12-21",
 "id": "0vXdkDaxRcM",
 "t": "BIG BLOCK FROM BIG GABI!"
@@ -1201,12 +1207,6 @@
 "f": "2026-12-13",
 "id": "SHudjY4MS2g",
 "t": "BRUNO GUIMARAES POUNCES & SCORES!"
-},
-{
-"c": "Arsenal",
-"f": "2026-12-13",
-"id": "07YaFAeNbyw",
-"t": "MARTIN ODEGAARD’S PERFECT PENALTY!"
 }
 ],
 "Atalanta BC": [
@@ -1233,6 +1233,18 @@
 "f": "2026-12-21",
 "id": "i4elLs076fw",
 "t": "Il film della partita, Atalanta-Napoli 2-2 | 16ª giornata Serie A 2026/27"
+},
+{
+"c": "Atalanta Bergamasca Calcio",
+"f": "2026-12-21",
+"id": "Y-1mZ7uzDyU",
+"t": "Merenda natalizia alla New Balance Arena per i For Special e i più piccoli del Vivaio"
+},
+{
+"c": "Atalanta Bergamasca Calcio",
+"f": "2026-12-21",
+"id": "Qy32WLwyH4s",
+"t": "Natale alla New Balance Arena per il Settore Giovanile"
 },
 {
 "c": "Atalanta Bergamasca Calcio",
@@ -1437,21 +1449,21 @@
 "f": "2026-12-10",
 "id": "Odcn0AUHqXQ",
 "t": "Riga-Atalanta | Our Starting XI | 2026/27 UECL League Phase MD5"
-},
-{
-"c": "Atalanta Bergamasca Calcio",
-"f": "2026-12-10",
-"id": "b0596ifxTGY",
-"t": "Maurizio Sarri: \"La squadra è stata brava\" | Riga-Atalanta 1-6 | UECL MD5 League Phase-ENG SUBs"
-},
-{
-"c": "Atalanta Bergamasca Calcio",
-"f": "2026-12-10",
-"id": "9_VBL5nFY6I",
-"t": "Parlano Rowe, De Ketelaere ed Éderson | Riga-Atalanta 1-6 | UECL MD5 League Phase ENG SUBs"
 }
 ],
 "Athletico Paranaense": [
+{
+"c": "Athletico Paranaense",
+"f": "2026-12-22",
+"id": "iIdvQl6aD2g",
+"t": "FURACORTES | KLÉBERSON EXPLICA RESENHA COM ROY KEANE"
+},
+{
+"c": "Athletico Paranaense",
+"f": "2026-12-22",
+"id": "QXCtDsIvzAI",
+"t": "FURACORTES | O ATHLETICO DE 2001 E A SELEÇÃO DE 2002"
+},
 {
 "c": "Athletico Paranaense",
 "f": "2026-12-21",
@@ -1679,18 +1691,6 @@
 "f": "2026-12-03",
 "id": "lotmETmsm3A",
 "t": "VARGAS MARCA CONTRA O SÃO PAULO!"
-},
-{
-"c": "Athletico Paranaense",
-"f": "2026-12-02",
-"id": "om9yHWiixmQ",
-"t": "PRÉ-JOGO | ATHLETICO X SÃO PAULO | BRASILEIRÃO 2026"
-},
-{
-"c": "Athletico Paranaense",
-"f": "2026-12-01",
-"id": "djIj4LJSPR8",
-"t": "PIÁS DO CAJU CONCLUEM ENSINO MÉDIO EM PARCERIA DO ATHLETICO COM A ESCOLA AMPLAÇÃO"
 }
 ],
 "Bayern Munich": [
@@ -2906,6 +2906,24 @@
 "Chelsea": [
 {
 "c": "Chelsea Football Club",
+"f": "2026-12-22",
+"id": "Bok8A8zRau0",
+"t": "Chelsea 0-2 Aston Villa | HIGHLIGHTS | Premier League 2026/27"
+},
+{
+"c": "Chelsea Football Club",
+"f": "2026-12-21",
+"id": "AZZ38j2r0Gg",
+"t": "ALONSO reacts post-Villa | Chelsea 0-2 Aston Villa | Premier League 2026/27"
+},
+{
+"c": "Chelsea Football Club",
+"f": "2026-12-21",
+"id": "nD7z0p2qXj4",
+"t": "Leicester City U21 vs Cobham Next Gen | HIGHLIGHTS | Premier League 2 | 2026/27"
+},
+{
+"c": "Chelsea Football Club",
 "f": "2026-12-19",
 "id": "iNgH7WfOAso",
 "t": "NETO and LACROIX step up in darts challenge! 🎯"
@@ -3125,27 +3143,15 @@
 "f": "2026-12-04",
 "id": "KiKsF7pZyp0",
 "t": "Chelsea 2-1 Crystal Palace | HIGHLIGHTS - Extended | Premier League 2026/27"
-},
-{
-"c": "Chelsea Football Club",
-"f": "2026-12-04",
-"id": "y_U9qkXh-Og",
-"t": "Pre-Liverpool training 👊"
-},
-{
-"c": "Chelsea Football Club",
-"f": "2026-12-04",
-"id": "_rofwPZmp_A",
-"t": "Alonso Press Conference | 04/12/26 | Chelsea vs Liverpool | CFC 26/27"
-},
-{
-"c": "Chelsea Football Club",
-"f": "2026-12-03",
-"id": "h3Yj1vgkH1A",
-"t": "NETO celebrates with XABI 🙌"
 }
 ],
 "Corinthians": [
+{
+"c": "Corinthians TV",
+"f": "2026-12-22",
+"id": "ZHrlZy7Rv-M",
+"t": "JOGO COMPLETO: CORINTHIANS 87 X 100 CRUZEIRO BASQUETE | NBB CAIXA 2026/27 | 14ª RODADA"
+},
 {
 "c": "Corinthians TV",
 "f": "2026-12-21",
@@ -3271,12 +3277,6 @@
 "f": "2026-12-16",
 "id": "lHXRMdJ_wWo",
 "t": "ÍDOLOS DA DEMOCRACIA CORINTHIANA PARTICIPAM DE ALMOÇO NO PARQUE SÃO JORGE."
-},
-{
-"c": "Corinthians TV",
-"f": "2026-12-16",
-"id": "ZHrlZy7Rv-M",
-"t": "AO VIVO COM IMAGENS: CORINTHIANS X CRUZEIRO BASQUETE | NBB CAIXA 2026/27 | 14ª RODADA"
 },
 {
 "c": "Corinthians TV",
@@ -4376,6 +4376,12 @@
 },
 {
 "c": "FC Barcelona",
+"f": "2026-12-21",
+"id": "WIr1-9LD1Os",
+"t": "Gavi is so TALENTED 😎 #fcbarcelona #shorts"
+},
+{
+"c": "FC Barcelona",
 "f": "2026-12-20",
 "id": "27vmG0tsm60",
 "t": "This is how we CELEBRATE goals 🎉 #fcbarcelona #shorts"
@@ -4589,12 +4595,6 @@
 "f": "2026-12-15",
 "id": "rNeWayyvLDc",
 "t": "Thanks for the warm welcome, culers! ❤️  #fcbarcelona #football #shorts #short"
-},
-{
-"c": "FC Barcelona",
-"f": "2026-12-14",
-"id": "xv_LXOIblio",
-"t": "Sorry, the coach told me not to let anyone through! 🤭 #fcbarcelona #football #cubarsi #shorts"
 }
 ],
 "Fenerbahçe SK": [
@@ -5326,6 +5326,12 @@
 "Flamengo": [
 {
 "c": "Flamengo TV",
+"f": "2026-12-22",
+"id": "feVbAgxnSAg",
+"t": "🔴 AO VIVO: FLAMENGO x OSASCO | NBB - 21/12"
+},
+{
+"c": "Flamengo TV",
 "f": "2026-12-21",
 "id": "LDzQbucD78o",
 "t": "ESTRUTURA, SINTONIA E FLAMENGO ACIMA DE TUDO! ❤️🖤"
@@ -5335,6 +5341,12 @@
 "f": "2026-12-21",
 "id": "zpgYan-Nzs8",
 "t": "Joaquín Papa estuda português: \"espero não virar meme\""
+},
+{
+"c": "Flamengo TV",
+"f": "2026-12-21",
+"id": "pmGKTI_psH8",
+"t": "TOP 10 DRIBLES DO FLAMENGO NO BRASILEIRÃO 2026"
 },
 {
 "c": "Flamengo TV",
@@ -5551,18 +5563,6 @@
 "f": "2026-12-16",
 "id": "zDnOP5RVzlE",
 "t": "O BP ABRIU O JOGO SOBRE O BASTIDOR DA ESCOLHA DO NOVO TREINADOR!"
-},
-{
-"c": "Flamengo TV",
-"f": "2026-12-16",
-"id": "ZlkVyUWTGrM",
-"t": "A CHEGADA DE JOAQUÍN PAPA É O ASSUNTO DA SEMANA NO FLAPRESS!  #flamengo #flamengotv  #futebol"
-},
-{
-"c": "Flamengo TV",
-"f": "2026-12-16",
-"id": "CII_X4gifiQ",
-"t": "CLIMA FORA DE CASA, QUALIDADE DO ELENCO E O TÍTULO DO BRASILEIRÃO 2026: PAPO DO ARRASCA! 🔴⚫"
 }
 ],
 "Fluminense": [
@@ -5580,9 +5580,15 @@
 },
 {
 "c": "Fluminense Football Club",
-"f": "2026-12-20",
+"f": "2026-12-21",
 "id": "cna-PSOnGPw",
 "t": "AO VIVO - FLUMINENSE x CRUZ AZUL (MEX) | COPA XERÉM 2026 | 5ª RODADA"
+},
+{
+"c": "Fluminense Football Club",
+"f": "2026-12-21",
+"id": "dznCALTJ7qU",
+"t": "TOP 10 DEFESAS DO GOLEIRO FÁBIO EM 2026"
 },
 {
 "c": "Fluminense Football Club",
@@ -5799,12 +5805,6 @@
 "f": "2026-12-01",
 "id": "AwABdjmJAtI",
 "t": "FLUMINENSE SE PREPARA PARA A ÚLTIMA PARTIDA DA TEMPORADA NO CT CARLOS CASTILHO"
-},
-{
-"c": "Fluminense Football Club",
-"f": "2026-12-01",
-"id": "h3tan_ujJAY",
-"t": "FLUMINENSE CAMPEÃO CARIOCA FEMININO! 🏆🔥 TÉCNICO SAULO SILVA COMEMORA TÍTULO!"
 }
 ],
 "Fulham": [
@@ -6838,6 +6838,12 @@
 },
 {
 "c": "Inter",
+"f": "2026-12-21",
+"id": "zDrjsv45qd4",
+"t": "All pictures lead us 𝐡𝐞𝐫𝐞 🖤💙"
+},
+{
+"c": "Inter",
 "f": "2026-12-20",
 "id": "Mg63nB8vhzA",
 "t": "INTER-LAZIO | PRE MATCH LIVE SHOW 🖤💙"
@@ -7009,12 +7015,6 @@
 "f": "2026-12-18",
 "id": "oToRoANAi_w",
 "t": "The matchday 𝗲𝗻𝘁𝗿𝗮𝗻𝗰𝗲 ⚡️"
-},
-{
-"c": "Inter",
-"f": "2026-12-18",
-"id": "EyPbAWstQ0o",
-"t": "Roberto - Class"
 }
 ],
 "Ipswich Town": [
@@ -9050,6 +9050,18 @@
 },
 {
 "c": "TV Palmeiras Sportingbet",
+"f": "2026-12-21",
+"id": "DqA8rGsPIu0",
+"t": "CAMPEÃS DO PAULISTÃO F! FESTA DO PALMEIRAS NO CAMPO!"
+},
+{
+"c": "TV Palmeiras Sportingbet",
+"f": "2026-12-21",
+"id": "e-PdCnpJRmE",
+"t": "ROBSON COMENTA VOLTA E CRIAS INTENSIFICAM A PREPARAÇÃO!"
+},
+{
+"c": "TV Palmeiras Sportingbet",
 "f": "2026-12-20",
 "id": "vDGPf8LzBi4",
 "t": "GLÓRIA ETERNA: A TRAJETÓRIA DO VERDÃO ATÉ O TÍTULO DA LIBERTADORES 2026"
@@ -9251,18 +9263,6 @@
 "f": "2026-12-11",
 "id": "3sDWSuDYotA",
 "t": "AO VIVO DO CATAR! TREINO DO PALMEIRAS ANTES DO JOGO CONTRA O MAMELODI SUNDOWNS"
-},
-{
-"c": "TV Palmeiras Sportingbet",
-"f": "2026-12-11",
-"id": "VGmn2JLTSKI",
-"t": "A EXPERIÊNCIA MAIS DIFERENTE DA VIAGEM PELO CATAR!🐪🏜️"
-},
-{
-"c": "TV Palmeiras Sportingbet",
-"f": "2026-12-11",
-"id": "GE-A8CkCmPY",
-"t": "ROLÊ DE CAMELO NO CATAR COM A TV PALMEIRAS!"
 }
 ],
 "Paris FC": [
@@ -9759,15 +9759,45 @@
 },
 {
 "c": "Real Betis Balompié",
-"f": "2026-12-20",
-"id": "AXQpm7Asrks",
-"t": "🚨 DIRECTO | Rueda de prensa de Manuel Pellegrini previa al #AthleticRealBetis ⚽💚"
+"f": "2026-12-21",
+"id": "HCDNNbnPtVk",
+"t": "🚨 DIRECTO | Athletic Club - Real Betis Balompié ⚽💚 | VÍVELO CON NOSOTROS"
+},
+{
+"c": "Real Betis Balompié",
+"f": "2026-12-21",
+"id": "EEILm_bi8DU",
+"t": "Las reacciones de Pellegrini, Bartra, Roca y Junior tras el #AthleticRealBetis 🗣️🎙️ | Real BETIS"
+},
+{
+"c": "Real Betis Balompié",
+"f": "2026-12-21",
+"id": "3ykkhryCvG4",
+"t": "¡Isco a punto de marcar el segundo! 😮‍💨 #laligahighlights"
+},
+{
+"c": "Real Betis Balompié",
+"f": "2026-12-21",
+"id": "y469PkOZP4U",
+"t": "¡Un corte espectacular! ⛔ #LaLigaHighlights"
+},
+{
+"c": "Real Betis Balompié",
+"f": "2026-12-21",
+"id": "1eo-sCwrysk",
+"t": "Báilalo, Nelson 🕺 #LaLigaHighlights"
+},
+{
+"c": "Real Betis Balompié",
+"f": "2026-12-21",
+"id": "plbj8LP1444",
+"t": "¡Siempre a tu lado, Betis! 💚"
 },
 {
 "c": "Real Betis Balompié",
 "f": "2026-12-20",
-"id": "HCDNNbnPtVk",
-"t": "🚨 DIRECTO | Athletic Club - Real Betis Balompié ⚽💚 | VÍVELO CON NOSOTROS"
+"id": "AXQpm7Asrks",
+"t": "🚨 DIRECTO | Rueda de prensa de Manuel Pellegrini previa al #AthleticRealBetis ⚽💚"
 },
 {
 "c": "Real Betis Balompié",
@@ -9960,36 +9990,6 @@
 "f": "2026-12-12",
 "id": "Gtnic6q3s4E",
 "t": "Resumen del partido Real Betis - Real Racing Club | HIGHLIGHTS | Real BETIS Balompié"
-},
-{
-"c": "Real Betis Balompié",
-"f": "2026-12-12",
-"id": "utFeSJ4Ii8I",
-"t": "Las reacciones de Pellegrini, Fran García y Aitor Ruibal tras el #RealBetisRacing 🗣🎙 | Real BETIS"
-},
-{
-"c": "Real Betis Balompié",
-"f": "2026-12-12",
-"id": "aISYOzXr7Mg",
-"t": "MAGISCO 💚 #LaLigaHighlights"
-},
-{
-"c": "Real Betis Balompié",
-"f": "2026-12-11",
-"id": "pmF7iyAm0LA",
-"t": "🚨 DIRECTO | Rueda de prensa de Manuel Pellegrini previa al #RealBetisRacing ⚽💚"
-},
-{
-"c": "Real Betis Balompié",
-"f": "2026-12-11",
-"id": "tPWbOT11Cnw",
-"t": "Todo lo que pasó en el #RealBetisComo ⚽📺 | BETIS DAY | Real BETIS Balompié"
-},
-{
-"c": "Real Betis Balompié",
-"f": "2026-12-10",
-"id": "bqxGxhXFkfo",
-"t": "Resumen del partido Real Betis - FC Como 1907 | HIGHLIGHTS | Real BETIS Balompié"
 }
 ],
 "Real Madrid": [
@@ -10016,6 +10016,18 @@
 "f": "2026-12-21",
 "id": "t-uBb2WtPaA",
 "t": "Adele or Rihanna? Real Madrid players pick Christmas table guests! 🍽️"
+},
+{
+"c": "Real Madrid",
+"f": "2026-12-21",
+"id": "SRZfeZisCF0",
+"t": "Guess the goal: AUDIO ONLY 🎧⚽️"
+},
+{
+"c": "Real Madrid",
+"f": "2026-12-21",
+"id": "lOpPJVrAH_g",
+"t": "Can Real Madrid players GUESS THE GOAL from the audio only?"
 },
 {
 "c": "Real Madrid",
@@ -10220,18 +10232,6 @@
 "f": "2026-12-15",
 "id": "gPNAM6sz-nw",
 "t": "👏 An EXQUISITE team move and... GOAL!"
-},
-{
-"c": "Real Madrid",
-"f": "2026-12-14",
-"id": "Mc98RQBT3kE",
-"t": "🤯 VINI JR. REACTION to his BANGER against OSASUNA"
-},
-{
-"c": "Real Madrid",
-"f": "2026-12-14",
-"id": "80LB7Mfujk8",
-"t": "🔥 VINI JR. REACTS TO HIS GOLAZO & EXCLUSIVE INTERVIEWS! | Real Madrid 5-0 Osasuna | Diaries"
 }
 ],
 "SC Paderborn 07": [
@@ -10987,6 +10987,18 @@
 },
 {
 "c": "Sevilla FC",
+"f": "2026-12-21",
+"id": "GduecvLQJn4",
+"t": "Las reacciones del banquillo a los goles ante el Racing 🤩🤩🤩 #laligahighlights #sevillafc"
+},
+{
+"c": "Sevilla FC",
+"f": "2026-12-21",
+"id": "zofw7RpBmRw",
+"t": "Última alegría del año: el Sevilla FC-Real Racing Club de Santander, desde dentro"
+},
+{
+"c": "Sevilla FC",
 "f": "2026-12-20",
 "id": "c95Bk9lj3Mk",
 "t": "🤩 Debut, gol, y pasillito incluido 🤍❤️#SevillaRacing"
@@ -11188,18 +11200,6 @@
 "f": "2026-12-13",
 "id": "WgGIgRYecOw",
 "t": "RCD Espanyol - Sevilla FC Femenino (2-0) LIGA F Moeve | Resumen"
-},
-{
-"c": "Sevilla FC",
-"f": "2026-12-13",
-"id": "wXeR4QnSIH4",
-"t": "Sevilla Atlético vs Xerez CD (0-0) Segunda Federación | Resumen"
-},
-{
-"c": "Sevilla FC",
-"f": "2026-12-12",
-"id": "jHC2cajxBIU",
-"t": "Seguir, seguir y seguir. Siempre juntos 🤍❤️#ElcheSevilla"
 }
 ],
 "Sheffield United": [
