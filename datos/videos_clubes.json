@@ -14,6 +14,12 @@
 },
 {
 "c": "AC Milan",
+"f": "2026-12-21",
+"id": "OLhE-ORw5OA",
+"t": "PULISIC a segno al Maradona | Napoli-Milan 1-1 | Full Match Serie A"
+},
+{
+"c": "AC Milan",
 "f": "2026-12-20",
 "id": "rBnkN3yyU2g",
 "t": "PULISIC timbra il 50° gol in rossonero | Milan-Como 1-1 | Extended Highlights Serie A"
@@ -233,12 +239,6 @@
 "f": "2026-12-17",
 "id": "dHWyMbaI1GI",
 "t": "ASMR Alza il volume e entra sul set con Diego Moreira🎄🎧"
-},
-{
-"c": "AC Milan",
-"f": "2026-12-17",
-"id": "0Jwv9iwnqIk",
-"t": "Rovesciata in allenamento 🤸‍♂️ | Diawara"
 }
 ],
 "AC Monza": [
@@ -976,6 +976,24 @@
 },
 {
 "c": "Arsenal",
+"f": "2026-12-22",
+"id": "man337y3uqA",
+"t": "PIERO HINCAPIE READ IT PERFECTLY!"
+},
+{
+"c": "Arsenal",
+"f": "2026-12-22",
+"id": "C9zw-GEwIAI",
+"t": "DAVID RAYA CLAWS IT AWAY!"
+},
+{
+"c": "Arsenal",
+"f": "2026-12-22",
+"id": "8TmiytUQzMg",
+"t": "EZRI KONSA & BIG GABI IN SYNC!"
+},
+{
+"c": "Arsenal",
 "f": "2026-12-21",
 "id": "0vXdkDaxRcM",
 "t": "BIG BLOCK FROM BIG GABI!"
@@ -1189,24 +1207,6 @@
 "f": "2026-12-14",
 "id": "TPDYlzcDS7Y",
 "t": "50 ARSENAL GOALS! Every Martin Odegaard Goal For The Gunners"
-},
-{
-"c": "Arsenal",
-"f": "2026-12-13",
-"id": "WtS3cN-MMds",
-"t": "PERFECT CAZORLA PASS AS RAMSEY SCORES!"
-},
-{
-"c": "Arsenal",
-"f": "2026-12-13",
-"id": "F30HdS-A37M",
-"t": "MARTIN ODEGAARD’S 50TH ARSENAL GOAL!"
-},
-{
-"c": "Arsenal",
-"f": "2026-12-13",
-"id": "SHudjY4MS2g",
-"t": "BRUNO GUIMARAES POUNCES & SCORES!"
 }
 ],
 "Atalanta BC": [
@@ -1696,6 +1696,96 @@
 "Bayern Munich": [
 {
 "c": "Bayern",
+"f": "2026-12-22",
+"id": "mKLx5n5ZUG0",
+"t": "Woche der Aus- und Weiterbildung: Zügel in die Hand nehmen - Pferdewirt (DGS)"
+},
+{
+"c": "Bayern",
+"f": "2026-12-22",
+"id": "mFF8AtIXx_E",
+"t": "Woche der Aus- und Weiterbildung: Sicher durchs Leben gehen - Orthopädieschuhmacherin (DGS)"
+},
+{
+"c": "Bayern",
+"f": "2026-12-22",
+"id": "zmA5eI6ococ",
+"t": "Woche der Aus- und Weiterbildung: Kleine Chips, große Wirkung - Mikrotechnologin (DGS)"
+},
+{
+"c": "Bayern",
+"f": "2026-12-22",
+"id": "IFVY3OubtGQ",
+"t": "Woche der Aus- und Weiterbildung: In der JVA positives bewirken - Meister im Schreinerhandwerk (DGS)"
+},
+{
+"c": "Bayern",
+"f": "2026-12-22",
+"id": "z_yEn2otU1M",
+"t": "Woche der Aus- und Weiterbildung: Kreatives Vernetzen - Fachinformatikerin - Systemintegration (DGS)"
+},
+{
+"c": "Bayern",
+"f": "2026-12-22",
+"id": "hGHXAj1QEAs",
+"t": "Weihnachtsgrüße für die in Bayern stationierten US-Soldaten - Bayern"
+},
+{
+"c": "Bayern",
+"f": "2026-12-22",
+"id": "qqmOAOYBdjM",
+"t": "Woche der Aus- und Weiterbildung: Einen frischen Glanz verpassen - Fahrzeuglackierer (DGS)"
+},
+{
+"c": "Bayern",
+"f": "2026-12-22",
+"id": "necNDgUZGcU",
+"t": "Woche der Aus- und Weiterbildung: So funkeln wie Edelsteine - Edelsteinfasser (DGS)"
+},
+{
+"c": "Bayern",
+"f": "2026-12-22",
+"id": "xLQfbV41s6U",
+"t": "Woche der Aus- und Weiterbildung: Kommunikation ist alles - Büromanagement (DGS)"
+},
+{
+"c": "Bayern",
+"f": "2026-12-22",
+"id": "4va7dEXKLn0",
+"t": "Woche der Aus- und Weiterbildung: Menschen beim letzten Weg begleiten - Bestattungsfachkraft (DGS)"
+},
+{
+"c": "Bayern",
+"f": "2026-12-22",
+"id": "ET8ryaRdiW4",
+"t": "Woche der Aus- und Weiterbildung: Bloß nichts anbrennen lassen - Bäcker (DGS)"
+},
+{
+"c": "Bayern",
+"f": "2026-12-22",
+"id": "MSMZrHPJ7ew",
+"t": "Woche der Aus- und Weiterbildung: Zügel in die Hand nehmen - Pferdewirt (AD)"
+},
+{
+"c": "Bayern",
+"f": "2026-12-22",
+"id": "khQSEANifeY",
+"t": "Woche der Aus- und Weiterbildung: Sicher durchs Leben gehen - Orthopädieschuhmacherin (AD)"
+},
+{
+"c": "Bayern",
+"f": "2026-12-22",
+"id": "8qswwQsj6nQ",
+"t": "Woche der Aus- und Weiterbildung: Kleine Chips, große Wirkung - Mikrotechnologin (AD)"
+},
+{
+"c": "Bayern",
+"f": "2026-12-22",
+"id": "MZyx2ZB5-IU",
+"t": "Woche der Aus- und Weiterbildung: In der JVA positives bewirken - Meister im Schreinerhandwerk (AD)"
+},
+{
+"c": "Bayern",
 "f": "2026-12-21",
 "id": "yaisJFW1G8A",
 "t": "Auslieferungsfahrt „Essen auf Rädern“ - Bayern"
@@ -1843,96 +1933,6 @@
 "f": "2026-12-10",
 "id": "qHmP7kcoCOU",
 "t": "Woche der Aus- und Weiterbildung: Einen frischen Glanz verpassen - Fahrzeuglackierer"
-},
-{
-"c": "Bayern",
-"f": "2026-12-10",
-"id": "2DkC9G8Wq9Y",
-"t": "Woche der Aus- und Weiterbildung: So funkeln wie Edelsteine - Edelsteinfasser"
-},
-{
-"c": "Bayern",
-"f": "2026-12-10",
-"id": "fcSyrMFgdh0",
-"t": "Woche der Aus- und Weiterbildung: Kommunikation ist alles - Büromanagement"
-},
-{
-"c": "Bayern",
-"f": "2026-12-10",
-"id": "XcV07vFL3Eo",
-"t": "Woche der Aus- und Weiterbildung: Menschen auf ihrem letzten Weg begleiten - Bestattungsfachkraft"
-},
-{
-"c": "Bayern",
-"f": "2026-12-10",
-"id": "DBbrboyezX4",
-"t": "Woche der Aus- und Weiterbildung: Bloß nichts anbrennen lassen - Bäcker"
-},
-{
-"c": "Bayern",
-"f": "2026-12-09",
-"id": "I_gn-zch7s4",
-"t": "Erweiterungsgelände Nord am Universitätsklinikum Würzburg | Bayern"
-},
-{
-"c": "Bayern",
-"f": "2026-12-08",
-"id": "8ijtDWhVKog",
-"t": "Pressekonferenz nach der Kabinettssitzung (08.12.2026) - Bayern"
-},
-{
-"c": "Bayern",
-"f": "2026-12-08",
-"id": "o2WjhvWvTuc",
-"t": "Video in Gebärdensprache: Pressekonferenz nach der Kabinettssitzung (08.12.2026) - Bayern"
-},
-{
-"c": "Bayern",
-"f": "2026-12-07",
-"id": "1ZOEDjBWwkM",
-"t": "67. Sitzung der „Denkfabrik Legal Tech“ am 27. November 2026 - Bayern"
-},
-{
-"c": "Bayern",
-"f": "2026-12-06",
-"id": "PCTphVpFVyI",
-"t": "Christbaum für die Staatskanzlei - Bayern"
-},
-{
-"c": "Bayern",
-"f": "2026-12-05",
-"id": "qTKnMzjwBaU",
-"t": "Tag des Ehrenamtes - Bayern"
-},
-{
-"c": "Bayern",
-"f": "2026-12-05",
-"id": "nC5EGJbk4h0",
-"t": "125 Jahre Walt Disney - Bayern"
-},
-{
-"c": "Bayern",
-"f": "2026-12-04",
-"id": "8tnVN1ul4q8",
-"t": "Bayern hat ein neues Büro in Polen 🇵🇱 - Bayern"
-},
-{
-"c": "Bayern",
-"f": "2026-12-03",
-"id": "FJJnFfmfhdY",
-"t": "Tierpark Hellabrunn: Spatenstich für Anlage der Großen Pandas - Bayern"
-},
-{
-"c": "Bayern",
-"f": "2026-12-03",
-"id": "frSMgQP7u1k",
-"t": "Weihnachten Spielzeugland.Bayern - Bayern"
-},
-{
-"c": "Bayern",
-"f": "2026-12-01",
-"id": "MgCABmtFXiI",
-"t": "Schienenverkehr: „Die Bahn muss schneller und pünktlicher werden\" - Bayern"
 }
 ],
 "Blackburn Rovers": [
@@ -5810,6 +5810,12 @@
 "Fulham": [
 {
 "c": "Fulham Football Club",
+"f": "2026-12-22",
+"id": "MgZUSrZO3BU",
+"t": "Fulham Fix | Episode 60 | Kit Symons"
+},
+{
+"c": "Fulham Football Club",
 "f": "2026-12-21",
 "id": "u3PMaV00Chw",
 "t": "Who’s the quickest at the Cottage? ⚫⚪"
@@ -6041,12 +6047,6 @@
 "f": "2026-11-07",
 "id": "W0mJ8IcsSSY",
 "t": "Muniz Levels Late 🇧🇷 | Fulham 1-1 Newcastle | Premier League Highlights"
-},
-{
-"c": "Fulham Football Club",
-"f": "2026-11-06",
-"id": "k4SToip6Dmw",
-"t": "The players were buzzing for Josh King. 🤍"
 }
 ],
 "Galatasaray SK": [
@@ -6778,6 +6778,18 @@
 "Inter": [
 {
 "c": "Inter",
+"f": "2026-12-22",
+"id": "HuIEM-jWWsU",
+"t": "Supercoppa glory days: 2022/23 season 🎞️"
+},
+{
+"c": "Inter",
+"f": "2026-12-22",
+"id": "TgJxird4Lnw",
+"t": "EP. 106 | Beppe - I baffi"
+},
+{
+"c": "Inter",
 "f": "2026-12-21",
 "id": "k5RcgzP8xaU",
 "t": "EP. 105 | Matias - La grinta"
@@ -7003,18 +7015,6 @@
 "f": "2026-12-18",
 "id": "fn7w4z9WSuU",
 "t": "GO GO GO GUYS 💪🖤💙 @qatarairways"
-},
-{
-"c": "Inter",
-"f": "2026-12-18",
-"id": "63_TE4GylkA",
-"t": "Scenery check 👀✅"
-},
-{
-"c": "Inter",
-"f": "2026-12-18",
-"id": "oToRoANAi_w",
-"t": "The matchday 𝗲𝗻𝘁𝗿𝗮𝗻𝗰𝗲 ⚡️"
 }
 ],
 "Ipswich Town": [
@@ -7262,6 +7262,12 @@
 "Juventus": [
 {
 "c": "Juventus",
+"f": "2026-12-22",
+"id": "mGDCqJuN5VY",
+"t": "A SPECIAL MEETING WITH HIS JUVENTUS HEROES! ✨"
+},
+{
+"c": "Juventus",
 "f": "2026-12-21",
 "id": "bnNp_unv6ec",
 "t": "ÇELIK’S GOAL-SAVING CLEARANCE"
@@ -7493,12 +7499,6 @@
 "f": "2026-12-19",
 "id": "e-vqu7L1LEk",
 "t": "NICK WOLTEMADE DOUBLES 🔥 Roma 0-2 Juventus"
-},
-{
-"c": "Juventus",
-"f": "2026-12-19",
-"id": "liCmda2GOnM",
-"t": "Let’s go Randal! 🔥 Roma 0-1 Juventus"
 }
 ],
 "Leeds United": [
@@ -7988,6 +7988,12 @@
 "Liverpool": [
 {
 "c": "Liverpool FC",
+"f": "2026-12-22",
+"id": "-aRegsL7dps",
+"t": "BEST behind-the-scenes access! Inside Anfield: Liverpool 2-1 Spurs"
+},
+{
+"c": "Liverpool FC",
 "f": "2026-12-21",
 "id": "hTmFH5x741k",
 "t": "Extended Highlights: Liverpool 2-1 Tottenham Hotspur"
@@ -8219,12 +8225,6 @@
 "f": "2026-12-16",
 "id": "SfWftUSoXCc",
 "t": "Highlights: Liverpool 4-2 Bournemouth | Munoz double, McConnell & Nyoni send Reds into semi-final"
-},
-{
-"c": "Liverpool FC",
-"f": "2026-12-16",
-"id": "Mc4jeb5BloE",
-"t": "Semi-final bound! 😍"
 }
 ],
 "Metz": [
@@ -10237,6 +10237,12 @@
 "SC Paderborn 07": [
 {
 "c": "SC Paderborn 07 TV (official)",
+"f": "2026-12-22",
+"id": "jsjRMBsqVo8",
+"t": "Weihnachtsbegriffe erraten 🗯️"
+},
+{
+"c": "SC Paderborn 07 TV (official)",
 "f": "2026-12-21",
 "id": "Liybzu63Mj8",
 "t": "Kann man mal so machen😮‍💨"
@@ -10468,12 +10474,6 @@
 "f": "2026-12-09",
 "id": "Mp1KlHglBRE",
 "t": "Das lassen wir mal so stehen🫣"
-},
-{
-"c": "SC Paderborn 07 TV (official)",
-"f": "2026-12-08",
-"id": "g1e-tu9kyLg",
-"t": "8 am 8. in Aue 🎁"
 }
 ],
 "SV 07 Elversberg": [
