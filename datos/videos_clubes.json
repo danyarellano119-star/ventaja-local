@@ -1472,6 +1472,18 @@
 },
 {
 "c": "Athletico Paranaense",
+"f": "2026-12-22",
+"id": "R-BRsPoZDCw",
+"t": "FURACORTES | NO CALDEIRÃO, É DIFERENTE!"
+},
+{
+"c": "Athletico Paranaense",
+"f": "2026-12-22",
+"id": "3WWTatIviTs",
+"t": "FURACORTES | A DUPLA ALEX MINEIRO E KLÉBER PEREIRA!"
+},
+{
+"c": "Athletico Paranaense",
 "f": "2026-12-21",
 "id": "spKtOAcJeCA",
 "t": "KLÉBERSON | FURACAST ESPECIAL | 25 ANOS DO BRASILEIRÃO DE 2001"
@@ -1679,18 +1691,6 @@
 "f": "2026-12-03",
 "id": "44Z8rVUsMhM",
 "t": "COLETIVA PÓS-JOGO | ODAIR HELLMANN | ATHLETICO 1 X 1 SÃO PAULO | BRASILEIRÃO 2026"
-},
-{
-"c": "Athletico Paranaense",
-"f": "2026-12-03",
-"id": "iE3EOidEkq8",
-"t": "ATHLETICO PARANAENSE X SÃO PAULO - BRASILEIRÃO 2026 | RODADA 38 | TRANSMISSÃO EM ÁUDIO"
-},
-{
-"c": "Athletico Paranaense",
-"f": "2026-12-03",
-"id": "--4bz-ahgVg",
-"t": "ATHLETICO 1 X 1 SÃO PAULO | MELHORES MOMENTOS | BRASILEIRÃO 2026"
 }
 ],
 "Bayern Munich": [
@@ -2422,7 +2422,7 @@
 "Burnley": [
 {
 "c": "Burnley Football Club",
-"f": "2026-12-22",
+"f": "2026-12-23",
 "id": "LL0vh4ra2hc",
 "t": "Fabio Celestini's Press Conference Ahead of Boxing Day Bolton Clash | PRESS | Bolton v Burnley"
 },
@@ -2906,6 +2906,12 @@
 "Chelsea": [
 {
 "c": "Chelsea Football Club",
+"f": "2026-12-23",
+"id": "50SwZ_a-xqM",
+"t": "Chelsea 0-2 Aston Villa | HIGHLIGHTS - Extended | Premier League 2026/27"
+},
+{
+"c": "Chelsea Football Club",
 "f": "2026-12-22",
 "id": "Bok8A8zRau0",
 "t": "Chelsea 0-2 Aston Villa | HIGHLIGHTS | Premier League 2026/27"
@@ -3137,12 +3143,6 @@
 "f": "2026-12-05",
 "id": "N8GezmFk0cY",
 "t": "ESTEVAO and EMEGHA dancing 🕺"
-},
-{
-"c": "Chelsea Football Club",
-"f": "2026-12-04",
-"id": "KiKsF7pZyp0",
-"t": "Chelsea 2-1 Crystal Palace | HIGHLIGHTS - Extended | Premier League 2026/27"
 }
 ],
 "Corinthians": [
@@ -5350,6 +5350,18 @@
 },
 {
 "c": "Flamengo TV",
+"f": "2026-12-22",
+"id": "QGjAB3D3vAY",
+"t": "🔴 AO VIVO: FLAMENGO x SÃO CAETANO | SUPERLIGA B DE VOLEIBOL FEMININO (22/12/26)"
+},
+{
+"c": "Flamengo TV",
+"f": "2026-12-22",
+"id": "sGbPabLuuxs",
+"t": "🔴 AO VIVO: FLAMENGO x PINHEIROS | NBB - 23/12"
+},
+{
+"c": "Flamengo TV",
 "f": "2026-12-21",
 "id": "LDzQbucD78o",
 "t": "ESTRUTURA, SINTONIA E FLAMENGO ACIMA DE TUDO! ❤️🖤"
@@ -5551,21 +5563,15 @@
 "f": "2026-12-17",
 "id": "_AL_lZzwwUQ",
 "t": "Como o Urubu deixou de ser provocação rival e virou o maior símbolo da Nação! 🔴⚫"
-},
-{
-"c": "Flamengo TV",
-"f": "2026-12-17",
-"id": "EReDCqBWLRQ",
-"t": "Wagner Moura no filme do Flamengo? José Padilha abriu o jogo e convocou a Nação! 🔴⚫🎬"
-},
-{
-"c": "Flamengo TV",
-"f": "2026-12-16",
-"id": "QGjAB3D3vAY",
-"t": "🔴 AO VIVO: FLAMENGO x SÃO CAETANO | SUPERLIGA B DE VOLEIBOL FEMININO (22/12/26)"
 }
 ],
 "Fluminense": [
+{
+"c": "Fluminense Football Club",
+"f": "2026-12-23",
+"id": "yG--Uy1yFaY",
+"t": "FLUTV NEWS: ÚLTIMO JORNAL DA TEMPORADA COM TÍTULO E MAIS"
+},
 {
 "c": "Fluminense Football Club",
 "f": "2026-12-21",
@@ -5799,12 +5805,6 @@
 "f": "2026-12-02",
 "id": "ZaySrdXXA2U",
 "t": "FLUTV NEWS: CAMPEÃO CARIOCA, EXCLUSIVA COM GUGA E MAIS!"
-},
-{
-"c": "Fluminense Football Club",
-"f": "2026-12-01",
-"id": "AwABdjmJAtI",
-"t": "FLUMINENSE SE PREPARA PARA A ÚLTIMA PARTIDA DA TEMPORADA NO CT CARLOS CASTILHO"
 }
 ],
 "Fulham": [
@@ -6778,6 +6778,24 @@
 "Inter": [
 {
 "c": "Inter",
+"f": "2026-12-23",
+"id": "8fn_xXXfLk8",
+"t": "INTER SCONFITTA A SAN SIRO, LA SUPERCOPPA È DELLA LAZIO | INTER 1-2 LAZIO | HIGHLIGHTS 📹🖤💙"
+},
+{
+"c": "Inter",
+"f": "2026-12-23",
+"id": "xnr9NRvymvc",
+"t": "PROVEDEL E SPENCE: \"RICORDIAMO QUESTA SERATA PER RIPARTIRE ANCORA PIÙ FORTE\" 🎙️ | INTERVIEWS 🖤💙"
+},
+{
+"c": "Inter",
+"f": "2026-12-23",
+"id": "VGJ8AhpjR2M",
+"t": "CHIVU: \"C'È AMAREZZA: TRASFORMIAMO LA RABBIA IN ENERGIA POSITIVA\" 🎙️ | INTERVIEWS 🖤💙"
+},
+{
+"c": "Inter",
 "f": "2026-12-22",
 "id": "HuIEM-jWWsU",
 "t": "Supercoppa glory days: 2022/23 season 🎞️"
@@ -6835,6 +6853,12 @@
 "f": "2026-12-22",
 "id": "03LaHZ98aG8",
 "t": "𝐹𝑟𝑎𝑚𝑒 𝑏𝑦 𝑓𝑟𝑎𝑚𝑒 🖼️"
+},
+{
+"c": "Inter",
+"f": "2026-12-22",
+"id": "_sA3AZMIEBE",
+"t": "INTER FALL TO LAZIO AT SAN SIRO IN SUPERCOPPA FINAL | INTER 1-2 LAZIO | HIGHLIGHTS 📹🖤💙"
 },
 {
 "c": "Inter",
@@ -6991,30 +7015,6 @@
 "f": "2026-12-19",
 "id": "XScvL_fQipg",
 "t": "Delicate. Beautiful. BARE 🤌"
-},
-{
-"c": "Inter",
-"f": "2026-12-19",
-"id": "8CxLoEyM3Fs",
-"t": "EP. 103 | Hector - L'uno"
-},
-{
-"c": "Inter",
-"f": "2026-12-19",
-"id": "rgp-UT7OyBs",
-"t": "L'INTER DILAGA A LECCE CON UN NETTO 1-5 🌟 | LECCE 1-5 INTER | HIGHLIGHTS 📹🖤💙"
-},
-{
-"c": "Inter",
-"f": "2026-12-19",
-"id": "iGicvA0GB1g",
-"t": "Save after save 😮‍💨🧤"
-},
-{
-"c": "Inter",
-"f": "2026-12-19",
-"id": "yMw33OteYmQ",
-"t": "Smiles all around for our 𝐅𝐚𝐧𝐭𝐚𝐬𝐭𝐢𝐜 𝟒 😁"
 }
 ],
 "Ipswich Town": [
