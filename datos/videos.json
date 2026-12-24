@@ -2,6 +2,18 @@
 "brasileirao": [
 {
 "c": "CazéTV",
+"f": "2026-12-24",
+"id": "fggWFaT2K2A",
+"t": "COPA DO MUNDO DE ESQUI ALPINO - MADONNA DI CAMPIGLIO - SLALOM | EVENTOS ESPECIAIS 2026"
+},
+{
+"c": "CazéTV",
+"f": "2026-12-24",
+"id": "FmiuCWr4nn4",
+"t": "QUADRA ABERTA | THIAGO MONTEIRO EP. 23 - CHALLENGER BRASÍLIA"
+},
+{
+"c": "CazéTV",
 "f": "2026-12-23",
 "id": "9c2GARO6IGg",
 "t": "FÁBIO É DE OUTRO MUNDO! ABSURDO!!"
@@ -83,6 +95,12 @@
 "f": "2026-12-23",
 "id": "GHEDRBjN7BQ",
 "t": "CONTRATAQUE MORTAL! LANCE DE GABARITO"
+},
+{
+"c": "CazéTV",
+"f": "2026-12-23",
+"id": "34xXOaLuQOY",
+"t": "ENTRADA VIOLENTÍSSIMA NO GABRIEL PEC!"
 },
 {
 "c": "CazéTV",
@@ -1439,12 +1457,6 @@
 "f": "2026-12-13",
 "id": "IEiUUF7PodA",
 "t": "AO VIVO: PALMEIRAS X SÃO PAULO | PAULISTÃO F 2026 | SEMIFINAL (VOLTA)"
-},
-{
-"c": "CazéTV",
-"f": "2026-12-13",
-"id": "fggWFaT2K2A",
-"t": "QUADRA ABERTA | THIAGO MONTEIRO EP. 23 - CHALLENGER BRASÍLIA"
 },
 {
 "c": "CazéTV",
@@ -5387,21 +5399,15 @@
 "f": "2026-11-07",
 "id": "4_EAsAj5MYE",
 "t": "CAMPEÃO MAIS JOVEM DA HISTÓRIA! KIMI ANTONELLI FALA DE SENNA ANTES DE INTERLAGOS"
-},
-{
-"c": "CazéTV",
-"f": "2026-11-07",
-"id": "D4-IJE1JMIQ",
-"t": "JOGO COMPLETO: BRASIL X COREIA DO NORTE | COPA DO MUNDO FEMININA SUB-17 2026 | DISPUTA DE 3º LUGAR"
-},
-{
-"c": "CazéTV",
-"f": "2026-11-07",
-"id": "hSapSeuNkwo",
-"t": "JOGO COMPLETO: BORUSSIA DORTMUND X ELVERSBERG | BUNDESLIGA 26/27 | 9ª RODADA"
 }
 ],
 "bundesliga": [
+{
+"c": "Bundesliga",
+"f": "2026-12-24",
+"id": "iQaPDOfc1ZY",
+"t": "Bundesliga stars and their best presents 🎁🎄"
+},
 {
 "c": "Bundesliga",
 "f": "2026-12-23",
@@ -12092,6 +12098,30 @@
 "eredivisie": [
 {
 "c": "ESPN NL",
+"f": "2026-12-24",
+"id": "iXPCPB_XJzg",
+"t": "Nummer 8️⃣ van 𝟐𝟎𝟐𝟔 😁📲: If only the ball hadn’t crossed the line 😳"
+},
+{
+"c": "ESPN NL",
+"f": "2026-12-24",
+"id": "SGBeBtfebYk",
+"t": "De 🔟 𝐌𝐎𝐎𝐈𝐒𝐓𝐄 𝐆𝐎𝐀𝐋𝐒 van FC TWENTE 2026 ✨🔥"
+},
+{
+"c": "ESPN NL",
+"f": "2026-12-24",
+"id": "RMJY8uPjzzI",
+"t": "Herinneringen ophalen over Feyenoord-legende Ove Kindvall met Sander de Kramer 💭"
+},
+{
+"c": "ESPN NL",
+"f": "2026-12-24",
+"id": "qOhH9AfR42E",
+"t": "Cristiano Ronaldo maakt doelpunt nummer 9️⃣9️⃣2️⃣ en wint de Saudi Super Cup met Al Nassr 🏆"
+},
+{
+"c": "ESPN NL",
 "f": "2026-12-23",
 "id": "IXXkMmHfwGU",
 "t": "De 🔟 𝐌𝐎𝐎𝐈𝐒𝐓𝐄 𝐆𝐎𝐀𝐋𝐒 van SC HEERENVEEN 2026 ⚡🤯"
@@ -17465,30 +17495,6 @@
 "f": "2026-11-02",
 "id": "hH49UlooXgw",
 "t": "🗣️ KRITIEK op de SELECTIE van AZ: \"Ze hadden Thom van Bergen moeten halen\" | Voetbalpraat"
-},
-{
-"c": "ESPN NL",
-"f": "2026-11-01",
-"id": "rSmft2tSbXU",
-"t": "LIVE: 🇧🇷 PALMEIRAS ONDER 16 - AJAX ONDER 16 🇳🇱 | HALVE FINALE MESSI CUP 🏆"
-},
-{
-"c": "ESPN NL",
-"f": "2026-11-01",
-"id": "-uYvNctULZE",
-"t": "Tolu heeft een uitstekende band met 'funny guy' Míchel Sánchez 🤝😂"
-},
-{
-"c": "ESPN NL",
-"f": "2026-11-01",
-"id": "9WGczwlqwG8",
-"t": "Calvin Stengs, een man van zijn woord 🫣🩸"
-},
-{
-"c": "ESPN NL",
-"f": "2026-11-01",
-"id": "E2QvzT96NsU",
-"t": "Anthony Correia laakt de instelling van FC Utrecht😤"
 }
 ],
 "laliga": [
@@ -17497,6 +17503,36 @@
 "f": "2026-12-24",
 "id": "D0CHy1yeDm0",
 "t": "Mbappé ✨"
+},
+{
+"c": "LALIGA EA SPORTS",
+"f": "2026-12-24",
+"id": "-SgBq3o4jWc",
+"t": "Lo MEJOR de LAMINE YAMAL en 2026 en LALIGA"
+},
+{
+"c": "LALIGA EA SPORTS",
+"f": "2026-12-24",
+"id": "uV7fczbd5F8",
+"t": "PAU CUBARSÍ ya asistía LAMINE YAMAL en 2019"
+},
+{
+"c": "LALIGA EA SPORTS",
+"f": "2026-12-24",
+"id": "sD1zmcDp_i0",
+"t": "Raphinha nos recordó que las dificultades solo nos hacen más fuertes. #LALIGAAmerica"
+},
+{
+"c": "LALIGA EA SPORTS",
+"f": "2026-12-24",
+"id": "Z85Aa-yKyTc",
+"t": "Conejo Pérez reveló todos los secretos de Rafa Márquez como líder. #LALIGAAmerica"
+},
+{
+"c": "LALIGA EA SPORTS",
+"f": "2026-12-24",
+"id": "_HhFzQaunR8",
+"t": "Here’s what went down on Matchday 17!  #LALIGAAmerica"
 },
 {
 "c": "LALIGA EA SPORTS",
@@ -22861,39 +22897,15 @@
 "f": "2026-10-21",
 "id": "rzXez52rGeU",
 "t": "LAMINE YAMAL nos tiene acostumbrados a golazos"
-},
-{
-"c": "LALIGA EA SPORTS",
-"f": "2026-10-21",
-"id": "Dz1mjtv1iDI",
-"t": "🔴 LEVANTE UD vs ATHLETIC CLUB - PREVIA DEL PARTIDO"
-},
-{
-"c": "LALIGA EA SPORTS",
-"f": "2026-10-21",
-"id": "BQYzYl2SMEw",
-"t": "ROGER BRUGUÉ. ⚽️"
-},
-{
-"c": "LALIGA EA SPORTS",
-"f": "2026-10-21",
-"id": "bmzIrk99kF8",
-"t": "𝗠𝗔𝗧𝗛𝗘𝗪 𝗥𝗬𝗔𝗡. 🦸‍♂️"
-},
-{
-"c": "LALIGA EA SPORTS",
-"f": "2026-10-21",
-"id": "V6066XL7xDU",
-"t": "Los 3 jugadores más rápidos de ELCLÁSICO son..."
-},
-{
-"c": "LALIGA EA SPORTS",
-"f": "2026-10-21",
-"id": "6-Yz-SZj634",
-"t": "Así pueden decidir LAMINE y GÜLER ELCLÁSICO"
 }
 ],
 "ligue1": [
+{
+"c": "Ligue 1",
+"f": "2026-12-24",
+"id": "l6trqnwdx5I",
+"t": "Cheick Diabaté dans ses œuvres 😂🔥 #football #ligue1 #sports #foot #footballshorts #shorts #skills"
+},
 {
 "c": "Ligue 1",
 "f": "2026-12-23",
@@ -27296,6 +27308,12 @@
 "premier": [
 {
 "c": "Premier League",
+"f": "2026-12-24",
+"id": "DTDekHzWdEc",
+"t": "Arsenal’s Football Is Just Different 😳"
+},
+{
+"c": "Premier League",
 "f": "2026-12-23",
 "id": "7mobIAI6MIg",
 "t": "Alisson Celebrated Like HE Scored It! 🤩"
@@ -30254,6 +30272,18 @@
 }
 ],
 "seriea": [
+{
+"c": "Serie A",
+"f": "2026-12-24",
+"id": "hK9QOjSHU-M",
+"t": "EVERY GOAL Scored By Gustavo Varela So Far This Season | Serie A 2026/27"
+},
+{
+"c": "Serie A",
+"f": "2026-12-24",
+"id": "rZpKslcuZUI",
+"t": "5-STAR PERFORMANCE ⭐ | INTER-LAZIO CINEMATIC HIGHLIGHTS | EA SPORTS FC Supercup 2026/27"
+},
 {
 "c": "Serie A",
 "f": "2026-12-23",
@@ -35641,18 +35671,6 @@
 "f": "2026-09-04",
 "id": "sNlOicyj6Ng",
 "t": "Como Firing On All Cylinders | GENOA-COMO | HIGHLIGHTS | Serie A 2026/27"
-},
-{
-"c": "Serie A",
-"f": "2026-09-03",
-"id": "merBjbkMTP0",
-"t": "DANY MOTA decide #TorinoMonza 🎯 #CoppaItaliaFrecciarossa"
-},
-{
-"c": "Serie A",
-"f": "2026-09-03",
-"id": "D24fAKfwpEs",
-"t": "INTER-NAPOLI 2-2 | CLASSIC HIGHLIGHTS SERIE A 2025/26"
 }
 ]
 }
