@@ -5326,6 +5326,12 @@
 "Flamengo": [
 {
 "c": "Flamengo TV",
+"f": "2026-12-24",
+"id": "sGbPabLuuxs",
+"t": "🔴 AO VIVO: FLAMENGO x PINHEIROS | NBB - 23/12"
+},
+{
+"c": "Flamengo TV",
 "f": "2026-12-23",
 "id": "aTmZuRNU8D8",
 "t": "Joaquín Papa e a relação com os jogadores do Flamengo: \"muito perto\""
@@ -5377,12 +5383,6 @@
 "f": "2026-12-22",
 "id": "QGjAB3D3vAY",
 "t": "🔴 AO VIVO: FLAMENGO x SÃO CAETANO | SUPERLIGA B DE VOLEIBOL FEMININO (22/12/26)"
-},
-{
-"c": "Flamengo TV",
-"f": "2026-12-22",
-"id": "sGbPabLuuxs",
-"t": "🔴 AO VIVO: FLAMENGO x PINHEIROS | NBB - 23/12"
 },
 {
 "c": "Flamengo TV",
@@ -9026,6 +9026,12 @@
 "Palmeiras": [
 {
 "c": "TV Palmeiras Sportingbet",
+"f": "2026-12-24",
+"id": "x8I8aGsVUIM",
+"t": "JÚNIOR BAIANO | PALMEIRAS CAST #217"
+},
+{
+"c": "TV Palmeiras Sportingbet",
 "f": "2026-12-23",
 "id": "qcQmUuc6tXQ",
 "t": "GUSTAVO GÓMEZ E ABEL FERREIRA, OS MAIORES CAMPEÕES DA HISTÓRIA DO PALMEIRAS!"
@@ -9100,7 +9106,7 @@
 "c": "TV Palmeiras Sportingbet",
 "f": "2026-12-22",
 "id": "5LrYHZ4iDzk",
-"t": "JEAN | PALMEIRAS CAST"
+"t": "JEAN | PALMEIRAS CAST #218"
 },
 {
 "c": "TV Palmeiras Sportingbet",
@@ -9137,12 +9143,6 @@
 "f": "2026-12-21",
 "id": "e-PdCnpJRmE",
 "t": "ROBSON COMENTA VOLTA E CRIAS INTENSIFICAM A PREPARAÇÃO!"
-},
-{
-"c": "TV Palmeiras Sportingbet",
-"f": "2026-12-21",
-"id": "x8I8aGsVUIM",
-"t": "JÚNIOR BAIANO | PALMEIRAS CAST"
 },
 {
 "c": "TV Palmeiras Sportingbet",
@@ -13380,14 +13380,7 @@
 "t": "Pressekonferenz vor Mainz I SV Werder Bremen"
 }
 ],
-"Willem II": [
-{
-"c": "Willem II",
-"f": "2026-07-26",
-"id": "O26KlxuQymg",
-"t": "Oefenwedstrijd // Willem II - KV Mechelen"
-}
-],
+"Willem II": [],
 "ŠK Slovan Bratislava": [
 {
 "c": "ŠK Slovan Bratislava",
