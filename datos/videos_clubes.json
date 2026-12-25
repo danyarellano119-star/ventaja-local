@@ -2664,15 +2664,15 @@
 "Cardiff City": [
 {
 "c": "Cardiff City FC",
-"f": "2026-12-23",
-"id": "OgGyvgqXPwc",
-"t": "BLUEBIRDS UNCAGED | THE VALE RIDE-ALONG | KRYSTIAN BIELIK"
+"f": "2026-12-25",
+"id": "D9pjbzYBrfE",
+"t": "BLUEBIRDS UNCAGED | THE VALE RIDE-ALONG | JOEL COLWILL"
 },
 {
 "c": "Cardiff City FC",
 "f": "2026-12-23",
-"id": "D9pjbzYBrfE",
-"t": "BLUEBIRDS UNCAGED | THE VALE RIDE-ALONG | JOEL COLWILL"
+"id": "OgGyvgqXPwc",
+"t": "BLUEBIRDS UNCAGED | THE VALE RIDE-ALONG | KRYSTIAN BIELIK"
 },
 {
 "c": "Cardiff City FC",
@@ -3874,6 +3874,12 @@
 "Cruzeiro": [
 {
 "c": "TV CRUZEIRO | Cruzeiro Esporte Clube",
+"f": "2026-12-25",
+"id": "Zwv5UCtKZG4",
+"t": "O que será que os jogadores do nosso elenco dariam de presente uns aos outros? 🤔🎁🎄"
+},
+{
+"c": "TV CRUZEIRO | Cruzeiro Esporte Clube",
 "f": "2026-12-24",
 "id": "LrFNk5B8yHE",
 "t": "🎄NATAL CABULOSO! Nossos mascotes e o atleta João Marcelo garantiram a alegria da criançada!"
@@ -4105,12 +4111,6 @@
 "f": "2026-11-19",
 "id": "e5sUWhgbN2g",
 "t": "🦊⚽ MELHORES MOMENTOS | CRUZEIRO 2 x 1 PALMEIRAS"
-},
-{
-"c": "TV CRUZEIRO | Cruzeiro Esporte Clube",
-"f": "2026-11-19",
-"id": "ETuUQpTFLXs",
-"t": "🦊🎙ENTREVISTA | ARTUR JORGE | CRUZEIRO 2 X 1 PALMEIRAS | AO VIVO NA TV CRUZEIRO"
 }
 ],
 "Everton": [
@@ -4600,6 +4600,18 @@
 "Fenerbahçe SK": [
 {
 "c": "Fenerbahçe SK",
+"f": "2026-12-25",
+"id": "9OSGlOzyPZI",
+"t": "🏀 Fenerbahçe Tarfin 88-55 Nesibe Aydın | Halkbank Kadınlar Türkiye Kupası Yarı Final"
+},
+{
+"c": "Fenerbahçe SK",
+"f": "2026-12-25",
+"id": "LFG26gszl8M",
+"t": "inside: Fenerbahçe 🆚 Erzincan Futbol Yatırımları"
+},
+{
+"c": "Fenerbahçe SK",
 "f": "2026-12-23",
 "id": "Yy2weDHuFVI",
 "t": "🔵 Sultanbeyli Gücü SK 0-8 Fenerbahçe arsaVev | Suwen Kadın Futbol Süper Ligi 15. Hafta"
@@ -4608,7 +4620,7 @@
 "c": "Fenerbahçe SK",
 "f": "2026-12-22",
 "id": "juL3kEwHyb4",
-"t": "🔵 Fenerbahçe - Erzincan Futbol Yatırımları | Ziraat Türkiye Kupası 5. Eleme Turu"
+"t": "🔵 Fenerbahçe 6-1 Erzincan Futbol Yatırımları | Ziraat Türkiye Kupası 5. Eleme Turu"
 },
 {
 "c": "Fenerbahçe SK",
@@ -4825,18 +4837,6 @@
 "f": "2026-12-03",
 "id": "5dAFTawrqQk",
 "t": "🏀 Fenerbahçe Tarfin 95-85 Kızılyıldız | EuroLeague 15. Hafta"
-},
-{
-"c": "Fenerbahçe SK",
-"f": "2026-12-03",
-"id": "dUBPhm8Wgm0",
-"t": "Kadıköy'de Günün Antrenmanı #shorts"
-},
-{
-"c": "Fenerbahçe SK",
-"f": "2026-12-03",
-"id": "OQcWMhw4hzo",
-"t": "Farkındalık Bir Gün Değil, Her Gün!"
 }
 ],
 "Feyenoord": [
@@ -5332,6 +5332,12 @@
 },
 {
 "c": "Flamengo TV",
+"f": "2026-12-25",
+"id": "LN5spOVhPXM",
+"t": "O QUE VOCÊ DARIA DE NATAL PARA O ELENCO DO FLAMENGO?"
+},
+{
+"c": "Flamengo TV",
 "f": "2026-12-24",
 "id": "sGbPabLuuxs",
 "t": "🔴 AO VIVO: FLAMENGO x PINHEIROS | NBB - 23/12"
@@ -5557,15 +5563,15 @@
 "f": "2026-12-18",
 "id": "UTCZdEMqWrM",
 "t": "Os ingleses riram do Flamengo antes da final do Mundial de 1981"
-},
-{
-"c": "Flamengo TV",
-"f": "2026-12-18",
-"id": "T-WVMrUqXuY",
-"t": "A PRIMEIRA ENTREVISTA DE JOAQUÍN PAPA COMO TÉCNICO DO FLAMENGO"
 }
 ],
 "Fluminense": [
+{
+"c": "Fluminense Football Club",
+"f": "2026-12-25",
+"id": "-JuRNI6FEYE",
+"t": "MARCÃO SELEÇÃO! 🎄🇭🇺 NOSSO TREINADOR PARTICIPOU DO AMIGO OCULTO DA FLUTV! #Natal #SócioFutebol"
+},
 {
 "c": "Fluminense Football Club",
 "f": "2026-12-24",
@@ -5799,12 +5805,6 @@
 "f": "2026-12-03",
 "id": "GbevfSu70nE",
 "t": "MARCÃO ENALTECE OS MLKS DE XERÉM: “SINTONIA MUITO BOA COM A BASE” 🇭🇺 #Coletiva #Brasileirão"
-},
-{
-"c": "Fluminense Football Club",
-"f": "2026-12-03",
-"id": "Zcp87IY_fW4",
-"t": "COLETIVA MARCÃO | RED BULL BRAGANTINO X FLUMINENSE | CAMPEONATO BRASILEIRO 2026 | 38ª RODADA"
 }
 ],
 "Fulham": [
@@ -7286,6 +7286,24 @@
 },
 {
 "c": "Juventus",
+"f": "2026-12-25",
+"id": "Meedq9G80MM",
+"t": "BUFFON SAID NOT ONCE, NOT TWICE! 🥶"
+},
+{
+"c": "Juventus",
+"f": "2026-12-25",
+"id": "vQlihULInqA",
+"t": "POGBA WAS NEVER MISSING THAT! 🎯"
+},
+{
+"c": "Juventus",
+"f": "2026-12-25",
+"id": "43Fb4KF4qkU",
+"t": "MORATA WAS WAITING FOR THAT MISTAKE! 😏"
+},
+{
+"c": "Juventus",
 "f": "2026-12-24",
 "id": "YlGEqdJvz50",
 "t": "WHAT A ROCKET FROM FATICANTI! 💥"
@@ -7481,24 +7499,6 @@
 "f": "2026-12-21",
 "id": "mxcXHSxg3ww",
 "t": "A MASTERCLASS IN BALL PROTECTION! 👨‍🏫"
-},
-{
-"c": "Juventus",
-"f": "2026-12-21",
-"id": "p6hI4XMjSOw",
-"t": "VICARIO LOCKS THE CLEAN SHEET AT 91'. 🔒🧤"
-},
-{
-"c": "Juventus",
-"f": "2026-12-20",
-"id": "jNYFYCUslf8",
-"t": "THAT WOLTEMADE BACKHEEL WAS FILTHY! 😮‍💨"
-},
-{
-"c": "Juventus",
-"f": "2026-12-20",
-"id": "tr2XeOnEcKw",
-"t": "HUGE 3 POINTS IN ROME! 🔥 ROMA - JUVENTUS | EXTENDED HIGHLIGHTS SERIE A"
 }
 ],
 "Leeds United": [
@@ -7746,6 +7746,12 @@
 "Lincoln City": [
 {
 "c": "Lincoln",
+"f": "2026-12-25",
+"id": "d9k-AqshuD0",
+"t": "How To Use Lincoln Navigator® Steering Wheel Controls | Lincoln"
+},
+{
+"c": "Lincoln",
 "f": "2026-12-24",
 "id": "5WkxE-Immeo",
 "t": "Tis the season for doing it all. | Lincoln"
@@ -7977,12 +7983,6 @@
 "f": "2026-10-05",
 "id": "Uq-o1i1TNUs",
 "t": "1 Hour of Watching a Colorado Sunrise | Lincoln"
-},
-{
-"c": "Lincoln",
-"f": "2026-10-02",
-"id": "DYBcgdrDdbI",
-"t": "Meet Brett’s timeless 1966 Lincoln Continental® Coupe | Lincoln"
 }
 ],
 "Liverpool": [
@@ -9759,6 +9759,12 @@
 },
 {
 "c": "Real Betis Balompié",
+"f": "2026-12-25",
+"id": "qUP29lWBeHk",
+"t": "¿Cuánto saben sobre las películas de Harry Potter FORNALS y FIDALGO? 💚🪄 | Real BETIS Balompié"
+},
+{
+"c": "Real Betis Balompié",
 "f": "2026-12-24",
 "id": "o5xjK09rOOU",
 "t": "¡Llegan nuestros clásicos VILLANCICOS navideños! 🎄🎶 | Real BETIS Balompié"
@@ -9984,12 +9990,6 @@
 "f": "2026-12-13",
 "id": "C95MKjGzIR8",
 "t": "Todo lo que pasó en el #RealBetisRacing ⚽📺 | BETIS DAY | Real BETIS Balompié"
-},
-{
-"c": "Real Betis Balompié",
-"f": "2026-12-13",
-"id": "jTcGM4h7-GU",
-"t": "🚨 DIRECTO | Betis C - AD Ceuta FC 'B' | CANTERA"
 }
 ],
 "Real Madrid": [
@@ -10727,6 +10727,12 @@
 },
 {
 "c": "Sabah",
+"f": "2026-12-25",
+"id": "eHdDo6VTxLo",
+"t": "Ceza ve Semicenk aynı amaç için bir arada!"
+},
+{
+"c": "Sabah",
 "f": "2026-12-24",
 "id": "BV1euHg6JZo",
 "t": "Yapay zekanın üniversitelere etkisi ne?"
@@ -10952,12 +10958,6 @@
 "f": "2026-12-04",
 "id": "M9UB8_oOYOg",
 "t": "İslam Memiş Açık Açık Uyardı! 2027'de Yatırımcılar Nelere Dikkat Etmeli?"
-},
-{
-"c": "Sabah",
-"f": "2026-12-04",
-"id": "3B609eRuaI0",
-"t": "“3 çocuğumun annesidir” dedi aracı eşinin üzerine yaptırdı"
 }
 ],
 "Sevilla": [
@@ -11205,6 +11205,12 @@
 "Sheffield United": [
 {
 "c": "Sheffield United FC",
+"f": "2026-12-25",
+"id": "h4AvCkANrfk",
+"t": "Chris Wilder | Sheffield United v Middlesbrough | Match preview"
+},
+{
+"c": "Sheffield United FC",
 "f": "2026-12-24",
 "id": "__4MLuxiwM0",
 "t": "Chris Wilder delivers injury update"
@@ -11436,12 +11442,6 @@
 "f": "2026-11-27",
 "id": "cwdUXapuS9o",
 "t": "Chris Wilder | Queens Park Rangers v Sheffield United | Match preview"
-},
-{
-"c": "Sheffield United FC",
-"f": "2026-11-27",
-"id": "f1hbnGoi-Sg",
-"t": "Chris Wilder's team news"
 }
 ],
 "Southampton": [
