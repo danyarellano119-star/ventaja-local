@@ -2,6 +2,48 @@
 "brasileirao": [
 {
 "c": "CazéTV",
+"f": "2026-12-26",
+"id": "Z1bKdfe4Ixs",
+"t": "TIQUINHO SOARES + BOTAFOGO + NILTON SANTOS: COMBINAÇÃO PERFEITA!"
+},
+{
+"c": "CazéTV",
+"f": "2026-12-26",
+"id": "CWiBY4Q1MjY",
+"t": "UM DIA DA CAÇA, OUTRO DO CAÇADOR! NEYMAR CONTRA O FLUMINENSE!"
+},
+{
+"c": "CazéTV",
+"f": "2026-12-26",
+"id": "GabrLBj7P6A",
+"t": "BICHO TRIPLICADO! O VESTIÁRIO DO VITÓRIA FICOU MALUCO!"
+},
+{
+"c": "CazéTV",
+"f": "2026-12-26",
+"id": "IdPF3BpFll4",
+"t": "CHAMOU O ZAGUEIRO PRO 1X1 E BATEU CRUZADO. GOLAÇO!"
+},
+{
+"c": "CazéTV",
+"f": "2026-12-26",
+"id": "NNdvGlZviWw",
+"t": "GOL AOS 13 SEGUNDOS! O MAIS RÁPIDO DO BRASILEIRÃO 2026!"
+},
+{
+"c": "CazéTV",
+"f": "2026-12-26",
+"id": "nuag32VpQ-0",
+"t": "ACHOU QUE O URUBU NÃO IA CHEGAR? SEGUE O CAMPEÃO!"
+},
+{
+"c": "CazéTV",
+"f": "2026-12-26",
+"id": "neiCixjJ-xA",
+"t": "BIGODE X CAVANHAQUE! A PELADA DE FIM DE ANO DA CAZÉTV SAIU DO CONTROLE!"
+},
+{
+"c": "CazéTV",
 "f": "2026-12-25",
 "id": "m34ujugvpis",
 "t": "UM DIA O NEYMAR TOMA A CANETA, NO OUTRO ELE DISTRIBUI!"
@@ -5357,51 +5399,15 @@
 "f": "2026-11-08",
 "id": "d2mZDPi18N4",
 "t": "JOGO COMPLETO: REAL SOCIEDAD X RAYO VALLECANO | LALIGA 26/27 | 12ª RODADA"
-},
-{
-"c": "CazéTV",
-"f": "2026-11-08",
-"id": "wsBgTfrvi4Q",
-"t": "TODOS OS GOLS DE JULIÁN ÁLVAREZ EM LALIGA!"
-},
-{
-"c": "CazéTV",
-"f": "2026-11-08",
-"id": "__m2KQAtId0",
-"t": "JOGO COMPLETO: ARGENTINA X PORTUGAL | FINALÍSSIMA DE FUTSAL 2026 | DISPUTA DE 3º LUGAR"
-},
-{
-"c": "CazéTV",
-"f": "2026-11-08",
-"id": "HHvQ1ygYR6U",
-"t": "JOGO COMPLETO: CELTA X LEVANTE | LALIGA 26/27 | 12ª RODADA"
-},
-{
-"c": "CazéTV",
-"f": "2026-11-08",
-"id": "Y2Qu7-tee0A",
-"t": "JOGO COMPLETO: INTERNAZIONALE X COMO | SÉRIE A ITALIANA 26/27 | 11ª RODADA"
-},
-{
-"c": "CazéTV",
-"f": "2026-11-08",
-"id": "455c7aZROhA",
-"t": "DESAFIO DE KART! TEAM LUISINHO X TEAM ISA PAGLIARI"
-},
-{
-"c": "CazéTV",
-"f": "2026-11-08",
-"id": "UaiedxBKwqA",
-"t": "JOGO COMPLETO: BRASIL X ESPANHA | FINALÍSSIMA DE FUTSAL 2026 | FINAL"
-},
-{
-"c": "CazéTV",
-"f": "2026-11-08",
-"id": "eoIGV9HMq3w",
-"t": "COMPACTO: ATLÉTICO DE MADRID 1 X 2 BARCELONA | LALIGA 26/27 | 12ª RODADA"
 }
 ],
 "bundesliga": [
+{
+"c": "Bundesliga",
+"f": "2026-12-26",
+"id": "Cj1H6CDCjmI",
+"t": "Mladen Petrić what a player! 🔥🙌"
+},
 {
 "c": "Bundesliga",
 "f": "2026-12-25",
@@ -9510,6 +9516,12 @@
 "champions": [
 {
 "c": "UEFA",
+"f": "2026-12-26",
+"id": "CHIucu6hAv8",
+"t": "Perfect Marchisio tackle!"
+},
+{
+"c": "UEFA",
 "f": "2026-12-25",
 "id": "8mmCZeKcz3U",
 "t": "Incredible from Lewandowski ☃️"
@@ -12138,6 +12150,24 @@
 }
 ],
 "eredivisie": [
+{
+"c": "ESPN NL",
+"f": "2026-12-26",
+"id": "Ewe8cJIMsp8",
+"t": "Frank Rijkaard trok aan 'paardenstaart' René van Rijswijk: \"Moet je maar geen lange haren hebben\" 😅"
+},
+{
+"c": "ESPN NL",
+"f": "2026-12-26",
+"id": "cYDB-Dhp8Pw",
+"t": "Alle 𝐋𝐀𝐒𝐓-𝐌𝐈𝐍𝐔𝐓𝐄 GOALS van 2026 ⏰🥵"
+},
+{
+"c": "ESPN NL",
+"f": "2026-12-26",
+"id": "GKgmk48Jmf8",
+"t": "De 🔟 𝐌𝐎𝐎𝐈𝐒𝐓𝐄 𝐆𝐎𝐀𝐋𝐒 van FEYENOORD 2026 🧙‍♂️✨"
+},
 {
 "c": "ESPN NL",
 "f": "2026-12-25",
@@ -17519,27 +17549,33 @@
 "f": "2026-11-02",
 "id": "QmFTrDNQaWw",
 "t": "De 10 MEEST BIJZONDERE MOMENTEN van afgelopen maand 💥😱"
-},
-{
-"c": "ESPN NL",
-"f": "2026-11-02",
-"id": "fc_348dDE3I",
-"t": "🔥 Sondre Ørjasæter 🆚 Excelsior: 🅰️🅰️🅰️🅰️🅰️"
-},
-{
-"c": "ESPN NL",
-"f": "2026-11-02",
-"id": "5U9Rq8gHYc8",
-"t": "Gonzalo Montiel moet na rode kaart onder politiebegeleiding het veld af in de Superclásico 🟥🇦🇷"
-},
-{
-"c": "ESPN NL",
-"f": "2026-11-02",
-"id": "v0pyV-JS-dY",
-"t": "Messi Magic 🪄✨"
 }
 ],
 "laliga": [
+{
+"c": "LALIGA EA SPORTS",
+"f": "2026-12-26",
+"id": "gTDYW39bUUM",
+"t": "Abde ✨"
+},
+{
+"c": "LALIGA EA SPORTS",
+"f": "2026-12-26",
+"id": "epAEF-JOAqY",
+"t": "Lo MEJOR de JUDE BELLINGHAM en 2026 en LALIGA"
+},
+{
+"c": "LALIGA EA SPORTS",
+"f": "2026-12-26",
+"id": "bJ-vJF4hiCc",
+"t": "LALIGA despide el 2026 con golazos y emociones | JORNADA DE TRES"
+},
+{
+"c": "LALIGA EA SPORTS",
+"f": "2026-12-26",
+"id": "9Ka_epP_faE",
+"t": "Especial de Navidad 2026 | CON LOS TACOS X DELANTE"
+},
 {
 "c": "LALIGA EA SPORTS",
 "f": "2026-12-25",
@@ -22915,33 +22951,15 @@
 "f": "2026-10-23",
 "id": "u7OfVvjPqBY",
 "t": "¿LAMINE o MBAPPÉ? Elige tu CAPITÁN para ELCLÁSICO | LALIGA FANTASY SHOW #9"
-},
-{
-"c": "LALIGA EA SPORTS",
-"f": "2026-10-23",
-"id": "4tffRP_r7Go",
-"t": "Real Madrid 0 - 1 FC Barcelona 2018/19 PARTIDO COMPLETO"
-},
-{
-"c": "LALIGA EA SPORTS",
-"f": "2026-10-23",
-"id": "Q-XmSSvsO-Q",
-"t": "¿Con qué gol te quedas: LAMINE YAMAL o KYLIAN MBAPPÉ?"
-},
-{
-"c": "LALIGA EA SPORTS",
-"f": "2026-10-23",
-"id": "AUQMNT0GLoo",
-"t": "🔴 DEPORTIVO ALAVÉS vs MÁLAGA CF - PREVIA DEL PARTIDO"
-},
-{
-"c": "LALIGA EA SPORTS",
-"f": "2026-10-23",
-"id": "5pEVhpvCAR8",
-"t": "DEPORTIVO ALAVÉS vs MÁLAGA CF | RUEDA DE PRENSA"
 }
 ],
 "ligue1": [
+{
+"c": "Ligue 1",
+"f": "2026-12-26",
+"id": "RkSaxoaogQ0",
+"t": "Definition of football 🪄 #football #ligue1 #sports #foot #soccer #footballshorts #benzema #shorts"
+},
 {
 "c": "Ligue 1",
 "f": "2026-12-25",
@@ -27368,6 +27386,18 @@
 "premier": [
 {
 "c": "Premier League",
+"f": "2026-12-26",
+"id": "Ig0Vyf5J3zc",
+"t": "INCREDIBLE Premier League Boxing Day Goals"
+},
+{
+"c": "Premier League",
+"f": "2026-12-26",
+"id": "Y6fcnoOzzWk",
+"t": "Haaland Couldn't Believe His Eyes! 🤯"
+},
+{
+"c": "Premier League",
 "f": "2026-12-25",
 "id": "hyT4UvNN-d4",
 "t": "Kevin De Bruyne's INCREDIBLE Return! 🤩"
@@ -30350,6 +30380,24 @@
 }
 ],
 "seriea": [
+{
+"c": "Serie A",
+"f": "2026-12-26",
+"id": "N_7N44fYIk8",
+"t": "EVERY GOAL Scored By Marcus Thuram So Far This Season | Serie A 2026/27"
+},
+{
+"c": "Serie A",
+"f": "2026-12-26",
+"id": "bhpJEJi8N-c",
+"t": "The Mandas masterclass 🧤🏆 #InterLazio #EASPORTSFCSupercup"
+},
+{
+"c": "Serie A",
+"f": "2026-12-26",
+"id": "xqlk736V3g0",
+"t": "🇩🇪 A GIGANTIC PERFORMANCE by Woltemade | EVERY TOUCH | Serie A ENILIVE 2026/27"
+},
 {
 "c": "Serie A",
 "f": "2026-12-25",
@@ -35731,24 +35779,6 @@
 "f": "2026-09-05",
 "id": "bIs0ddQU_G4",
 "t": "LAUTARO COMPLETES THE COMEBACK 🤯 #InterNapoli #SerieA"
-},
-{
-"c": "Serie A",
-"f": "2026-09-05",
-"id": "BcGJd0fz4WY",
-"t": "Absurd Comeback in Four Minutes! | ROMA-ATALANTA | HIGHLIGHTS | Serie A 2026/27"
-},
-{
-"c": "Serie A",
-"f": "2026-09-04",
-"id": "y17cTXIYu1A",
-"t": "Il Verona Passa all’Ultimo! | CAGLIARI-VERONA | HIGHLIGHTS | COPPA ITALIA FRECCIAROSSA 2026/27"
-},
-{
-"c": "Serie A",
-"f": "2026-09-04",
-"id": "SKKjIgNgtAw",
-"t": "😳🥵 When MCTOMINAY SHOCKED San Siro #InterNapoli #SerieA"
 }
 ]
 }
