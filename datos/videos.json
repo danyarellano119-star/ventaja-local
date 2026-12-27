@@ -38,6 +38,36 @@
 },
 {
 "c": "CazéTV",
+"f": "2026-12-27",
+"id": "eHXIvpZ00pI",
+"t": "AO VIVO: PREMIAÇÃO GLOBE SOCCER AWARDS 2026"
+},
+{
+"c": "CazéTV",
+"f": "2026-12-27",
+"id": "4F-koo4zqBQ",
+"t": "LANCE POLÊMICO EM SANTOS X FLAMENGO! FOI FALTA?"
+},
+{
+"c": "CazéTV",
+"f": "2026-12-27",
+"id": "fHv8WNradXc",
+"t": "O FLAMENGO NÃO DEU CHANCE PRO FLUMINENSE! GOLAÇO DA LIDERANÇA!"
+},
+{
+"c": "CazéTV",
+"f": "2026-12-27",
+"id": "8oKgCgkwghg",
+"t": "QUE FASE DO INTER... SÓ FALHA BIZARRA!"
+},
+{
+"c": "CazéTV",
+"f": "2026-12-27",
+"id": "P9o2bsEZMgw",
+"t": "QUER UM NOVE BOLADO? 21 GOLS E ARTILHEIRO DO BRASILEIRÃO!"
+},
+{
+"c": "CazéTV",
 "f": "2026-12-26",
 "id": "Z1bKdfe4Ixs",
 "t": "TIQUINHO SOARES + BOTAFOGO + NILTON SANTOS: COMBINAÇÃO PERFEITA!"
@@ -1258,7 +1288,7 @@
 "c": "CazéTV",
 "f": "2026-12-17",
 "id": "Mch0LsD22Eg",
-"t": "AO VIVO: CRYSTAL PALACE X ARSENAL | PREMIER LEAGUE 26/27 | 17ª RODADA"
+"t": "AO VIVO: MERCADO DA BOLA! QUE TIME BRASILEIRO MELHOR PRA 2027? | GERAL CAZÉTV"
 },
 {
 "c": "CazéTV",
@@ -5369,36 +5399,6 @@
 "f": "2026-11-09",
 "id": "KshVZTl4-R4",
 "t": "SURFE | ISA GAMES 2026 | VALENDO VAGA OLÍMPICA | 3º DIA"
-},
-{
-"c": "CazéTV",
-"f": "2026-11-09",
-"id": "1WkXboUvFQg",
-"t": "MELHORES MOMENTOS: NYVELADOS FC 7 X 8 DENDELE FC | KINGS CUP BRAZIL | 4ª RODADA"
-},
-{
-"c": "CazéTV",
-"f": "2026-11-09",
-"id": "152L0iYsYdU",
-"t": "É OURO PARA O BRASIL! PYETRO SOUZA VENCE NO ARREMESSO DE PESO NAS OLIMPÍADAS DA JUVENTUDE EM DAKAR!"
-},
-{
-"c": "CazéTV",
-"f": "2026-11-09",
-"id": "UQfOzxwKGhk",
-"t": "É semana de GP de São Paulo e a gente foi descobrir se aguenta o ritmo de um piloto de F1! 💨🛞"
-},
-{
-"c": "CazéTV",
-"f": "2026-11-09",
-"id": "lRYGGLANuFY",
-"t": "MELHORES MOMENTOS: CAPIM 4 X 5 FLUXO | KINGS CUP BRAZIL | 4ª RODADA"
-},
-{
-"c": "CazéTV",
-"f": "2026-11-09",
-"id": "tSgXcK8Uqo4",
-"t": "MELHORES MOMENTOS: G3X 5 x 7 DESIMPAIN | KINGS CUP BRAZIL | 4ª RODADA"
 }
 ],
 "bundesliga": [
@@ -12236,6 +12236,12 @@
 },
 {
 "c": "ESPN NL",
+"f": "2026-12-27",
+"id": "MwfqdxXWcqQ",
+"t": "SCHAKEN en SILOOY over hun POSITIE, PSV-SPITS op plek 7️⃣🇧🇷 | VriendenLoterij Eredivisie Top1000"
+},
+{
+"c": "ESPN NL",
 "f": "2026-12-26",
 "id": "Ewe8cJIMsp8",
 "t": "Frank Rijkaard trok aan 'paardenstaart' René van Rijswijk: \"Moet je maar geen lange haren hebben\" 😅"
@@ -17567,12 +17573,6 @@
 "f": "2026-11-04",
 "id": "zkF8lc21Ff8",
 "t": "Sven Mijnans legt de vinger op de zere plek 🎯"
-},
-{
-"c": "ESPN NL",
-"f": "2026-11-04",
-"id": "AzaI7GIBjuE",
-"t": "PSV VERSPEELT DURE PUNTEN IN CHAMPIONS LEAGUE🫣 \"Je mocht deze gewoon niet verliezen\" | Voetbalpraat"
 }
 ],
 "laliga": [
@@ -17605,6 +17605,24 @@
 "f": "2026-12-27",
 "id": "W9pld0FCDo8",
 "t": "DAVID SÁNCHEZ sigue dejando huella de su talento en #LALIGAFCFUTURES"
+},
+{
+"c": "LALIGA EA SPORTS",
+"f": "2026-12-27",
+"id": "Wy4hMw1SKhw",
+"t": "LALIGA FC FUTURES en DIRECTO: DOMINGO (Fase de grupos) | XXX TORNEO INTERNACIONAL GRAN CANARIA"
+},
+{
+"c": "LALIGA EA SPORTS",
+"f": "2026-12-27",
+"id": "-JThP-oosqI",
+"t": "HUGO GALDEANO y su compromiso en labores defensivas"
+},
+{
+"c": "LALIGA EA SPORTS",
+"f": "2026-12-27",
+"id": "MQaIxG5zWWo",
+"t": "Lo MEJOR de LEE KANG-IN en 2026 en LALIGA"
 },
 {
 "c": "LALIGA EA SPORTS",
@@ -18643,12 +18661,6 @@
 "f": "2026-12-15",
 "id": "xgDk27Hh2EU",
 "t": "¿Quién se alegró más por el gol: Adeyemi o Flick?"
-},
-{
-"c": "LALIGA EA SPORTS",
-"f": "2026-12-15",
-"id": "Wy4hMw1SKhw",
-"t": "LALIGA FC FUTURES en DIRECTO: DOMINGO (Fase de grupos) | XXX TORNEO INTERNACIONAL GRAN CANARIA"
 },
 {
 "c": "LALIGA EA SPORTS",
@@ -22963,18 +22975,6 @@
 "f": "2026-10-24",
 "id": "Aj_Uu9J9MYY",
 "t": "🔴 ATLÉTICO DE MADRID vs RC DEPORTIVO - PREVIA DEL PARTIDO"
-},
-{
-"c": "LALIGA EA SPORTS",
-"f": "2026-10-24",
-"id": "bCwRbiE36c4",
-"t": "JULIÁN ALVAREZ. ✨"
-},
-{
-"c": "LALIGA EA SPORTS",
-"f": "2026-10-24",
-"id": "6LHvDD45lSA",
-"t": "🪙 Los capitanes de Atleti y Dépor, en el sorteo de campo previo al encuentro."
 }
 ],
 "ligue1": [
@@ -27443,6 +27443,12 @@
 "f": "2026-12-27",
 "id": "rvMgv2oBfvA",
 "t": "Accidental Skill or Pure Genius? 😅"
+},
+{
+"c": "Premier League",
+"f": "2026-12-27",
+"id": "rRC4kkJ7J4c",
+"t": "Kobbie Mainoo Dispossessed? NEVER. 😤"
 },
 {
 "c": "Premier League",
