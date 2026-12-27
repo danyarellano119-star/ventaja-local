@@ -2,6 +2,30 @@
 "brasileirao": [
 {
 "c": "CazéTV",
+"f": "2026-12-27",
+"id": "npDGbT9THUc",
+"t": "QUAL PARTE FOI MAIS BONITA NESSE GOL DO FLAMENGO?"
+},
+{
+"c": "CazéTV",
+"f": "2026-12-27",
+"id": "bdyDavSFBHw",
+"t": "NEYMAR NÃO SE PERDOOU PELOS GOLS PERDIDOS! O CRAQUE É EXIGENTE!"
+},
+{
+"c": "CazéTV",
+"f": "2026-12-27",
+"id": "MJN3lM3d8E4",
+"t": "MEMPHIS E KAIO CÉSAR JOGAM DEMAIS JUNTOS!"
+},
+{
+"c": "CazéTV",
+"f": "2026-12-27",
+"id": "pl5_tcc9qyA",
+"t": "A TORCIDA DO COXA DEU AULA DE ARQUIBANCADA! OLHA ESSA FESTA!"
+},
+{
+"c": "CazéTV",
 "f": "2026-12-26",
 "id": "Z1bKdfe4Ixs",
 "t": "TIQUINHO SOARES + BOTAFOGO + NILTON SANTOS: COMBINAÇÃO PERFEITA!"
@@ -89,6 +113,18 @@
 "f": "2026-12-26",
 "id": "SR_LSDYfCAc",
 "t": "SAMUEL LINO TIROU A CAMISA E FOI COMEMORAR COM A NAÇÃO!"
+},
+{
+"c": "CazéTV",
+"f": "2026-12-26",
+"id": "adh8CEErg5I",
+"t": "BIGODE X CAVANHAQUE! A PELADA DE FIM DE ANO DA CAZÉTV SAIU DO CONTROLE!"
+},
+{
+"c": "CazéTV",
+"f": "2026-12-26",
+"id": "Z3JUjEoiPD8",
+"t": "REPRISE: PSG X MAMELODI! VEJA COMO O PSG CONQUISTOU O MUNDIAL DE CLUBES"
 },
 {
 "c": "CazéTV",
@@ -5363,45 +5399,15 @@
 "f": "2026-11-08",
 "id": "1D0AbfOI6WU",
 "t": "SURFE: BRASIL NA ÁGUA! TAINÁ HINCKEL E LAURA RAUPP NO ISA GAMES 2026"
-},
-{
-"c": "CazéTV",
-"f": "2026-11-08",
-"id": "0p5XN2v_2pM",
-"t": "EVENTO COMPLETO (SOM AMBIENTE): GINÁSTICA ARTÍSTICA | JOGOS OLÍMPICOS DA JUVENTUDE DAKAR 2026"
-},
-{
-"c": "CazéTV",
-"f": "2026-11-08",
-"id": "YQIXA4Qoy6Y",
-"t": "INVADIMOS A SELETIVA DO SKELETON E ENTREVISTAMOS A NICOLE SILVEIRA"
-},
-{
-"c": "CazéTV",
-"f": "2026-11-08",
-"id": "xuYpZ8EuC0w",
-"t": "ISSO É RENATO GAÚCHO! GRÊMIO EMPATA COM ATLÉTICO MG E ESTÁ NA FINAL DA COPA DO BRASIL | GERAL CAZÉTV"
-},
-{
-"c": "CazéTV",
-"f": "2026-11-08",
-"id": "vlvjBQjyId0",
-"t": "ISA PAGLIARI TESTA O SIMULADOR DA FÓRMULA 1 USADO PELOS PILOTOS PROFISSIONAIS!"
-},
-{
-"c": "CazéTV",
-"f": "2026-11-08",
-"id": "Y2xr_d52HkY",
-"t": "BRASIL NO ATLETISMO | JOGOS OLÍMPICOS DA JUVENTUDE DAKAR 2026"
-},
-{
-"c": "CazéTV",
-"f": "2026-11-08",
-"id": "Bsj5UH45_AM",
-"t": "JOGO COMPLETO (SOM AMBIENTE): RENNES X LILLE | LIGUE 1 26/27 | 10ª RODADA"
 }
 ],
 "bundesliga": [
+{
+"c": "Bundesliga",
+"f": "2026-12-27",
+"id": "cGMiscnXYTA",
+"t": "Who‘s more famous than Kane? 👀"
+},
 {
 "c": "Bundesliga",
 "f": "2026-12-26",
@@ -9516,6 +9522,12 @@
 "champions": [
 {
 "c": "UEFA",
+"f": "2026-12-27",
+"id": "PHP_z3xCjUs",
+"t": "Rescued it! 😮‍💨"
+},
+{
+"c": "UEFA",
 "f": "2026-12-26",
 "id": "CHIucu6hAv8",
 "t": "Perfect Marchisio tackle!"
@@ -12156,6 +12168,42 @@
 }
 ],
 "eredivisie": [
+{
+"c": "ESPN NL",
+"f": "2026-12-27",
+"id": "qicrjO_koo0",
+"t": "De MEEST BIZARRE EIGEN GOALS 2026 🤯🤦‍♂️"
+},
+{
+"c": "ESPN NL",
+"f": "2026-12-27",
+"id": "K2WJxXUrgYQ",
+"t": "Nummer 5️⃣ van 𝟐𝟎𝟐𝟔 😁📲: 🎁😢"
+},
+{
+"c": "ESPN NL",
+"f": "2026-12-27",
+"id": "WU17OahFgQ8",
+"t": "De 25 BESTE GOALS in de VriendenLoterij Eredivisie 2026 💫"
+},
+{
+"c": "ESPN NL",
+"f": "2026-12-27",
+"id": "6QgwC7Lmpss",
+"t": "Jan van Halst komt met een bijzondere anekdote over piepjonge Clarence Seedorf 😂"
+},
+{
+"c": "ESPN NL",
+"f": "2026-12-27",
+"id": "N7vlXW0Qx4Y",
+"t": "Een openhartige Mounir El Allouchi vertelt over zijn bewogen jaar ❤️"
+},
+{
+"c": "ESPN NL",
+"f": "2026-12-27",
+"id": "6TbQXMFtgaE",
+"t": "MOUNIR EL ALLOUCHI na DUBBEL JAAR: \"DRIE MOOIE DOCHTERS, maar IN MIJN HART heb ik er VIER\" ❤️"
+},
 {
 "c": "ESPN NL",
 "f": "2026-12-26",
@@ -17519,45 +17567,27 @@
 "f": "2026-11-03",
 "id": "e07vDpZKptg",
 "t": "Peter Bosz neemt het op voor Carlos Forbs 🗣️"
-},
-{
-"c": "ESPN NL",
-"f": "2026-11-03",
-"id": "GW_FNFw8xiw",
-"t": "Alle 5️⃣0️⃣ EREDIVISIEGOALS van 𝐆𝐔𝐔𝐒 𝐓𝐈𝐋 voor PSV 👏🔝"
-},
-{
-"c": "ESPN NL",
-"f": "2026-11-03",
-"id": "wlooXLEygTM",
-"t": "Peter Bosz reageert op het overlijden van Jesús de Miguel 🙏"
-},
-{
-"c": "ESPN NL",
-"f": "2026-11-03",
-"id": "_wcB8KXdqCU",
-"t": "Giovanni van Bronckhorst over de kritiek op keeper Tjark Ernst🗣️"
-},
-{
-"c": "ESPN NL",
-"f": "2026-11-03",
-"id": "g7CSuAp84co",
-"t": "\"FEYENOORD - INTER was de MANNEN tegen de JONGENS\" 😔 | Voetbalpraat"
-},
-{
-"c": "ESPN NL",
-"f": "2026-11-02",
-"id": "W9MZc60aWaE",
-"t": "Is het ONTSLAAN van de TRAINER wel de juiste oplossing? 🤔❌ | Voetbalpraat"
-},
-{
-"c": "ESPN NL",
-"f": "2026-11-02",
-"id": "CnbKVVdTkDM",
-"t": "De 5️⃣ GROOTSTE OVERWINNINGEN van FC TWENTE ✨🔥"
 }
 ],
 "laliga": [
+{
+"c": "LALIGA EA SPORTS",
+"f": "2026-12-27",
+"id": "l4lsjXvre-0",
+"t": "Sube el volumen y escucha la reacción de su compañero."
+},
+{
+"c": "LALIGA EA SPORTS",
+"f": "2026-12-27",
+"id": "9GMeL6G-mOc",
+"t": "The Winners Are...."
+},
+{
+"c": "LALIGA EA SPORTS",
+"f": "2026-12-27",
+"id": "ekt7I28J2iw",
+"t": "The best saves of the season so far 🧤🔥 #LALIGAAmerica  #laligaeasports #laligahighlights"
+},
 {
 "c": "LALIGA EA SPORTS",
 "f": "2026-12-26",
@@ -18595,6 +18625,12 @@
 "f": "2026-12-15",
 "id": "xgDk27Hh2EU",
 "t": "¿Quién se alegró más por el gol: Adeyemi o Flick?"
+},
+{
+"c": "LALIGA EA SPORTS",
+"f": "2026-12-15",
+"id": "DH27EpTYiRc",
+"t": "LALIGA FC FUTURES en DIRECTO: DOMINGO (Fase de grupos) | XXX TORNEO INTERNACIONAL GRAN CANARIA"
 },
 {
 "c": "LALIGA EA SPORTS",
@@ -22933,33 +22969,21 @@
 "f": "2026-10-24",
 "id": "cZ4iyfQ0QVQ",
 "t": "El saludo inicial del #AtletiDépor, desde los ojos de la #RefCam."
-},
-{
-"c": "LALIGA EA SPORTS",
-"f": "2026-10-24",
-"id": "HwG9Yygvpj0",
-"t": "¡MIKAUTADZE al rescate ! 🦸‍♂️"
-},
-{
-"c": "LALIGA EA SPORTS",
-"f": "2026-10-24",
-"id": "I85JRFbkEs4",
-"t": "VALENCIA CF 1 - 2 VILLARREAL CF | RESUMEN LALIGA EA SPORTS"
-},
-{
-"c": "LALIGA EA SPORTS",
-"f": "2026-10-24",
-"id": "QClvFPAIOsE",
-"t": "💛 ¡Freeman empata el partido!"
-},
-{
-"c": "LALIGA EA SPORTS",
-"f": "2026-10-24",
-"id": "M3_T-52UZR4",
-"t": "ATLÉTICO DE MADRID 1 - 0 RC DEPORTIVO | RESUMEN LALIGA EA SPORTS"
 }
 ],
 "ligue1": [
+{
+"c": "Ligue 1",
+"f": "2026-12-27",
+"id": "5GVTbjgEr8M",
+"t": "LE MANS FC : L'HISTOIRE D'UN CLUB AU RYTHME DES 24 HEURES"
+},
+{
+"c": "Ligue 1",
+"f": "2026-12-27",
+"id": "IAmRZUuU254",
+"t": "Ethan Mbappé is special ✨ #ligue1mcdonalds  #football #ligue1 #psg #sports #foot #footballshorts"
+},
 {
 "c": "Ligue 1",
 "f": "2026-12-26",
@@ -27398,6 +27422,12 @@
 "premier": [
 {
 "c": "Premier League",
+"f": "2026-12-27",
+"id": "HlGrfMl75hc",
+"t": "Szoboszlai's Hair Is OFF LIMITS 😂"
+},
+{
+"c": "Premier League",
 "f": "2026-12-26",
 "id": "Ig0Vyf5J3zc",
 "t": "INCREDIBLE Premier League Boxing Day Goals"
@@ -27413,6 +27443,12 @@
 "f": "2026-12-26",
 "id": "z1Q5GgpKUaw",
 "t": "Unai Emery Punches The Air In Celebration 🤩"
+},
+{
+"c": "Premier League",
+"f": "2026-12-26",
+"id": "cQEwc-XOQY8",
+"t": "Haaland’s Movement Is SCARY! 🤯"
 },
 {
 "c": "Premier League",
@@ -30398,6 +30434,12 @@
 }
 ],
 "seriea": [
+{
+"c": "Serie A",
+"f": "2026-12-27",
+"id": "cVi0y8frpq4",
+"t": "Behind The Scenes Of Milan-Como | Inside The Match | Serie A 2026/27"
+},
 {
 "c": "Serie A",
 "f": "2026-12-26",
@@ -35791,12 +35833,6 @@
 "f": "2026-09-05",
 "id": "yDrJbKNnk9E",
 "t": "Unreal Second Half at San Siro! | INTER-NAPOLI | HIGHLIGHTS | Serie A 2026/27"
-},
-{
-"c": "Serie A",
-"f": "2026-09-05",
-"id": "bIs0ddQU_G4",
-"t": "LAUTARO COMPLETES THE COMEBACK 🤯 #InterNapoli #SerieA"
 }
 ]
 }
