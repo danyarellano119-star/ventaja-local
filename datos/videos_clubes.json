@@ -14,6 +14,12 @@
 },
 {
 "c": "AC Milan",
+"f": "2026-12-28",
+"id": "31g2sRogY50",
+"t": "PICK YOUR TABLE | Con chi condividerebbero il tavolo i giocatori del Milan? 👀"
+},
+{
+"c": "AC Milan",
 "f": "2026-12-27",
 "id": "9Q5UFEZIX04",
 "t": "Pura velocità, Cisse⚡"
@@ -233,15 +239,15 @@
 "f": "2026-12-22",
 "id": "OLhE-ORw5OA",
 "t": "PULISIC a segno al Maradona | Napoli-Milan 1-1 | Full Match Serie A"
-},
-{
-"c": "AC Milan",
-"f": "2026-12-21",
-"id": "k5AoX-NENI0",
-"t": "50 VOLTE CHRIS PULISIC ⚽ | Tutti i suoi gol in rossonero"
 }
 ],
 "AC Monza": [
+{
+"c": "AC Monza",
+"f": "2026-12-28",
+"id": "dxkZyOQj_YQ",
+"t": "BLOOPERS | Biancorosso è il colore del Natale 😂🎤"
+},
 {
 "c": "AC Monza",
 "f": "2026-12-24",
@@ -475,15 +481,15 @@
 "f": "2026-12-03",
 "id": "3jD3ONajXYs",
 "t": "Matteo Pessina risponde ai tifosi 🗣️⚪️🔴"
-},
-{
-"c": "AC Monza",
-"f": "2026-12-02",
-"id": "KB5rwAL5T_Y",
-"t": "Il secondo episodio di Storie Biancorosse vi porta in campo da una prospettiva inedita 😎⚪🔴"
 }
 ],
 "AS Monaco": [
+{
+"c": "AS MONACO",
+"f": "2026-12-28",
+"id": "EB-9TDbToZ0",
+"t": "Retour de vacances pour nos Rouge & Blanc"
+},
 {
 "c": "AS MONACO",
 "f": "2026-12-24",
@@ -717,12 +723,6 @@
 "f": "2026-11-29",
 "id": "hFwpfFvpE48",
 "t": "Les mots de Filipe Luis avant OL - AS Monaco (Ligue 1, J12)"
-},
-{
-"c": "AS MONACO",
-"f": "2026-11-29",
-"id": "fs40Wuuvwck",
-"t": "ET ÇA CRIE FORT DANS LE VESTIAIRE ! ❤️ OL 1-3 AS Monaco"
 }
 ],
 "AS Roma": [
@@ -1938,6 +1938,12 @@
 "Blackburn Rovers": [
 {
 "c": "Blackburn Rovers Football Club",
+"f": "2026-12-28",
+"id": "J-j-IJEtTOg",
+"t": "Damien Johnson: We need to be resolute and resilient at Wrexham"
+},
+{
+"c": "Blackburn Rovers Football Club",
 "f": "2026-12-27",
 "id": "_mKY27hbxs4",
 "t": "Sam Morsy post-match interview (H) Birmingham City"
@@ -2169,12 +2175,6 @@
 "f": "2026-12-03",
 "id": "CDeVnF4k_Qw",
 "t": "Rovers U18s v Crewe U18s"
-},
-{
-"c": "Blackburn Rovers Football Club",
-"f": "2026-12-02",
-"id": "Gm8c8ON3alU",
-"t": "Archie McCoy looks ahead to FA Youth Cup challenge"
 }
 ],
 "Brentford": [
@@ -2918,6 +2918,18 @@
 },
 {
 "c": "Chelsea Football Club",
+"f": "2026-12-28",
+"id": "kcQmuntGjhM",
+"t": "Stopwatch challenge. Who times their move best? ⏱️👀"
+},
+{
+"c": "Chelsea Football Club",
+"f": "2026-12-28",
+"id": "1xTFkZhlZ-c",
+"t": "All the goals from JOÃO PEDRO 🤳"
+},
+{
+"c": "Chelsea Football Club",
 "f": "2026-12-27",
 "id": "UDraX6wgjMw",
 "t": "LACROIX & ALONSO react post-Coventry | Coventry City 1-3 Chelsea | Premier League 2026/27"
@@ -3131,18 +3143,6 @@
 "f": "2026-12-08",
 "id": "PpmXW-h1wKc",
 "t": "Electric crowd ⚡️"
-},
-{
-"c": "Chelsea Football Club",
-"f": "2026-12-07",
-"id": "UA3rj-xqeVg",
-"t": "Chelsea 3-0 Liverpool | HIGHLIGHTS - Extended | Premier League 2026/27"
-},
-{
-"c": "Chelsea Football Club",
-"f": "2026-12-06",
-"id": "jA_4lSi7lo4",
-"t": "Bullet header from CAICEDO 🇪🇨👊"
 }
 ],
 "Corinthians": [
@@ -3181,6 +3181,30 @@
 "f": "2026-12-28",
 "id": "XoxAhahALVo",
 "t": "🔙"
+},
+{
+"c": "Corinthians TV",
+"f": "2026-12-28",
+"id": "xrFk9VOYySw",
+"t": "Ricardinho se reuniu com comissão técnica e staff do Timão no CT Dr. Joaquim Grava! 👊🏽"
+},
+{
+"c": "Corinthians TV",
+"f": "2026-12-28",
+"id": "vbxBiSby1hg",
+"t": "EXECUTIVO DE FUTEBOL RICARDINHO SE REÚNE COM COMISSÃO TÉCNICA E STAFF DO TIMÃO"
+},
+{
+"c": "Corinthians TV",
+"f": "2026-12-28",
+"id": "Ul3a28QhfFI",
+"t": "BASTIDORES NO AR! 📹"
+},
+{
+"c": "Corinthians TV",
+"f": "2026-12-28",
+"id": "NdaH3PfeULI",
+"t": "BASTIDORES BASQUETE | CORINTHIANS 70 X 65 UNIÃO CORINTHIANS | NBB CAIXA 2026/27 | 16ª RODADA"
 },
 {
 "c": "Corinthians TV",
@@ -3361,30 +3385,6 @@
 "f": "2026-12-11",
 "id": "sFL3NgZ5Vw4",
 "t": "FIEL TORCIDA CELEBRA OS 50 ANOS DA INVASÃO DE 1976"
-},
-{
-"c": "Corinthians TV",
-"f": "2026-12-08",
-"id": "sDnCU8wc3t4",
-"t": "PREPARAÇÃO NO CT! ⚫️⚪️"
-},
-{
-"c": "Corinthians TV",
-"f": "2026-12-08",
-"id": "9_-IaUJwx-Q",
-"t": "O Corinthians é do povo. O rap também. 🖤🤍"
-},
-{
-"c": "Corinthians TV",
-"f": "2026-12-08",
-"id": "MyEXrH7H1C4",
-"t": "A preparação não para! 👀🔥"
-},
-{
-"c": "Corinthians TV",
-"f": "2026-12-08",
-"id": "phWuZLMSyEk",
-"t": "O golaço que garantiu o título para #OsFilhosDoTerrão Sub-13! 💪🏽🤩"
 }
 ],
 "Coventry City": [
@@ -4116,6 +4116,12 @@
 "Everton": [
 {
 "c": "Everton Football Club",
+"f": "2026-12-28",
+"id": "jviDgjQ9UVg",
+"t": "EVERTON v MAN CITY | David Moyes’ Premier League pre-match press conference"
+},
+{
+"c": "Everton Football Club",
 "f": "2026-12-26",
 "id": "-NIkRb8l9Ms",
 "t": "EVERTON v SUNDERLAND | Live post-match reaction"
@@ -4347,12 +4353,6 @@
 "f": "2026-11-18",
 "id": "iNYMPHYLdZQ",
 "t": "🦅🤔 Why Are Hawks Flying Around Everton's Stadium?! | Behind Blue Eyes Ep.8"
-},
-{
-"c": "Everton Football Club",
-"f": "2026-11-17",
-"id": "KW2r9fobXNw",
-"t": "🏟️💪 Inside the tunnel before a Premier League fixture at Hill Dickinson Stadium! #premierleague"
 }
 ],
 "FC Barcelona": [
@@ -4361,6 +4361,24 @@
 "f": "2026-12-28",
 "id": "2tZ3Z0g-RC0",
 "t": "🔴 LIVE | FC BARCELONA OPEN DOORS TRAINING SESSION (December 2026)"
+},
+{
+"c": "FC Barcelona",
+"f": "2026-12-28",
+"id": "sg98mOtvosI",
+"t": "🔴 BARÇA LIVE | RCD ESPANYOL vs FC BARCELONA | LALIGA 26/27 ⚽"
+},
+{
+"c": "FC Barcelona",
+"f": "2026-12-28",
+"id": "KO18fP6xzPk",
+"t": "What's Lamine Yamal's BEST goal of 2026?  Lamine TOP goals 🔥 #fcbarcelona #shorts #lamineyamal"
+},
+{
+"c": "FC Barcelona",
+"f": "2026-12-28",
+"id": "Dhv4-HwiYm8",
+"t": "FC BARCELONA's BEST GOALS of the 2026 🔥🔵🔴"
 },
 {
 "c": "FC Barcelona",
@@ -4577,27 +4595,21 @@
 "f": "2026-12-18",
 "id": "mulYFDR1_Xc",
 "t": "🔥 MATCH PREVIEW: FC BARCELONA vs REAL SOCIEDAD🔥 | LA LIGA 2026/27"
-},
-{
-"c": "FC Barcelona",
-"f": "2026-12-18",
-"id": "CcHTcUDvjqE",
-"t": "IT'S ALL ABOUT PRECISION! 🎯 Unlock the Full Training Recap! #fcbarcelona #football"
-},
-{
-"c": "FC Barcelona",
-"f": "2026-12-18",
-"id": "ddd3SYsRucg",
-"t": "Taking care of every little detail. 👌 #fcbarcelona #shorts"
-},
-{
-"c": "FC Barcelona",
-"f": "2026-12-18",
-"id": "4geHEh5w4_Q",
-"t": "Bon diaaaaa #fcbarcelona #shorts"
 }
 ],
 "Fenerbahçe SK": [
+{
+"c": "Fenerbahçe SK",
+"f": "2026-12-28",
+"id": "Q5T-qToaodU",
+"t": "🏀 Fenerbahçe Tarfin - Galatasaray Çağdaş Faktoring | Halkbank Kadınlar Türkiye Kupası Final Maçı"
+},
+{
+"c": "Fenerbahçe SK",
+"f": "2026-12-28",
+"id": "zUQP6QuW-zg",
+"t": "İlk Dosya Nelson Semedo ile Açılıyor! | Fenerbahçe Dosyası #shorts"
+},
 {
 "c": "Fenerbahçe SK",
 "f": "2026-12-27",
@@ -4825,18 +4837,6 @@
 "f": "2026-12-05",
 "id": "uMMcc9o63_E",
 "t": "🏀 Fenerbahçe Tarfin - İstanbul GSK | Halkbank Kadınlar Basketbol Süper Ligi 10. Hafta"
-},
-{
-"c": "Fenerbahçe SK",
-"f": "2026-12-05",
-"id": "l3CByLPIqSY",
-"t": "Teknik Direktörümüz Emre Belözoğlu'nun maç sonu basın toplantısı | İ. Başakşehir FK 2-2 Fenerbahçe"
-},
-{
-"c": "Fenerbahçe SK",
-"f": "2026-12-04",
-"id": "zmOf7ykktq4",
-"t": "inside: Fenerbahçe Tarfin 🆚 Kızılyıldız #euroleague"
 }
 ],
 "Feyenoord": [
@@ -5084,6 +5084,12 @@
 "Fiorentina": [
 {
 "c": "ACF Fiorentina",
+"f": "2026-12-28",
+"id": "s0aS_CWwujY",
+"t": "🏆 IMMORTALI | SUPERCOPPA 1996: Batigol e una notte indimenticabile."
+},
+{
+"c": "ACF Fiorentina",
 "f": "2026-12-27",
 "id": "Zg-E3nervOE",
 "t": "Torneo di Natale al RBC Viola Park"
@@ -5315,15 +5321,27 @@
 "f": "2026-12-11",
 "id": "DQGBK4TLTpE",
 "t": "Primavera: Andreazzoli verso la Lazio dopo la vittoria in Youth League"
-},
-{
-"c": "ACF Fiorentina",
-"f": "2026-12-11",
-"id": "_hC2gk1mbbo",
-"t": "VIOLA DAILY LIVE - 11 DICEMBRE 2026"
 }
 ],
 "Flamengo": [
+{
+"c": "Flamengo TV",
+"f": "2026-12-28",
+"id": "hf5Wl3t386s",
+"t": "NÃO PASSA NADA! TOP 10 DEFESAS DO FLAMENGO EM 2026"
+},
+{
+"c": "Flamengo TV",
+"f": "2026-12-28",
+"id": "06l4Bp9LxSY",
+"t": "2027 COMEÇOU! JOAQUÍN PAPA E A COMISSÃO TÉCNICA DO FLAMENGO INICIAM TRABALHOS NO NINHO! #flamengo"
+},
+{
+"c": "Flamengo TV",
+"f": "2026-12-28",
+"id": "Wfzdu0FZba4",
+"t": "NÉLIO E LINO: O MESMO DNA DE ENTREGA QUE A NAÇÃO RESPEITA! 🔴⚫⚽️"
+},
 {
 "c": "Flamengo TV",
 "f": "2026-12-27",
@@ -5545,27 +5563,15 @@
 "f": "2026-12-18",
 "id": "maRt8pGnk-8",
 "t": "IVO MEIRELLES - MENGOCAST #77"
-},
-{
-"c": "Flamengo TV",
-"f": "2026-12-18",
-"id": "q2UJeAslCIo",
-"t": "\"Quando o Flamengo chama, não é convite, é convocação\": recado dado pra esse projeto! 🔴⚫🎬"
-},
-{
-"c": "Flamengo TV",
-"f": "2026-12-18",
-"id": "v4L3PLKfCiQ",
-"t": "GANHAR DO PALMEIRAS FORA DE CASA E CONFIRMAR A TAÇA: SABOR ESPECIAL DEMAIS! 🔴⚫✨"
-},
-{
-"c": "Flamengo TV",
-"f": "2026-12-18",
-"id": "C1fOg4oyKxk",
-"t": "Nem todo rubro-negro sabe como o Urubu virou mascote e o filme vem sem spoiler! 🦅🔴⚫"
 }
 ],
 "Fluminense": [
+{
+"c": "Fluminense Football Club",
+"f": "2026-12-28",
+"id": "8DpFCAIFPPA",
+"t": "JOHN KENNEDY PARTICIPA DO AMIGO OCULTO DA FLUTV! 🇭🇺🎄 #Natal #Especial #JK"
+},
 {
 "c": "Fluminense Football Club",
 "f": "2026-12-26",
@@ -5799,12 +5805,6 @@
 "f": "2026-12-03",
 "id": "2bpXPi5xQIs",
 "t": "AO VIVO - RED BULL BRAGANTINO X FLUMINENSE | CAMPEONATO BRASILEIRO 2026 | 38ª RODADA"
-},
-{
-"c": "Fluminense Football Club",
-"f": "2026-12-03",
-"id": "7UILehQgv9U",
-"t": "BASTIDORES I FLUMINENSE 2 X 0 FLAMENGO I CAMPEÃO CARIOCA FEMININO 2026"
 }
 ],
 "Fulham": [
@@ -6052,6 +6052,18 @@
 "Galatasaray SK": [
 {
 "c": "Galatasaray",
+"f": "2026-12-28",
+"id": "M0NaVQjAZOI",
+"t": "🔴 Galatasaray Çağdaş Faktoring - Fenerbahçe Tarfin Maç Önü Yayını"
+},
+{
+"c": "Galatasaray",
+"f": "2026-12-28",
+"id": "tpCpLmtXxeQ",
+"t": "🔴 Halkbank Kadınlar Türkiye Kupası Şampiyonu Galatasaray Çağdaş Faktoring"
+},
+{
+"c": "Galatasaray",
 "f": "2026-12-27",
 "id": "8JuRW5u1NXk",
 "t": "🔴 Galatasaray Çağdaş Faktoring - Fenerbahçe Tarfin Maç Önü Yayını"
@@ -6277,18 +6289,6 @@
 "f": "2026-12-07",
 "id": "29Y2wnCMXGk",
 "t": "🔴 Galatasarayımız, AEK maçı öncesi son antrenmanını gerçekleştirdi #AEKvGS #UCL"
-},
-{
-"c": "Galatasaray",
-"f": "2026-12-07",
-"id": "5QD0FDnw36A",
-"t": "🔴 Teknik direktörümüz Okan Buruk ile Abdülkerim Bardakcı'nın, AEK maçı öncesi basın toplantısı"
-},
-{
-"c": "Galatasaray",
-"f": "2026-12-07",
-"id": "l5eFe_TDado",
-"t": "🔴 Kulüp Doktorumuz Yener İnce'den açıklamalar"
 }
 ],
 "Girona": [
@@ -6297,6 +6297,12 @@
 "f": "2026-12-28",
 "id": "jvWAi9cHXrU",
 "t": "Un any ple de projectes, experiències i iniciatives | GIRONA FC"
+},
+{
+"c": "Girona FC",
+"f": "2026-12-28",
+"id": "sHR2AHomWbM",
+"t": "Ens preparem per al GIRONA VS CE SABADELL | GIRONA FC"
 },
 {
 "c": "Girona FC",
@@ -6525,12 +6531,6 @@
 "f": "2026-11-26",
 "id": "NcVPl2xJ1Pk",
 "t": "Troba la teva HISTÒRIA amb ETIHAD | GIRONA FC"
-},
-{
-"c": "Girona FC",
-"f": "2026-11-26",
-"id": "W95K7FcxdfE",
-"t": "Entrevista a GAZZANIGA | GIRONA FC"
 }
 ],
 "Gremio": [
@@ -6784,6 +6784,18 @@
 },
 {
 "c": "Inter",
+"f": "2026-12-28",
+"id": "miWgS8wUeao",
+"t": "Rabona mode: ON 🪄"
+},
+{
+"c": "Inter",
+"f": "2026-12-28",
+"id": "T_20kOXI4_A",
+"t": "Sometimes, the simplest gifts mean the most 🥹"
+},
+{
+"c": "Inter",
 "f": "2026-12-27",
 "id": "TLqfsga-NBQ",
 "t": "Bringing the warmth of the Nerazzurri family beyond the pitch 🖤💙"
@@ -7003,18 +7015,6 @@
 "f": "2026-12-21",
 "id": "zDrjsv45qd4",
 "t": "All pictures lead us 𝐡𝐞𝐫𝐞 🖤💙"
-},
-{
-"c": "Inter",
-"f": "2026-12-20",
-"id": "nHtnkKgnQpo",
-"t": "ACROSS GENERATIONS 🖤💙 | EP. 02 📹"
-},
-{
-"c": "Inter",
-"f": "2026-12-20",
-"id": "M0Wc6FjEwP8",
-"t": "EP. 104 | Samuel - Il termometro"
 }
 ],
 "Ipswich Town": [
@@ -7268,6 +7268,48 @@
 },
 {
 "c": "Juventus",
+"f": "2026-12-28",
+"id": "bSkhYur8sto",
+"t": "THAT SAVE WAS OUT OF THIS WORLD! 🧤"
+},
+{
+"c": "Juventus",
+"f": "2026-12-28",
+"id": "B8QuupI7zzM",
+"t": "JUVENTUS U20’S BEST GOALS OF 2026! 🔥"
+},
+{
+"c": "Juventus",
+"f": "2026-12-28",
+"id": "VcevALHDJd4",
+"t": "End of year training ⏰"
+},
+{
+"c": "Juventus",
+"f": "2026-12-28",
+"id": "pX1Y-83F0As",
+"t": "HOW ON EARTH DID SZCZĘSNY REACH THAT?! 🤯"
+},
+{
+"c": "Juventus",
+"f": "2026-12-28",
+"id": "gg_zyjU2dEg",
+"t": "Time to get back at it! 👊"
+},
+{
+"c": "Juventus",
+"f": "2026-12-28",
+"id": "Ly6Qpjf92So",
+"t": "WHEN BUFFON MADE THE IMPOSSIBLE POSSIBLE! 🐐"
+},
+{
+"c": "Juventus",
+"f": "2026-12-28",
+"id": "ieID1Bgltkw",
+"t": "BUFFON WITH A CHAMPIONS LEAGUE MIRACLE! 🧤"
+},
+{
+"c": "Juventus",
 "f": "2026-12-27",
 "id": "watWkaO3_0Q",
 "t": "JUVENTUS WOMEN’S BEST GOALS OF 2026! 🔥"
@@ -7457,51 +7499,15 @@
 "f": "2026-12-23",
 "id": "sdo-rYGWRYI",
 "t": "QUAGLIARELLA ONLY SCORED WORLDIES! 🤯"
-},
-{
-"c": "Juventus",
-"f": "2026-12-23",
-"id": "902gjZG6whw",
-"t": "WHERE THE YILDIZ MAGIC BEGAN! 🪄"
-},
-{
-"c": "Juventus",
-"f": "2026-12-23",
-"id": "Fpf2xKGKj3g",
-"t": "JUVENTUS NEXT GEN’S BEST GOALS OF 2026! 🔥"
-},
-{
-"c": "Juventus",
-"f": "2026-12-23",
-"id": "JfFGa2sKT0U",
-"t": "PIRLO’S VISION, PEPE’S MASTERPIECE! 🎨"
-},
-{
-"c": "Juventus",
-"f": "2026-12-23",
-"id": "1AEhMxw9Rgc",
-"t": "A SAVE, THE CROSSBAR… FINALLY A GOAL! 😅"
-},
-{
-"c": "Juventus",
-"f": "2026-12-22",
-"id": "mGDCqJuN5VY",
-"t": "A SPECIAL MEETING WITH HIS JUVENTUS HEROES! ✨"
-},
-{
-"c": "Juventus",
-"f": "2026-12-22",
-"id": "LNTid_vHjE0",
-"t": "A CLASSIC MANDŽUKIĆ HEADER! 😮‍💨"
-},
-{
-"c": "Juventus",
-"f": "2026-12-22",
-"id": "D8rbNyM--O8",
-"t": "THAT LEFT FOOT FROM REYNAUD! 🔥"
 }
 ],
 "Leeds United": [
+{
+"c": "Leeds United Official",
+"f": "2026-12-28",
+"id": "XqQFIuOPRlw",
+"t": "Daniel Farke pre-match press conference | Hull City v Leeds United | Premier League"
+},
 {
 "c": "Leeds United Official",
 "f": "2026-12-26",
@@ -7735,15 +7741,15 @@
 "f": "2026-12-07",
 "id": "i3dtQjXxByQ",
 "t": "\"We wanted to put our footprint on the game\" | Simon Wood | Thornaby Women 0-4 Leeds United Women"
-},
-{
-"c": "Leeds United Official",
-"f": "2026-12-07",
-"id": "4clYH3FQFlA",
-"t": "FA Youth Cup progress! | Uncut exclusive footage | Lincoln City U18 1-2 Leeds United U18"
 }
 ],
 "Lincoln City": [
+{
+"c": "Lincoln",
+"f": "2026-12-28",
+"id": "4QYelyT0lYs",
+"t": "Digital Experience | Lincoln"
+},
 {
 "c": "Lincoln",
 "f": "2026-12-27",
@@ -7976,12 +7982,6 @@
 "c": "Lincoln",
 "f": "2026-10-15",
 "id": "QV_qaLNzCII",
-"t": "Meet Terry’s iconic 1963 Lincoln Continental® Sedan | Lincoln"
-},
-{
-"c": "Lincoln",
-"f": "2026-10-15",
-"id": "jePtMIfnm2s",
 "t": "Meet Terry’s iconic 1963 Lincoln Continental® Sedan | Lincoln"
 }
 ],
@@ -9026,6 +9026,24 @@
 "Palmeiras": [
 {
 "c": "TV Palmeiras Sportingbet",
+"f": "2026-12-28",
+"id": "_LlO_aasUGc",
+"t": "PALMEIRAS FAZ DOAÇÃO E MUDA O DIA DE CRIANÇAS! 💚⚽"
+},
+{
+"c": "TV Palmeiras Sportingbet",
+"f": "2026-12-28",
+"id": "RPNkBDaWUQM",
+"t": "PAY EM AÇÃO: RELEMBRE OS DESTAQUES DE 2026"
+},
+{
+"c": "TV Palmeiras Sportingbet",
+"f": "2026-12-28",
+"id": "FsjiArUk2u8",
+"t": "CARLOS MIGUEL EMPAREDOU O GOL DO PALMEIRAS EM 2026"
+},
+{
+"c": "TV Palmeiras Sportingbet",
 "f": "2026-12-27",
 "id": "G6xvj8JUZpI",
 "t": "FLACO LÓPEZ, O ARTILHEIRO DO PALMEIRAS EM 2026"
@@ -9245,24 +9263,6 @@
 "f": "2026-12-21",
 "id": "fYW47yaYDC4",
 "t": "MESSI CUP: A JORNADA DA BASE MAIS VITORIOSA DO BRASIL"
-},
-{
-"c": "TV Palmeiras Sportingbet",
-"f": "2026-12-21",
-"id": "aK-02i7_3mw",
-"t": "O CAMINHO DO PALMEIRAS PENTACAMPEÃO DA COPA DO BRASIL"
-},
-{
-"c": "TV Palmeiras Sportingbet",
-"f": "2026-12-21",
-"id": "DqA8rGsPIu0",
-"t": "CAMPEÃS DO PAULISTÃO F! FESTA DO PALMEIRAS NO CAMPO!"
-},
-{
-"c": "TV Palmeiras Sportingbet",
-"f": "2026-12-21",
-"id": "e-PdCnpJRmE",
-"t": "ROBSON COMENTA VOLTA E CRIAS INTENSIFICAM A PREPARAÇÃO!"
 }
 ],
 "Paris FC": [
@@ -9511,6 +9511,12 @@
 "RB Leipzig": [
 {
 "c": "RB Leipzig",
+"f": "2026-12-28",
+"id": "zrf_yXm-Gxk",
+"t": "“And ever since then, they call me Josh” 💀 | Brajan Gruda Answers Your Questions"
+},
+{
+"c": "RB Leipzig",
 "f": "2026-12-26",
 "id": "KeVkE9AENhk",
 "t": "Ever seen a wall like this? 😝🎯 Full video out now on our channel, check it out! 🙌"
@@ -9742,15 +9748,21 @@
 "f": "2026-12-01",
 "id": "6K_5BPSa5Nc",
 "t": "„Nach Berlin zu fahren, ist einfach geil\" | PK vor Bayer 04 Leverkusen - RB Leipzig | DFB-Pokal"
-},
-{
-"c": "RB Leipzig",
-"f": "2026-12-01",
-"id": "j81KxSP9T1s",
-"t": "Football bromance part 2 ❤️"
 }
 ],
 "Real Betis": [
+{
+"c": "Real Betis Balompié",
+"f": "2026-12-28",
+"id": "ySsmpSzIe1k",
+"t": "Era broma jeje 😝"
+},
+{
+"c": "Real Betis Balompié",
+"f": "2026-12-28",
+"id": "-jBgiDCNoQM",
+"t": "Las mejores paradas del año de don Álvaro Valles en 2026 ⛔🧤"
+},
 {
 "c": "Real Betis Balompié",
 "f": "2026-12-27",
@@ -9978,18 +9990,6 @@
 "f": "2026-12-15",
 "id": "mR4CHgY7SIw",
 "t": "Ya estamos en el Estadio Ruta de la Plata 🏟✨"
-},
-{
-"c": "Real Betis Balompié",
-"f": "2026-12-14",
-"id": "0a4-gM6t5BI",
-"t": "🚨 DIRECTO | Rueda de prensa de Manuel Pellegrini previa al #ZamoraRealBetis ⚽💚"
-},
-{
-"c": "Real Betis Balompié",
-"f": "2026-12-13",
-"id": "7ljLLvEco04",
-"t": "Resumen del partido Betis Deportivo - Salerm Puente Genil FC (4-1) | CANTERA"
 }
 ],
 "Real Madrid": [
@@ -9998,6 +9998,12 @@
 "f": "2026-12-28",
 "id": "BnPefQ9ODRo",
 "t": "🏎️ Can VINI JR. match a BMW’s SPEED? 💨"
+},
+{
+"c": "Real Madrid",
+"f": "2026-12-28",
+"id": "UR7dcRo_kR4",
+"t": "Jude Bellingham 2026 | Every GOAL& ASSIST for Real Madrid"
 },
 {
 "c": "Real Madrid",
@@ -10226,15 +10232,15 @@
 "f": "2026-12-18",
 "id": "Z5CZ0ZYyiKw",
 "t": "The SMOOTHEST chip from Jude! 🫢"
-},
-{
-"c": "Real Madrid",
-"f": "2026-12-17",
-"id": "cQz8S9AYaUg",
-"t": "⏱️ MINUTO A MINUTO | Real Ávila vs Real Madrid | Copa del Rey"
 }
 ],
 "SC Paderborn 07": [
+{
+"c": "SC Paderborn 07 TV (official)",
+"f": "2026-12-28",
+"id": "DkJGFhuiS_8",
+"t": "Bald geschafft ✊🤣"
+},
 {
 "c": "SC Paderborn 07 TV (official)",
 "f": "2026-12-27",
@@ -10468,12 +10474,6 @@
 "f": "2026-12-12",
 "id": "FwQ0D2t3QBI",
 "t": "Hoffi und Ruben musikalisch unterwegs 🎵"
-},
-{
-"c": "SC Paderborn 07 TV (official)",
-"f": "2026-12-11",
-"id": "twA684WuOjA",
-"t": "Hinter Türchen 11 versteckt sich das historische Tor von Moritz Stoppelkamp🎁👏"
 }
 ],
 "SV 07 Elversberg": [
@@ -10721,6 +10721,12 @@
 "Sabah FK": [
 {
 "c": "Sabah",
+"f": "2026-12-28",
+"id": "o2clDzji7Rw",
+"t": "Neyi kutladığınızı biliyor musunuz?"
+},
+{
+"c": "Sabah",
 "f": "2026-12-27",
 "id": "GVfPvtG1KKk",
 "t": "Türkiye Kupası'nda görünmeyenler, oyuncular, Süper Lig ve Anadolu kulüpleri | Sahanın İçinden B1"
@@ -10952,12 +10958,6 @@
 "f": "2026-12-05",
 "id": "YMWPPIhwSUE",
 "t": "Filistinli çocukların gözünden: Yarım kalan çocukluk"
-},
-{
-"c": "Sabah",
-"f": "2026-12-05",
-"id": "pLwhncHWXuA",
-"t": "Neden herkes birbirine benziyor?"
 }
 ],
 "Sevilla": [
@@ -11205,6 +11205,12 @@
 "Sheffield United": [
 {
 "c": "Sheffield United FC",
+"f": "2026-12-28",
+"id": "Ki4J9f3yhWM",
+"t": "Chris Wilder | Derby County v Sheffield United | Match preview"
+},
+{
+"c": "Sheffield United FC",
 "f": "2026-12-27",
 "id": "dZWq47689l8",
 "t": "Sheffield United 1-0 Middlesbrough | Extended EFL Championship highlights 🎞️"
@@ -11436,12 +11442,6 @@
 "f": "2026-12-03",
 "id": "Gjxql55KruQ",
 "t": "Wilder delighted by Phillips appeal success"
-},
-{
-"c": "Sheffield United FC",
-"f": "2026-11-29",
-"id": "O-W0rsD4ZTc",
-"t": "Queens Park Rangers 1-1 Sheffield United | Extended EFL Championship highlights 🎞️"
 }
 ],
 "Southampton": [
@@ -11689,6 +11689,12 @@
 "Sparta Rotterdam": [
 {
 "c": "Sparta Rotterdam",
+"f": "2026-12-28",
+"id": "7aHOU7roeug",
+"t": "Een elftal aan doelpunten voor Milan Zonneveld in de eerste seizoenshelft"
+},
+{
+"c": "Sparta Rotterdam",
 "f": "2026-12-22",
 "id": "_rf4f3DLl64",
 "t": "Djomar Giersthove: \"Dat ik nu al mijn debuut heb gemaakt, was een halfjaar geleden ondenkbaar\""
@@ -11920,15 +11926,15 @@
 "f": "2026-11-06",
 "id": "vwA1IFq_MUI",
 "t": "Cedric Hatenboer: \"Weet nog niet of ik deze celebration ga houden\""
-},
-{
-"c": "Sparta Rotterdam",
-"f": "2026-11-02",
-"id": "-W2ptflhDy8",
-"t": "Driepunter voor Sparta in Groningen | Samenvatting FC Groningen - Sparta Rotterdam"
 }
 ],
 "Stoke City": [
+{
+"c": "Stoke City FC",
+"f": "2026-12-28",
+"id": "PLvsOQk0hAI",
+"t": "'Learn, believe and be us' | Luke Graham looks ahead to Bristol City"
+},
 {
 "c": "Stoke City FC",
 "f": "2026-12-27",
@@ -12162,12 +12168,6 @@
 "f": "2026-11-29",
 "id": "9LU-pREPxZw",
 "t": "📺​ Extended Highlights | West Ham United 1-0 Stoke City"
-},
-{
-"c": "Stoke City FC",
-"f": "2026-11-28",
-"id": "gH1axpGhoCs",
-"t": "\"Share all emotions and experiences together.\" | Mark Robins on defeat at the London Stadium"
 }
 ],
 "Swansea City": [
@@ -12669,6 +12669,18 @@
 },
 {
 "c": "Tottenham Hotspur",
+"f": "2026-12-28",
+"id": "eXRdEkSYXQI",
+"t": "“It's gone straight in!” 😱"
+},
+{
+"c": "Tottenham Hotspur",
+"f": "2026-12-28",
+"id": "UgbUf4SkwqY",
+"t": "손흥민이니까 가능했던 순간🇰🇷🤍 | 22/23 브라이튼전"
+},
+{
+"c": "Tottenham Hotspur",
 "f": "2026-12-27",
 "id": "GHdOmVto9F8",
 "t": "Madders and Mo love the darts 🎯"
@@ -12882,18 +12894,6 @@
 "f": "2026-12-13",
 "id": "J0BytNCuxzk",
 "t": "Ben's first Premier League goal for Spurs! 🚀"
-},
-{
-"c": "Tottenham Hotspur",
-"f": "2026-12-12",
-"id": "slaqiWKCeK8",
-"t": "The Hotspur Way: Micky van de Ven | An Official Tottenham and Sports Illustrated Production 🎙️"
-},
-{
-"c": "Tottenham Hotspur",
-"f": "2026-12-11",
-"id": "eNxosE6REdU",
-"t": "Lucas Moura in Barcelona ✨"
 }
 ],
 "Toulouse": [
@@ -13141,6 +13141,12 @@
 "Werder Bremen": [
 {
 "c": "Werder Bremen",
+"f": "2026-12-28",
+"id": "2yBxL6IdcR4",
+"t": "LIVE: Budenzauber Emsland 2027 mit den Werder Legenden | SV Werder Bremen"
+},
+{
+"c": "Werder Bremen",
 "f": "2026-12-23",
 "id": "yjfKnuTFKAs",
 "t": "\"WIE KANNST DU DAS TRINKEN?\" 🎄 - WERDER XMAS-GAMES 2026 mit Reis, Wirtz, Friedl und Arthur"
@@ -13372,12 +13378,6 @@
 "f": "2026-10-24",
 "id": "-67uyKUou9M",
 "t": "1. FSV Mainz 05 - SV Werder Bremen I 2:3 I Pressekonferenz"
-},
-{
-"c": "Werder Bremen",
-"f": "2026-10-22",
-"id": "hIWbDq_iKO8",
-"t": "Pressekonferenz vor Mainz I SV Werder Bremen"
 }
 ],
 "Willem II": [],
