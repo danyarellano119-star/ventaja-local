@@ -2,6 +2,12 @@
 "brasileirao": [
 {
 "c": "CazéTV",
+"f": "2026-12-28",
+"id": "adh8CEErg5I",
+"t": "QUADRA ABERTA | E SE AS REGRAS DO TÊNIS MUDASSEM? EP. 24"
+},
+{
+"c": "CazéTV",
 "f": "2026-12-27",
 "id": "npDGbT9THUc",
 "t": "QUAL PARTE FOI MAIS BONITA NESSE GOL DO FLAMENGO?"
@@ -65,6 +71,12 @@
 "f": "2026-12-27",
 "id": "P9o2bsEZMgw",
 "t": "QUER UM NOVE BOLADO? 21 GOLS E ARTILHEIRO DO BRASILEIRÃO!"
+},
+{
+"c": "CazéTV",
+"f": "2026-12-27",
+"id": "Mch0LsD22Eg",
+"t": "JOGO COMPLETO: CRYSTAL PALACE X ARSENAL | PREMIER LEAGUE 26/27 | 17ª RODADA"
 },
 {
 "c": "CazéTV",
@@ -155,12 +167,6 @@
 "f": "2026-12-26",
 "id": "SR_LSDYfCAc",
 "t": "SAMUEL LINO TIROU A CAMISA E FOI COMEMORAR COM A NAÇÃO!"
-},
-{
-"c": "CazéTV",
-"f": "2026-12-26",
-"id": "adh8CEErg5I",
-"t": "QUADRA ABERTA | E SE AS REGRAS DO TÊNIS MUDASSEM? EP. 24"
 },
 {
 "c": "CazéTV",
@@ -1287,8 +1293,8 @@
 {
 "c": "CazéTV",
 "f": "2026-12-17",
-"id": "Mch0LsD22Eg",
-"t": "AO VIVO: MERCADO DA BOLA! QUE TIME BRASILEIRO MELHOR PRA 2027? | GERAL CAZÉTV"
+"id": "pe65d4R-rQE",
+"t": "MERCADO DA BOLA! QUE TIME BRASILEIRO MELHOR PRA 2027? | GERAL CAZÉTV"
 },
 {
 "c": "CazéTV",
@@ -5393,15 +5399,15 @@
 "f": "2026-11-09",
 "id": "4WTyH31Yq6Q",
 "t": "FLACO LÓPEZ: O MELHOR JOGADOR DO FUTEBOL BRASILEIRO?"
-},
-{
-"c": "CazéTV",
-"f": "2026-11-09",
-"id": "KshVZTl4-R4",
-"t": "SURFE | ISA GAMES 2026 | VALENDO VAGA OLÍMPICA | 3º DIA"
 }
 ],
 "bundesliga": [
+{
+"c": "Bundesliga",
+"f": "2026-12-28",
+"id": "9VbUl99tUEY",
+"t": "Franck Ribéry was a scary player! 😨"
+},
 {
 "c": "Bundesliga",
 "f": "2026-12-27",
@@ -12176,6 +12182,12 @@
 "eredivisie": [
 {
 "c": "ESPN NL",
+"f": "2026-12-28",
+"id": "d8V-ZyQhYTk",
+"t": "De 25 BESTE GOALS in de Keuken Kampioen Divisie 2026 💥"
+},
+{
+"c": "ESPN NL",
 "f": "2026-12-27",
 "id": "qicrjO_koo0",
 "t": "De MEEST BIZARRE EIGEN GOALS 2026 🤯🤦‍♂️"
@@ -12226,7 +12238,7 @@
 "c": "ESPN NL",
 "f": "2026-12-27",
 "id": "w0yLpbVGF7A",
-"t": "De meest merkwaardige eigen goals 2026 🤦‍♂️😬"
+"t": "De meest bizarre eigen goals 2026 🤦‍♂️😬"
 },
 {
 "c": "ESPN NL",
@@ -17567,15 +17579,21 @@
 "f": "2026-11-04",
 "id": "FsX3YLjDQ80",
 "t": "Mooie interacties tussen Allard Lindhout en Sofyan Amrabat tijdens Ajax - AZ 🗣️🤝"
-},
-{
-"c": "ESPN NL",
-"f": "2026-11-04",
-"id": "zkF8lc21Ff8",
-"t": "Sven Mijnans legt de vinger op de zere plek 🎯"
 }
 ],
 "laliga": [
+{
+"c": "LALIGA EA SPORTS",
+"f": "2026-12-28",
+"id": "uv6vzoEE2dk",
+"t": "Bajo presión y con tiempo para inventarse un TACONAZO"
+},
+{
+"c": "LALIGA EA SPORTS",
+"f": "2026-12-28",
+"id": "-ujxQpds6cI",
+"t": "Kang-in ✨"
+},
 {
 "c": "LALIGA EA SPORTS",
 "f": "2026-12-27",
@@ -18661,6 +18679,12 @@
 "f": "2026-12-15",
 "id": "xgDk27Hh2EU",
 "t": "¿Quién se alegró más por el gol: Adeyemi o Flick?"
+},
+{
+"c": "LALIGA EA SPORTS",
+"f": "2026-12-15",
+"id": "4Y1nU9iAH18",
+"t": "LALIGA FC FUTURES en DIRECTO: LUNES (Fase de grupos) | XXX TORNEO INTERNACIONAL GRAN CANARIA"
 },
 {
 "c": "LALIGA EA SPORTS",
@@ -22957,27 +22981,21 @@
 "f": "2026-10-24",
 "id": "GTeuPfsbRqk",
 "t": "⚽💙"
-},
-{
-"c": "LALIGA EA SPORTS",
-"f": "2026-10-24",
-"id": "04kuinvcnRM",
-"t": "ÁNGEL FORTUÑO. 🦸‍♂️"
-},
-{
-"c": "LALIGA EA SPORTS",
-"f": "2026-10-24",
-"id": "-uGERQagd9k",
-"t": "𝐉𝐮𝐥𝐢𝐚́𝐧 𝐀𝐥𝐯𝐚𝐫𝐞𝐳. 🕷️"
-},
-{
-"c": "LALIGA EA SPORTS",
-"f": "2026-10-24",
-"id": "Aj_Uu9J9MYY",
-"t": "🔴 ATLÉTICO DE MADRID vs RC DEPORTIVO - PREVIA DEL PARTIDO"
 }
 ],
 "ligue1": [
+{
+"c": "Ligue 1",
+"f": "2026-12-28",
+"id": "9hGKgqiHChQ",
+"t": "All I want for Christmas is Vitinha 🇵🇹❄️😂 #football #ligue1 #soccer #foot #sports #footballshorts"
+},
+{
+"c": "Ligue 1",
+"f": "2026-12-28",
+"id": "qahIqgb2oEg",
+"t": "What a tackle 💥#ligue1mcdonalds  #football #ligue1 #sports #foot #footballshorts #soccer #shorts"
+},
 {
 "c": "Ligue 1",
 "f": "2026-12-27",
@@ -27434,6 +27452,12 @@
 "premier": [
 {
 "c": "Premier League",
+"f": "2026-12-28",
+"id": "q2NAxZXM52w",
+"t": "EVERY Goal from Matchweek 17 | 2026/27 Premier League Highlights"
+},
+{
+"c": "Premier League",
 "f": "2026-12-27",
 "id": "HlGrfMl75hc",
 "t": "Szoboszlai's Hair Is OFF LIMITS 😂"
@@ -27449,6 +27473,12 @@
 "f": "2026-12-27",
 "id": "rRC4kkJ7J4c",
 "t": "Kobbie Mainoo Dispossessed? NEVER. 😤"
+},
+{
+"c": "Premier League",
+"f": "2026-12-27",
+"id": "TBhhf48vm7A",
+"t": "Emi Martinez Saved It FROM THE GROUND! 😱"
 },
 {
 "c": "Premier League",
@@ -30458,6 +30488,12 @@
 }
 ],
 "seriea": [
+{
+"c": "Serie A",
+"f": "2026-12-28",
+"id": "IkD9SI7jM90",
+"t": "🪄 ZOLA Tells His STORY | MARADONA, LONDON and Coming HOME | Storie di Serie A"
+},
 {
 "c": "Serie A",
 "f": "2026-12-27",
@@ -35851,12 +35887,6 @@
 "f": "2026-09-05",
 "id": "87-1ce2UK0M",
 "t": "WHAT A STUNNER 🤯 #Mandragora #Torino #SerieA"
-},
-{
-"c": "Serie A",
-"f": "2026-09-05",
-"id": "yjkXZMfRvIE",
-"t": "Lautaro Ribalta Tutto! | INTER-NAPOLI | HIGHLIGHTS | SERIE A ENILIVE 2026/27"
 }
 ]
 }
