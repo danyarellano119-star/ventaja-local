@@ -1950,6 +1950,12 @@
 },
 {
 "c": "Blackburn Rovers Football Club",
+"f": "2026-12-30",
+"id": "KvUWOJjNySo",
+"t": "ROVING CAM: Wrexham 0-1 Rovers Inside Matchday"
+},
+{
+"c": "Blackburn Rovers Football Club",
 "f": "2026-12-29",
 "id": "zBeXYKu9KoU",
 "t": "Damien Johnson post-match interview (A) Wrexham"
@@ -2169,12 +2175,6 @@
 "f": "2026-12-07",
 "id": "mCzLZL12CHU",
 "t": "Damien Johnson looking to bounce back at home to Norwich City"
-},
-{
-"c": "Blackburn Rovers Football Club",
-"f": "2026-12-06",
-"id": "camZc2OBVsQ",
-"t": "Highlights: Bolton Wanderers v Rovers"
 }
 ],
 "Brentford": [
@@ -2682,6 +2682,12 @@
 },
 {
 "c": "Cardiff City FC",
+"f": "2026-12-30",
+"id": "4fEy56ZwsE8",
+"t": "PITCHSIDE VIEW | BIRMINGHAM CITY vs. CARDIFF CITY"
+},
+{
+"c": "Cardiff City FC",
 "f": "2026-12-27",
 "id": "ciHSlRyjKhc",
 "t": "HIGHLIGHTS | CARDIFF CITY vs MILLWALL"
@@ -2895,15 +2901,27 @@
 "f": "2026-11-13",
 "id": "9JN5YAnm3Q0",
 "t": "U21 MATCHDAY LIVE | CARDIFF CITY vs COVENTRY CITY"
-},
-{
-"c": "Cardiff City FC",
-"f": "2026-11-11",
-"id": "syZ-akp5Nss",
-"t": "PITCHSIDE VIEW | CARDIFF CITY vs BURNLEY"
 }
 ],
 "Chelsea": [
+{
+"c": "Chelsea Football Club",
+"f": "2026-12-30",
+"id": "f8ur8FMVaQE",
+"t": "YEEEESSSS!! 🫡"
+},
+{
+"c": "Chelsea Football Club",
+"f": "2026-12-30",
+"id": "u9ZmyQbUFVo",
+"t": "GET IN!!! 😁"
+},
+{
+"c": "Chelsea Football Club",
+"f": "2026-12-30",
+"id": "CfkCy__E18U",
+"t": "Let’s get down to business 💼"
+},
 {
 "c": "Chelsea Football Club",
 "f": "2026-12-29",
@@ -3125,24 +3143,6 @@
 "f": "2026-12-11",
 "id": "H29gKT9Qo3k",
 "t": "Training ahead of Man City 💪"
-},
-{
-"c": "Chelsea Football Club",
-"f": "2026-12-11",
-"id": "lggNLArZyNA",
-"t": "Alonso Press Conference | 11/12/26 | Manchester City vs Chelsea | CFC 26/27"
-},
-{
-"c": "Chelsea Football Club",
-"f": "2026-12-10",
-"id": "2y1PbSqOBc8",
-"t": "Keeping sharp 📐"
-},
-{
-"c": "Chelsea Football Club",
-"f": "2026-12-09",
-"id": "AaJCE3LroVg",
-"t": "Back to it 💪"
 }
 ],
 "Corinthians": [
@@ -3151,6 +3151,12 @@
 "f": "2026-12-30",
 "id": "276WG-t2ePs",
 "t": "JOGO COMPLETO: CORINTHIANS 80 X 68 CAXIAS DO SUL | NBB CAIXA 2026/27 | 17ª RODADA"
+},
+{
+"c": "Corinthians TV",
+"f": "2026-12-30",
+"id": "cPkLOBcQqvQ",
+"t": "DUDA SAMPAIO SE DESPEDE DO CORINTHIANS EM SUA PRIMEIRA PASSAGEM"
 },
 {
 "c": "Corinthians TV",
@@ -3379,17 +3385,23 @@
 "f": "2026-12-11",
 "id": "N4Mo6v7d0AQ",
 "t": "VIC ALBUQUERQUE RECEBE AS ÚLTIMAS HOMENAGENS DO CORINTHIANS NA SUA DESPEDIDA"
-},
-{
-"c": "Corinthians TV",
-"f": "2026-12-11",
-"id": "TcNmlOqK6Y0",
-"t": "A celebração de 50 anos da Invasão Corinthiana. 🏴🏳️"
 }
 ],
 "Coventry City": [
 {
 "c": "Coventry City FC",
+"f": "2026-12-30",
+"id": "nqK-ypjfxZ4",
+"t": "Frank Lampard and Jack Rudoni Reaction | Coventry City vs Brentford | Premier League"
+},
+{
+"c": "Coventry City FC",
+"f": "2026-12-30",
+"id": "tVCdp2GXf_E",
+"t": "In for the late shift. 💼"
+},
+{
+"c": "Coventry City FC",
 "f": "2026-12-29",
 "id": "GSUMoK_CqDw",
 "t": "Coventry City 1-3 Chelsea | Extended Premier League Highlights"
@@ -3615,23 +3627,23 @@
 "f": "2026-11-26",
 "id": "hTqUtApbTp4",
 "t": "Frank Lampard Pre-Match Press Conference | Leeds United vs Coventry City | Premier League"
-},
-{
-"c": "Coventry City FC",
-"f": "2026-11-26",
-"id": "mNSJhauQjP8",
-"t": "Happy Thanksgiving. 🦃"
-},
-{
-"c": "Coventry City FC",
-"f": "2026-11-23",
-"id": "BjRRRrrTGkc",
-"t": "Coventry City 3-2 Crystal Palace | Premier League Extended Highlights"
 }
 ],
 "Coventry City FC": [
 {
 "c": "Coventry City FC",
+"f": "2026-12-30",
+"id": "nqK-ypjfxZ4",
+"t": "Frank Lampard and Jack Rudoni Reaction | Coventry City vs Brentford | Premier League"
+},
+{
+"c": "Coventry City FC",
+"f": "2026-12-30",
+"id": "tVCdp2GXf_E",
+"t": "In for the late shift. 💼"
+},
+{
+"c": "Coventry City FC",
 "f": "2026-12-29",
 "id": "GSUMoK_CqDw",
 "t": "Coventry City 1-3 Chelsea | Extended Premier League Highlights"
@@ -3857,18 +3869,6 @@
 "f": "2026-11-26",
 "id": "hTqUtApbTp4",
 "t": "Frank Lampard Pre-Match Press Conference | Leeds United vs Coventry City | Premier League"
-},
-{
-"c": "Coventry City FC",
-"f": "2026-11-26",
-"id": "mNSJhauQjP8",
-"t": "Happy Thanksgiving. 🦃"
-},
-{
-"c": "Coventry City FC",
-"f": "2026-11-23",
-"id": "BjRRRrrTGkc",
-"t": "Coventry City 3-2 Crystal Palace | Premier League Extended Highlights"
 }
 ],
 "Cruzeiro": [
@@ -4134,6 +4134,12 @@
 },
 {
 "c": "Everton Football Club",
+"f": "2026-12-30",
+"id": "c6oCMhK2zzE",
+"t": "LEEDS UNITED v EVERTON | David Moyes' Premier League press conference"
+},
+{
+"c": "Everton Football Club",
 "f": "2026-12-29",
 "id": "vFP3iguwXhY",
 "t": "EVERTON v MAN CITY | Live post-match reaction"
@@ -4347,12 +4353,6 @@
 "f": "2026-11-26",
 "id": "rq3d-tWPJyk",
 "t": "Christmas Spirit of the Blues | Everton in the Community's campaign to end loneliness"
-},
-{
-"c": "Everton Football Club",
-"f": "2026-11-24",
-"id": "VQq8IoHTYmk",
-"t": "Brentford v Everton | Premier League highlights ▶️"
 }
 ],
 "FC Barcelona": [
@@ -4366,7 +4366,7 @@
 "c": "FC Barcelona",
 "f": "2026-12-30",
 "id": "GJnr8d1Rdg8",
-"t": "Tiki-taka. #fcbarcelona #football #shorts s"
+"t": "Tiki-taka. #fcbarcelona #football #shorts"
 },
 {
 "c": "FC Barcelona",
@@ -4391,6 +4391,18 @@
 "f": "2026-12-30",
 "id": "GGSqLosD8tc",
 "t": "A little hello, a big smile 😻 #fcbarcelona"
+},
+{
+"c": "FC Barcelona",
+"f": "2026-12-30",
+"id": "L67lGEYPaKE",
+"t": "365 days of Barça, passion and Hansi Flick. Thank you, 2026. ❤️💙  #fcbarcelona"
+},
+{
+"c": "FC Barcelona",
+"f": "2026-12-30",
+"id": "5gehF0kq0yo",
+"t": "HIGH PRESSURE 24/7 😤 | Training session 🔵🔴"
 },
 {
 "c": "FC Barcelona",
@@ -4583,18 +4595,6 @@
 "f": "2026-12-20",
 "id": "dar8pI-vI38",
 "t": "Talent recognizes talent 🤝 #fcbarcelona #motogp #shorts"
-},
-{
-"c": "FC Barcelona",
-"f": "2026-12-20",
-"id": "ccwGCeqBi6g",
-"t": "HIGHLIGHTS | LOGROÑO UNITED 0 vs 5 FC BARCELONA | COPA DE LA REINA 🔵🔴"
-},
-{
-"c": "FC Barcelona",
-"f": "2026-12-19",
-"id": "3oVak5V0Tu8",
-"t": "WHAT A ROCKET BY CANCELO 🚀 #fcbarcelona #shorts #laligahighlights"
 }
 ],
 "Fenerbahçe SK": [
@@ -4627,6 +4627,12 @@
 "f": "2026-12-30",
 "id": "_S-Bjq_8kQk",
 "t": "🔵 Futbolcumuz Matteo Guendouzi'nin Basın Toplantısı"
+},
+{
+"c": "Fenerbahçe SK",
+"f": "2026-12-30",
+"id": "QiwrX51l9vw",
+"t": "Fenerbahçe Gündemi Her Sabah Cebinde"
 },
 {
 "c": "Fenerbahçe SK",
@@ -4831,12 +4837,6 @@
 "f": "2026-12-09",
 "id": "01A0J8xNMaw",
 "t": "🔵 LASK Linz - Fenerbahçe | UEFA Şampiyonlar Ligi 6. Hafta"
-},
-{
-"c": "Fenerbahçe SK",
-"f": "2026-12-09",
-"id": "4NRx81qPv2Q",
-"t": "Teknik Direktörümüz Emre Belözoğlu'nun maç sonu basın toplantısı | LASK Linz 2-2 Fenerbahçe"
 }
 ],
 "Feyenoord": [
@@ -6064,6 +6064,12 @@
 },
 {
 "c": "Galatasaray",
+"f": "2026-12-30",
+"id": "-Lfor0dfWYQ",
+"t": "🎥 #ArkaPlan | Galatasaray Çağdaş Faktoring 55 - 51 Fenerbahçe Tarfin"
+},
+{
+"c": "Galatasaray",
 "f": "2026-12-28",
 "id": "M0NaVQjAZOI",
 "t": "🔴 Galatasaray Çağdaş Faktoring - Fenerbahçe Tarfin Maç Önü Yayını"
@@ -6283,12 +6289,6 @@
 "f": "2026-12-08",
 "id": "12myjDVrhvg",
 "t": "🔴 Başantrenörümüz Frédéric Dusart ile kaptanımız Gökşen Fitik’in, karşılaşma öncesi basın toplantısı"
-},
-{
-"c": "Galatasaray",
-"f": "2026-12-08",
-"id": "SSxKYmnFVCY",
-"t": "📍 Atina #AEKvGS #UCL"
 }
 ],
 "Girona": [
@@ -6297,6 +6297,12 @@
 "f": "2026-12-30",
 "id": "T3adAIT230I",
 "t": "🕵️‍♂️ Endevinaran l’Àlex i en Bryan qui no és soci del Girona?"
+},
+{
+"c": "Girona FC",
+"f": "2026-12-30",
+"id": "96gB6G295qM",
+"t": "Fem regals als nens i nenes de l'Hospital Trueta | GIRONA FC"
 },
 {
 "c": "Girona FC",
@@ -6525,12 +6531,6 @@
 "f": "2026-11-27",
 "id": "hxz9cIa5epw",
 "t": "👀 Compte amb la Canya"
-},
-{
-"c": "Girona FC",
-"f": "2026-11-27",
-"id": "FIxGb6zepqA",
-"t": "L’últim ENTRENAMENT previ al CD ELDENSE vs GIRONA | GIRONA FC"
 }
 ],
 "Gremio": [
@@ -7026,6 +7026,24 @@
 },
 {
 "c": "Ipswich Town FC",
+"f": "2026-12-30",
+"id": "JX7cHNvv11E",
+"t": "ALUKO POST-CHELSEA DEFEAT"
+},
+{
+"c": "Ipswich Town FC",
+"f": "2026-12-30",
+"id": "_hn9JsdnPuo",
+"t": "MATCHDAY LIVE | HALF-TIME: TOWN V CHELSEA"
+},
+{
+"c": "Ipswich Town FC",
+"f": "2026-12-30",
+"id": "ghIHdjjWeU0",
+"t": "MATCHDAY LIVE | TOWN V CHELSEA"
+},
+{
+"c": "Ipswich Town FC",
 "f": "2026-12-29",
 "id": "DmJ5qrZUlog",
 "t": "SONE ALUKO'S PRE-CHELSEA PRESS CONFERENCE"
@@ -7239,24 +7257,6 @@
 "f": "2026-11-21",
 "id": "GTYDkOE5FRQ",
 "t": "GARY O'NEIL FOLLOWING DEFEAT TO SPURS"
-},
-{
-"c": "Ipswich Town FC",
-"f": "2026-11-21",
-"id": "OP1XarZHMHU",
-"t": "MATCHDAY LIVE | TOTTENHAM HOTSPUR V TOWN"
-},
-{
-"c": "Ipswich Town FC",
-"f": "2026-11-21",
-"id": "5Chglvr33hs",
-"t": "MATCHDAY LIVE | HALF-TIME: TOTTENHAM HOTSPUR V TOWN"
-},
-{
-"c": "Ipswich Town FC",
-"f": "2026-11-21",
-"id": "OtTIWakAjTQ",
-"t": "HIGHLIGHTS | SPURS 2 TOWN 0"
 }
 ],
 "Juventus": [
@@ -7295,6 +7295,18 @@
 "f": "2026-12-30",
 "id": "zCEXY7CYxsA",
 "t": "LEONE SCORES FROM HALFWAY! 🤯"
+},
+{
+"c": "Juventus",
+"f": "2026-12-30",
+"id": "Oz7WgTQnDQ4",
+"t": "ZHEGROVA COOKED HERE: FAKE AND LOW OUTSIDE FOOT 🪄"
+},
+{
+"c": "Juventus",
+"f": "2026-12-30",
+"id": "8cihU4WrX9E",
+"t": "HIGH INTENSITY & CRAZY SKILLS | JUVENTUS INSIDE TRAINING"
 },
 {
 "c": "Juventus",
@@ -7487,18 +7499,6 @@
 "f": "2026-12-25",
 "id": "Meedq9G80MM",
 "t": "BUFFON SAID NOT ONCE, NOT TWICE! 🥶"
-},
-{
-"c": "Juventus",
-"f": "2026-12-25",
-"id": "vQlihULInqA",
-"t": "POGBA WAS NEVER MISSING THAT! 🎯"
-},
-{
-"c": "Juventus",
-"f": "2026-12-25",
-"id": "43Fb4KF4qkU",
-"t": "MORATA WAS WAITING FOR THAT MISTAKE! 😏"
 }
 ],
 "Leeds United": [
@@ -7507,6 +7507,18 @@
 "f": "2026-12-30",
 "id": "ZWyp81dRGno",
 "t": "Daniel Farke pre-match press conference | Leeds United v Everton | Premier League"
+},
+{
+"c": "Leeds United Official",
+"f": "2026-12-30",
+"id": "L961GUZnhAs",
+"t": "🎯 Stach only scores bangers!"
+},
+{
+"c": "Leeds United Official",
+"f": "2026-12-30",
+"id": "JdZAWlwRisk",
+"t": "🔥 Stach makes it five!"
 },
 {
 "c": "Leeds United Official",
@@ -7729,18 +7741,6 @@
 "f": "2026-12-09",
 "id": "2Mi_b5n691w",
 "t": "Marching on to Christmas! Behind-the-scenes with Leeds United's players"
-},
-{
-"c": "Leeds United Official",
-"f": "2026-12-09",
-"id": "tLBvlo8d2GI",
-"t": "“Parallel parking is really hard” | Driven to Disagree | Sean Longstaff, Harry Wilson, James Justin"
-},
-{
-"c": "Leeds United Official",
-"f": "2026-12-08",
-"id": "VwYJJtZ8RK0",
-"t": "\"A really good collective performance\" | Sam Alker | Stockport County U21s 1-3 Leeds United U21s"
 }
 ],
 "Lincoln City": [
@@ -7988,6 +7988,18 @@
 "Liverpool": [
 {
 "c": "Liverpool FC",
+"f": "2026-12-30",
+"id": "ARZjoRZLD4A",
+"t": "Matchday Live: Aston Villa vs Liverpool | Premier League build-up from Villa Park"
+},
+{
+"c": "Liverpool FC",
+"f": "2026-12-30",
+"id": "x6bMSldFOxM",
+"t": "BIG win to close out 2026! Aston Villa 2-5 Liverpool"
+},
+{
+"c": "Liverpool FC",
 "f": "2026-12-29",
 "id": "iGPCB-FL30M",
 "t": "Andoni Iraola's press conference | Aston Villa vs Liverpool"
@@ -8081,12 +8093,6 @@
 "f": "2026-12-24",
 "id": "LcOKlhd-IFU",
 "t": "The Reds' Christmas messages to everyone!"
-},
-{
-"c": "Liverpool FC",
-"f": "2026-12-23",
-"id": "ARZjoRZLD4A",
-"t": "Matchday Live: Aston Villa vs Liverpool | Premier League build-up from Villa Park"
 },
 {
 "c": "Liverpool FC",
@@ -8219,12 +8225,6 @@
 "f": "2026-12-19",
 "id": "DTNhWSvgjBE",
 "t": "🤳 Leoni with the fans at Anfield"
-},
-{
-"c": "Liverpool FC",
-"f": "2026-12-19",
-"id": "zcVsagr3zUQ",
-"t": "Barcola to Gakpo for the winner!"
 }
 ],
 "Metz": [
@@ -9074,6 +9074,12 @@
 },
 {
 "c": "TV Palmeiras Sportingbet",
+"f": "2026-12-30",
+"id": "5LrYHZ4iDzk",
+"t": "JEAN | PALMEIRAS CAST #218"
+},
+{
+"c": "TV Palmeiras Sportingbet",
 "f": "2026-12-29",
 "id": "xJOFI-PQlSM",
 "t": "GRUPO DO INÍCIO DO PAULISTA SE REAPRESENTA, E BERTINATO CELEBRA RENOVAÇÃO"
@@ -9257,12 +9263,6 @@
 "f": "2026-12-24",
 "id": "jHFjEn8DIjY",
 "t": "O DILEMA DE ABEL FERREIRA 🐷"
-},
-{
-"c": "TV Palmeiras Sportingbet",
-"f": "2026-12-23",
-"id": "qcQmUuc6tXQ",
-"t": "GUSTAVO GÓMEZ E ABEL FERREIRA, OS MAIORES CAMPEÕES DA HISTÓRIA DO PALMEIRAS!"
 }
 ],
 "Paris FC": [
@@ -9765,6 +9765,12 @@
 },
 {
 "c": "Real Betis Balompié",
+"f": "2026-12-30",
+"id": "4uPbafm46kU",
+"t": "¡El Real Betis regala ilusión en los hospitales de Sevilla! 🏥🫂"
+},
+{
+"c": "Real Betis Balompié",
 "f": "2026-12-29",
 "id": "IF5qNpORuI4",
 "t": "Así se juega al Balompié, damas y caballeros 💫"
@@ -9984,12 +9990,6 @@
 "f": "2026-12-15",
 "id": "QF5hh1x6ePI",
 "t": "¡El sueño de Liam y Ned hecho realidad con Troy Parrott! 💚"
-},
-{
-"c": "Real Betis Balompié",
-"f": "2026-12-15",
-"id": "_PifFdIaDJc",
-"t": "El gol de ISCO en su centenario como bético #LaLigaHighlights"
 }
 ],
 "Real Madrid": [
@@ -10010,6 +10010,12 @@
 "f": "2026-12-30",
 "id": "hIsT0JCTX6s",
 "t": "ARDA GÜLER IS UNSTOPPABLE! 🤯 All Goals & Assists 2026 | Real Madrid"
+},
+{
+"c": "Real Madrid",
+"f": "2026-12-30",
+"id": "vVuft9hsNk0",
+"t": "🔙 BACK TO BUSINESS | Real Madrid"
 },
 {
 "c": "Real Madrid",
@@ -10226,12 +10232,6 @@
 "f": "2026-12-19",
 "id": "rSvNRLdX_jc",
 "t": "🤯 Nothing but screamers at Ciudad Real Madrid!"
-},
-{
-"c": "Real Madrid",
-"f": "2026-12-19",
-"id": "Gg5FTge4eVs",
-"t": "🎯 NEXT-LEVEL SHOOTING PRACTICE! | Real Madrid"
 }
 ],
 "SC Paderborn 07": [
@@ -10975,6 +10975,12 @@
 },
 {
 "c": "Sevilla FC",
+"f": "2026-12-30",
+"id": "8ywnEhN7OOY",
+"t": "21 niños conocen a sus ídolos en nuestro programa de salud emocional  ❤️"
+},
+{
+"c": "Sevilla FC",
 "f": "2026-12-29",
 "id": "UKz61vN-g4g",
 "t": "🔴DIRECTO| Javi Casquero analiza las claves del Sevilla de Plaza |Sólo el Sevilla| martes 29-12-26|"
@@ -11194,12 +11200,6 @@
 "f": "2026-12-15",
 "id": "p-iiM6Fa2cs",
 "t": "'El Partido' FC Cartagena - Sevilla FC | 📡 EN DIRECTO"
-},
-{
-"c": "Sevilla FC",
-"f": "2026-12-15",
-"id": "0OwWdRfHj6g",
-"t": "𝐆𝐎𝐋𝐀𝐙𝐎. Así en mayúsculas 😮‍💨😮‍💨😮‍💨#CopadelRey"
 }
 ],
 "Sheffield United": [
