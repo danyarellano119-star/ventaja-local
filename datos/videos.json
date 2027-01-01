@@ -5404,6 +5404,12 @@
 "bundesliga": [
 {
 "c": "Bundesliga",
+"f": "2027-01-01",
+"id": "-bUTd7TgZbI",
+"t": "The best way to start a new year! 👀😍"
+},
+{
+"c": "Bundesliga",
 "f": "2026-12-31",
 "id": "jn3rVGUiqck",
 "t": "Happy New Year from the Bundesliga family! 🙌🥳"
@@ -12278,6 +12284,12 @@
 "eredivisie": [
 {
 "c": "ESPN NL",
+"f": "2027-01-01",
+"id": "3uaDIKbGnQA",
+"t": "De MOOISTE GOAL per MINUUT 2026 💥⏰"
+},
+{
+"c": "ESPN NL",
 "f": "2026-12-31",
 "id": "9e7hCm_PSHA",
 "t": "Nummer 1️⃣ van 𝟐𝟎𝟐𝟔 😁📲  Ramiz Zerrouki krijgt direct rood en kan het niet geloven... 😳🟥"
@@ -17669,15 +17681,27 @@
 "f": "2026-11-06",
 "id": "-Rakstq-0JQ",
 "t": "Die arme keeper... 🫣🧤"
-},
-{
-"c": "ESPN NL",
-"f": "2026-11-06",
-"id": "AuJMzcerHnQ",
-"t": "Razendsnelle reactie van Willem II: Hidde ter Avest maakt de 1-1 na drie minuten! ⚡"
 }
 ],
 "laliga": [
+{
+"c": "LALIGA EA SPORTS",
+"f": "2027-01-01",
+"id": "mMafIoA2-tQ",
+"t": "HUGO GALDEANO, la NUEVA PROMESA del BARÇA que deslumbra con 12 AÑOS"
+},
+{
+"c": "LALIGA EA SPORTS",
+"f": "2027-01-01",
+"id": "H-2iNKv5K0c",
+"t": "La jugada del Sevilla FC en el gol de FOFANA es una maravilla"
+},
+{
+"c": "LALIGA EA SPORTS",
+"f": "2027-01-01",
+"id": "nufQs49GuPg",
+"t": "¿Quién es el NÚMERO 1 de 2026?"
+},
 {
 "c": "LALIGA EA SPORTS",
 "f": "2026-12-31",
@@ -23059,27 +23083,21 @@
 "f": "2026-10-26",
 "id": "mC6ap3BA-mg",
 "t": "𝗜𝗦𝗔𝗔𝗖 𝗥𝗢𝗠𝗘𝗥𝗢. ❤️"
-},
-{
-"c": "LALIGA EA SPORTS",
-"f": "2026-10-25",
-"id": "Vij221G4GQo",
-"t": "Who's the New Goalito?"
-},
-{
-"c": "LALIGA EA SPORTS",
-"f": "2026-10-25",
-"id": "veQbigqo6VA",
-"t": "👑 ¡Iña𝐊𝐈𝐍𝐆!"
-},
-{
-"c": "LALIGA EA SPORTS",
-"f": "2026-10-25",
-"id": "vyBso-ePbIw",
-"t": "❤️ Una celebración especial para Guruzeta."
 }
 ],
 "ligue1": [
+{
+"c": "Ligue 1",
+"f": "2027-01-01",
+"id": "Hn8cjeTPlX4",
+"t": "14 JOURNÉES DE LIGUE 1 : ON REFAIT LE FILM AVEC GUILLAUME HOARAU !"
+},
+{
+"c": "Ligue 1",
+"f": "2027-01-01",
+"id": "-qiqMottH4o",
+"t": "Wilfried Singo ❤️🇨🇮 #ligue1mcdonalds  #football #ligue1 #soccer #sports #foot #footballshorts"
+},
 {
 "c": "Ligue 1",
 "f": "2026-12-31",
@@ -30808,6 +30826,12 @@
 "seriea": [
 {
 "c": "Serie A",
+"f": "2027-01-01",
+"id": "20t7cGT4NNI",
+"t": "Every Pio Esposito goal in Serie A Enilive this season so far 🎞️"
+},
+{
+"c": "Serie A",
 "f": "2026-12-31",
 "id": "6RZRAErN93M",
 "t": "A hat-trick to remember from Mastantuono 🧉🇦🇷"
@@ -36199,12 +36223,6 @@
 "f": "2026-09-06",
 "id": "xJqNMnis1G0",
 "t": "Robinson and Lontani Off the Mark! | PARMA-MONZA | HIGHLIGHTS | Serie A 2026/27"
-},
-{
-"c": "Serie A",
-"f": "2026-09-06",
-"id": "dOWvWWcFvjk",
-"t": "What a Game at the Stirpe! | FROSINONE-VENEZIA | HIGHLIGHTS | Serie A 2026/27"
 }
 ]
 }

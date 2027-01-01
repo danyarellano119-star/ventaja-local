@@ -2,6 +2,12 @@
 "AC Milan": [
 {
 "c": "AC Milan",
+"f": "2027-01-01",
+"id": "Tr1Zod_krw0",
+"t": "Un messaggio dai nostri ragazzi. Buon anno, Rossoneri! 🎉✨"
+},
+{
+"c": "AC Milan",
 "f": "2026-12-31",
 "id": "qsdE5xPwwjw",
 "t": "Il MISSILE di MESSIAS decide la partita! 🚀 | Monza-Milan 0-1 | Full Match Serie A 2022/23"
@@ -233,12 +239,6 @@
 "f": "2026-12-24",
 "id": "aZTr1hZg4J0",
 "t": "Forza, velocità, Pulisic! ⚡"
-},
-{
-"c": "AC Milan",
-"f": "2026-12-24",
-"id": "gmsyIJdcVn4",
-"t": "Come si dice \"Buon Natale\" nella tua lingua? 🎁"
 }
 ],
 "AC Monza": [
@@ -976,6 +976,24 @@
 },
 {
 "c": "Arsenal",
+"f": "2027-01-01",
+"id": "L8bWjHGN524",
+"t": "STUNNING GOALKEEPER SAVES! Best Arsenal Saves From 2026 Ft. David Raya"
+},
+{
+"c": "Arsenal",
+"f": "2027-01-01",
+"id": "Ur-1XYtDBj4",
+"t": "EVERY Arsenal Goal Scored On New Year’s Day Ft. THAT Scorpion Kick Goal | Premier League"
+},
+{
+"c": "Arsenal",
+"f": "2027-01-01",
+"id": "PkBn5Q5ZDFA",
+"t": "THE GREATEST TEAM GOAL, EVER?"
+},
+{
+"c": "Arsenal",
 "f": "2026-12-31",
 "id": "5ucIrjNd_3A",
 "t": "EVERY ARSENAL GOAL SCORED IN 2026"
@@ -1189,24 +1207,6 @@
 "f": "2026-12-22",
 "id": "RLaeXE1EaGE",
 "t": "TZOLIS, HINCAPIE AND HAVERTZ SCORE! | EXTENDED HIGHLIGHTS | Arsenal vs Manchester United (3-2) | PL"
-},
-{
-"c": "Arsenal",
-"f": "2026-12-22",
-"id": "man337y3uqA",
-"t": "PIERO HINCAPIE READ IT PERFECTLY!"
-},
-{
-"c": "Arsenal",
-"f": "2026-12-22",
-"id": "C9zw-GEwIAI",
-"t": "DAVID RAYA CLAWS IT AWAY!"
-},
-{
-"c": "Arsenal",
-"f": "2026-12-22",
-"id": "8TmiytUQzMg",
-"t": "EZRI KONSA & BIG GABI IN SYNC!"
 }
 ],
 "Atalanta BC": [
@@ -2912,6 +2912,12 @@
 },
 {
 "c": "Chelsea Football Club",
+"f": "2027-01-01",
+"id": "rZFBcn2kANE",
+"t": "PEDRO from bench to scorer ⚽️"
+},
+{
+"c": "Chelsea Football Club",
 "f": "2026-12-31",
 "id": "LYaflNsYL8w",
 "t": "Goal of the Year ✨ | Chelsea FC 2026"
@@ -3137,12 +3143,6 @@
 "f": "2026-12-18",
 "id": "7TjEeDdA5mg",
 "t": "Training ahead of Aston Villa 🫡"
-},
-{
-"c": "Chelsea Football Club",
-"f": "2026-12-17",
-"id": "RFB1SRGpWmA",
-"t": "Sound 🔛"
 }
 ],
 "Corinthians": [
@@ -6052,6 +6052,18 @@
 "Galatasaray SK": [
 {
 "c": "Galatasaray",
+"f": "2027-01-01",
+"id": "2Hr_JGh1bYg",
+"t": "📺 Unutulmayacak Anlarla 2026 💛❤️"
+},
+{
+"c": "Galatasaray",
+"f": "2027-01-01",
+"id": "HnJ3HD3lUIg",
+"t": "Günaydın #Galatasaray Ailesi #HEDEF2027"
+},
+{
+"c": "Galatasaray",
 "f": "2026-12-31",
 "id": "i9D8qLCSUA4",
 "t": "Galatasaray gündemi her sabah cebine gelsin. 🦁Tek tıkla sen de Gemini’da sana özel bültenini kur!"
@@ -6277,18 +6289,6 @@
 "f": "2026-12-09",
 "id": "geWls94CZiQ",
 "t": "🔴 Fenerbahçe Tarfin - Galatasaray Çağdaş Faktoring Maç Önü Yayını"
-},
-{
-"c": "Galatasaray",
-"f": "2026-12-08",
-"id": "kQ77QQ6IlNQ",
-"t": "🔴 Galatasaray Çağdaş Faktoring, Fenerbahçe Tarfin maçı öncesi son antrenmanını gerçekleştirdi"
-},
-{
-"c": "Galatasaray",
-"f": "2026-12-08",
-"id": "ArDxds50u7I",
-"t": "🎙️ Futbolcularımızdan Roland Sallai, Lucas Torreira ve Uğurcan Çakır'dan maç sonu açıklamalar"
 }
 ],
 "Girona": [
@@ -6778,6 +6778,12 @@
 "Inter": [
 {
 "c": "Inter",
+"f": "2027-01-01",
+"id": "FlB9NEeZ2X8",
+"t": "EP. 116 | Helenio – L’anticipo"
+},
+{
+"c": "Inter",
 "f": "2026-12-31",
 "id": "CIOd91g1J9I",
 "t": "Ball in motion ⚽🎬"
@@ -7009,12 +7015,6 @@
 "f": "2026-12-22",
 "id": "Mg63nB8vhzA",
 "t": "INTER-LAZIO | PRE MATCH LIVE SHOW 🖤💙"
-},
-{
-"c": "Inter",
-"f": "2026-12-22",
-"id": "XDfdPHcLWPE",
-"t": "Into game mode 👀 @qatarairways"
 }
 ],
 "Ipswich Town": [
@@ -7262,6 +7262,18 @@
 "Juventus": [
 {
 "c": "Juventus",
+"f": "2027-01-01",
+"id": "rfiCGV8Wxvk",
+"t": "WHAT A LONG-RANGE GOAL FROM PJANIĆ! 🚀"
+},
+{
+"c": "Juventus",
+"f": "2027-01-01",
+"id": "4g4Ux3-chH8",
+"t": "KHEDIRA'S PERFECTLY TIMED RUN 🎯"
+},
+{
+"c": "Juventus",
 "f": "2026-12-31",
 "id": "_WCTH_5wFB8",
 "t": "MARCHISIO CREATES, HIGUAÍN DELIVERS MAGIC! ✨"
@@ -7487,18 +7499,6 @@
 "f": "2026-12-27",
 "id": "ccwm5VBsjfQ",
 "t": "CAN WE TALK ABOUT THAT POGBA FIRST TOUCH?! 👀"
-},
-{
-"c": "Juventus",
-"f": "2026-12-27",
-"id": "QH86tZW1VM0",
-"t": "SENT HIM TO THE FLOOR, THEN PULLED OFF A RABONA! 🥶"
-},
-{
-"c": "Juventus",
-"f": "2026-12-27",
-"id": "rs8f-rVSz-8",
-"t": "THAT ROULETTE WAS TOO SMOOTH! 🪄"
 }
 ],
 "Leeds United": [
@@ -7994,6 +7994,12 @@
 },
 {
 "c": "Liverpool FC",
+"f": "2027-01-01",
+"id": "KjIukm4MKbo",
+"t": "Inside: Aston Villa 2-5 Liverpool | Ending 2026 with a BIG Win!"
+},
+{
+"c": "Liverpool FC",
 "f": "2026-12-31",
 "id": "Zel97zgfceE",
 "t": "Trey Nyoni 🌟"
@@ -8074,7 +8080,7 @@
 "c": "Liverpool FC",
 "f": "2026-12-31",
 "id": "IzKZrk2amxk",
-"t": "Every Liverpool Goal 2026"
+"t": "111 Liverpool Goals in 2026"
 },
 {
 "c": "Liverpool FC",
@@ -8219,12 +8225,6 @@
 "f": "2026-12-22",
 "id": "S6rwZ-ZLjH0",
 "t": "Morning vibes at the AXA Training Centre"
-},
-{
-"c": "Liverpool FC",
-"f": "2026-12-22",
-"id": "K9hTToZmG5M",
-"t": "Storyboard my life with Milos Kerkez"
 }
 ],
 "Metz": [
@@ -9995,6 +9995,18 @@
 "Real Madrid": [
 {
 "c": "Real Madrid",
+"f": "2027-01-01",
+"id": "2idFE0tZImo",
+"t": "🤍 WE LOVE YOU, MADRIDISTAS!"
+},
+{
+"c": "Real Madrid",
+"f": "2027-01-01",
+"id": "EU-46PqLOgM",
+"t": "👀 Who took this SIGNED FOOTBALL home?"
+},
+{
+"c": "Real Madrid",
 "f": "2026-12-31",
 "id": "qSCZyk4kr1o",
 "t": "🤳 JUDE BELLINGHAM took a SELFIE with ME!"
@@ -10051,7 +10063,7 @@
 "c": "Real Madrid",
 "f": "2026-12-31",
 "id": "Tp5QWmkXfnI",
-"t": "✨ Our players' New Year resolutions!"
+"t": "✨ REAL MADRID players' New Year RESOLUTIONS!"
 },
 {
 "c": "Real Madrid",
@@ -10220,18 +10232,6 @@
 "f": "2026-12-21",
 "id": "PFLItByidms",
 "t": "Real Madrid Christmas Fireplace in 4K | 1 Hour Relaxing Ambience"
-},
-{
-"c": "Real Madrid",
-"f": "2026-12-21",
-"id": "t-uBb2WtPaA",
-"t": "Adele or Rihanna? Real Madrid players pick Christmas table guests! 🍽️"
-},
-{
-"c": "Real Madrid",
-"f": "2026-12-21",
-"id": "SRZfeZisCF0",
-"t": "Guess the goal: AUDIO ONLY 🎧⚽️"
 }
 ],
 "SC Paderborn 07": [
@@ -10721,6 +10721,12 @@
 "Sabah FK": [
 {
 "c": "Sabah",
+"f": "2027-01-01",
+"id": "Vdi3C-ESGCA",
+"t": "Türkiye tek yürek tek ses: Gazze"
+},
+{
+"c": "Sabah",
 "f": "2026-12-31",
 "id": "q3p0a_nMigc",
 "t": "Ailesi gelemeyen Mehmetçiğe baba şefkati!"
@@ -10952,12 +10958,6 @@
 "f": "2026-12-07",
 "id": "LCUrq5abOdQ",
 "t": "Dünyanın görmezden geldiği gerçek: İsrail'in nükleer t*hdidi ve Dimona sırrı"
-},
-{
-"c": "Sabah",
-"f": "2026-12-07",
-"id": "gMIsZhJFMAc",
-"t": "Başkan Erdoğan'ı görme hayali gerçek oldu"
 }
 ],
 "Sevilla": [
@@ -12657,6 +12657,12 @@
 "Tottenham Hotspur": [
 {
 "c": "Tottenham Hotspur",
+"f": "2027-01-01",
+"id": "K3aPy4KR1iI",
+"t": "Palhinha pounces! | Previously against Man City..."
+},
+{
+"c": "Tottenham Hotspur",
 "f": "2026-12-31",
 "id": "1Y1EO66LM_k",
 "t": "Our top 🔟 saves of 2026! 🧤"
@@ -12888,12 +12894,6 @@
 "f": "2026-12-23",
 "id": "00bn1I2BLS8",
 "t": "Spurs Academy players were invited to meet our men's first team and watch them train 🤍"
-},
-{
-"c": "Tottenham Hotspur",
-"f": "2026-12-22",
-"id": "agB3Y_uFoms",
-"t": "Christmas surprises in Tottenham 🤩 ft. Nippa & Jermain Defoe!"
 }
 ],
 "Toulouse": [
