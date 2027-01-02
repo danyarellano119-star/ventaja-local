@@ -10,7 +10,7 @@
 "c": "AC Milan",
 "f": "2027-01-01",
 "id": "kY-8MdxDF_U",
-"t": "Il nostro muro portava i guanti contro il Monza nel 2024 🧱"
+"t": "Il nostro muro contro il Monza nel 2024 🧱 | Maignan"
 },
 {
 "c": "AC Milan",
@@ -1938,6 +1938,12 @@
 "Blackburn Rovers": [
 {
 "c": "Blackburn Rovers Football Club",
+"f": "2027-01-02",
+"id": "6L1qBpMBnb8",
+"t": "TODD'S SPOT ON BUT POINTS ARE SHARED | Extended Highlights: Derby County 1-1 Rovers"
+},
+{
+"c": "Blackburn Rovers Football Club",
 "f": "2027-01-01",
 "id": "13eTguYOSXE",
 "t": "Damien Johnson post-match interview (A) Derby County"
@@ -2169,15 +2175,15 @@
 "f": "2026-12-09",
 "id": "YunuygySnec",
 "t": "ROVERS RECOVER TO CAGE CANARIES | Extended Highlights: Rovers 2-2 Norwich City"
-},
-{
-"c": "Blackburn Rovers Football Club",
-"f": "2026-12-09",
-"id": "Mkk1waD7DZc",
-"t": "ROVING CAM: Rovers 2-2 Norwich - Inside Matchday"
 }
 ],
 "Brentford": [
+{
+"c": "Brentford Football Club",
+"f": "2027-01-01",
+"id": "GrY-qoHwOKs",
+"t": "Jaidon Anthony stunner + a win on the road! 🤩 | Inside Brentford | Coventry 1-3 Brentford"
+},
 {
 "c": "Brentford Football Club",
 "f": "2026-12-31",
@@ -2411,20 +2417,44 @@
 "f": "2026-12-09",
 "id": "NEdwSP742-c",
 "t": "we on a rollll"
-},
-{
-"c": "Brentford Football Club",
-"f": "2026-12-09",
-"id": "OX2IuTiz5Sw",
-"t": "Bodies on the line 😤"
 }
 ],
 "Burnley": [
 {
 "c": "Burnley Football Club",
+"f": "2027-01-02",
+"id": "M_yjclzYYKo",
+"t": "EXTENDED HIGHLIGHTS | Burnley 4-2 Sheffield United"
+},
+{
+"c": "Burnley Football Club",
 "f": "2027-01-01",
 "id": "LzWDM5bKmIk",
 "t": "The Clarets have arrived 👋 #burnleyfc #football #efl"
+},
+{
+"c": "Burnley Football Club",
+"f": "2027-01-01",
+"id": "Kzm68X2DQHI",
+"t": "Josh Laurent Proud Of Team Performance | REACTION | Burnley 4-2 Sheffield United"
+},
+{
+"c": "Burnley Football Club",
+"f": "2027-01-01",
+"id": "cVmZU6Qmdu4",
+"t": "Fabio Celestini's Post Match Reaction | Burnley 4-2 Sheffield United"
+},
+{
+"c": "Burnley Football Club",
+"f": "2027-01-01",
+"id": "WDm0NSxAgE4",
+"t": "Jaydon with a message for you Clarets 📲  #burnleyfc #football #efl"
+},
+{
+"c": "Burnley Football Club",
+"f": "2027-01-01",
+"id": "MQYPI5oOcp8",
+"t": "Clarets Hit FOUR In New Year Comeback | HIGHLIGHTS | Burnley 4-2 Sheffield United"
 },
 {
 "c": "Burnley Football Club",
@@ -2629,36 +2659,6 @@
 "f": "2026-12-09",
 "id": "xMgBUZ3gAXE",
 "t": "Bashir Humphreys Reflects On Start in Saints Draw | REACTION | Southampton 1-1 Burnley"
-},
-{
-"c": "Burnley Football Club",
-"f": "2026-12-09",
-"id": "0xYs1vBxcHE",
-"t": "Celestini's Post Match Against Southampton | REACTION | Southampton 1-1 Burnley"
-},
-{
-"c": "Burnley Football Club",
-"f": "2026-12-09",
-"id": "HcIHXOdY1n8",
-"t": "Amdouni Equaliser Seals Point For Clarets | HIGHLIGHTS | Southampton 1-1 Burnley"
-},
-{
-"c": "Burnley Football Club",
-"f": "2026-12-09",
-"id": "m3vOLi-jZgI",
-"t": "Wednesday night under the lights 🔜"
-},
-{
-"c": "Burnley Football Club",
-"f": "2026-12-09",
-"id": "mufItMxc30w",
-"t": "Evening, lads 👋  #burnleyfc #football #efl"
-},
-{
-"c": "Burnley Football Club",
-"f": "2026-12-08",
-"id": "-KKE998pLgg",
-"t": "A look back at Matěj Vydra's winner against Southampton ⏪  #burnleyfc #football #efl"
 }
 ],
 "Cardiff City": [
@@ -2667,6 +2667,12 @@
 "f": "2027-01-01",
 "id": "aeBlz8cphZE",
 "t": "REACTION | SOUTHAMPTON vs CARDIFF CITY"
+},
+{
+"c": "Cardiff City FC",
+"f": "2027-01-01",
+"id": "eCxH974kZaU",
+"t": "HIGHLIGHTS | SOUTHAMPTON vs CARDIFF CITY"
 },
 {
 "c": "Cardiff City FC",
@@ -2895,12 +2901,6 @@
 "f": "2026-11-20",
 "id": "OyyD_2bmXu4",
 "t": "U21 MATCHDAY LIVE | CARDIFF CITY vs PLYMOUTH ARGYLE | PART ONE"
-},
-{
-"c": "Cardiff City FC",
-"f": "2026-11-19",
-"id": "Pvg826WLZBM",
-"t": "MATCH PREVIEW | NORWICH CITY vs CARDIFF CITY"
 }
 ],
 "Chelsea": [
@@ -4116,6 +4116,12 @@
 "Everton": [
 {
 "c": "Everton Football Club",
+"f": "2027-01-02",
+"id": "t0Xe3vcs_98",
+"t": "LEEDS UNITED v EVERTON | Premier League highlights"
+},
+{
+"c": "Everton Football Club",
 "f": "2026-12-31",
 "id": "c6oCMhK2zzE",
 "t": "LEEDS UNITED v EVERTON | David Moyes' Premier League press conference"
@@ -4347,12 +4353,6 @@
 "f": "2026-11-29",
 "id": "sZJc_Z-uDOk",
 "t": "EVERTON v LIVERPOOL | Live post-match reaction"
-},
-{
-"c": "Everton Football Club",
-"f": "2026-11-29",
-"id": "M9S2NK65UAQ",
-"t": "EVERTON v LIVERPOOL | Premier League highlights"
 }
 ],
 "FC Barcelona": [
@@ -6064,6 +6064,12 @@
 },
 {
 "c": "Galatasaray",
+"f": "2027-01-01",
+"id": "oWr7goHzeLE",
+"t": "🎥 Yılın ilk antrenmanından görüntüler. #GSvKNY"
+},
+{
+"c": "Galatasaray",
 "f": "2026-12-31",
 "id": "i9D8qLCSUA4",
 "t": "Galatasaray gündemi her sabah cebine gelsin. 🦁Tek tıkla sen de Gemini’da sana özel bültenini kur!"
@@ -6283,12 +6289,6 @@
 "f": "2026-12-09",
 "id": "QMkdvOlu3lk",
 "t": "🔴 Galatasaray Spor Kulübü Divan Kurulu Aralık Ayı Olağan Toplantısı"
-},
-{
-"c": "Galatasaray",
-"f": "2026-12-09",
-"id": "geWls94CZiQ",
-"t": "🔴 Fenerbahçe Tarfin - Galatasaray Çağdaş Faktoring Maç Önü Yayını"
 }
 ],
 "Girona": [
@@ -7504,9 +7504,33 @@
 "Leeds United": [
 {
 "c": "Leeds United Official",
+"f": "2027-01-02",
+"id": "iOyIJmzV5JA",
+"t": "Leeds United 3-1 Everton | Premier League highlights | Calvert-Lewin scores against former club"
+},
+{
+"c": "Leeds United Official",
+"f": "2027-01-02",
+"id": "NbiwlgqkIKk",
+"t": "“It was nice to see one hit the back of the net!” | Sean Longstaff | Leeds United 3-1 Everton"
+},
+{
+"c": "Leeds United Official",
 "f": "2027-01-01",
 "id": "Voo3Zwr1WoU",
 "t": "Matchday Live | Leeds United v Everton"
+},
+{
+"c": "Leeds United Official",
+"f": "2027-01-01",
+"id": "3Ls4CBHPDP0",
+"t": "“I’m delighted - really good goals” | Daniel Farke reaction | Leeds United 3-1 Everton"
+},
+{
+"c": "Leeds United Official",
+"f": "2027-01-01",
+"id": "rusysr6EQHk",
+"t": "Matchday Live: The Verdict |  Leeds United v Everton"
 },
 {
 "c": "Leeds United Official",
@@ -7717,30 +7741,6 @@
 "f": "2026-12-15",
 "id": "HhArga0YSQ0",
 "t": "Big point at Anfield! | Uncut exclusive footage | Liverpool 0-0 Leeds United"
-},
-{
-"c": "Leeds United Official",
-"f": "2026-12-14",
-"id": "uqgeJAgBrT8",
-"t": "Teaser | Jaka Bijol | The Official Leeds United Podcast"
-},
-{
-"c": "Leeds United Official",
-"f": "2026-12-12",
-"id": "JlvoLq1yoQw",
-"t": "Matchday Live | Liverpool v Leeds United"
-},
-{
-"c": "Leeds United Official",
-"f": "2026-12-12",
-"id": "W3sw7OQTQAY",
-"t": "“Really good point” | Harry Wilson | Liverpool 0-0 Leeds United"
-},
-{
-"c": "Leeds United Official",
-"f": "2026-12-12",
-"id": "JjU6Jb0v26o",
-"t": "“Still a terrific result” | Daniel Farke reaction | Liverpool 0-0 Leeds United"
 }
 ],
 "Lincoln City": [
@@ -8292,6 +8292,12 @@
 "Middlesbrough": [
 {
 "c": "Middlesbrough FC",
+"f": "2027-01-02",
+"id": "C8x_xv8QzwQ",
+"t": "Extended Highlights | Boro 7 Preston 1 | Matchday 25"
+},
+{
+"c": "Middlesbrough FC",
 "f": "2027-01-01",
 "id": "dO4C60gjUeY",
 "t": "Aidan and Kim | Post Match Reaction | Preston North End"
@@ -8523,12 +8529,6 @@
 "f": "2026-11-28",
 "id": "04ZIpDXkYpc",
 "t": "Post Match Reaction | Southampton"
-},
-{
-"c": "Middlesbrough FC",
-"f": "2026-11-26",
-"id": "0ekBPJSYy_Q",
-"t": "Press Conference | Southampton"
 }
 ],
 "Millwall": [
@@ -8790,6 +8790,12 @@
 },
 {
 "c": "Oxford United Official",
+"f": "2027-01-01",
+"id": "Bhua34idrWQ",
+"t": "Oxford United Fall To Defeat At Leyton Orient | Highlights"
+},
+{
+"c": "Oxford United Official",
 "f": "2026-12-31",
 "id": "X5ruhjWuot8",
 "t": "Shelly Provan Takes Us Through 28 Years of Football Shirts, From England to the WSL 👏"
@@ -9015,12 +9021,6 @@
 "f": "2026-12-04",
 "id": "WrCuSIkGo5k",
 "t": "Kai Andrews Sit Down With Press Ahead of Our Trip to Peterborough United | Press Conference"
-},
-{
-"c": "Oxford United Official",
-"f": "2026-12-04",
-"id": "TR5Yx8m-HPo",
-"t": "Aaron Ramsey Previews Oxford United's Upcoming Clash With Peterborough | Press Conference"
 }
 ],
 "Palmeiras": [
@@ -11205,6 +11205,24 @@
 "Sheffield United": [
 {
 "c": "Sheffield United FC",
+"f": "2027-01-02",
+"id": "ZptN_K5BOsw",
+"t": "Burnley 4-2 Sheffield United | Extended EFL Championship highlights  🎞️"
+},
+{
+"c": "Sheffield United FC",
+"f": "2027-01-01",
+"id": "EiDnCUKiAq8",
+"t": "Chris Wilder | Burnley 4-2 Sheffield United | Post Match Reaction 🗣️"
+},
+{
+"c": "Sheffield United FC",
+"f": "2027-01-01",
+"id": "vV7-SRdvoaw",
+"t": "Burnley 4-2 Sheffield United | EFL Championship highlights 🎞️"
+},
+{
+"c": "Sheffield United FC",
 "f": "2026-12-30",
 "id": "xmel-Iv9KQE",
 "t": "Derby County 2-2 Sheffield United | Extended EFL Championship highlights 🎞️"
@@ -11424,24 +11442,6 @@
 "f": "2026-12-05",
 "id": "zTAojJHBUfI",
 "t": "Sheffield United 1-1 West Ham United | Extended EFL Championship highlights  🎞️"
-},
-{
-"c": "Sheffield United FC",
-"f": "2026-12-04",
-"id": "ZA8NKY_UzTs",
-"t": "Chris Wilder | Sheffield United v West Ham United | Match preview"
-},
-{
-"c": "Sheffield United FC",
-"f": "2026-12-04",
-"id": "1etZ0F4R1zM",
-"t": "Chris Wilder | Sheffield United 1 - 1 West Ham United | Post Match Reaction 🗣️"
-},
-{
-"c": "Sheffield United FC",
-"f": "2026-12-04",
-"id": "Lg-1oyPrZyg",
-"t": "Harrison Burrows | Sheffield United 1 - 1 West Ham United | Post Match Reaction 🗣️"
 }
 ],
 "Southampton": [
@@ -11456,6 +11456,12 @@
 "f": "2027-01-01",
 "id": "bq02x7v65w8",
 "t": "Starting 2027 with a WIN! | Southampton 2-1 Cardiff | Championship"
+},
+{
+"c": "Southampton FC",
+"f": "2027-01-01",
+"id": "yltSUiBUtmI",
+"t": "EXTENDED HIGHLIGHTS: Southampton 2-1 Cardiff | Championship"
 },
 {
 "c": "Southampton FC",
@@ -11678,12 +11684,6 @@
 "f": "2026-12-01",
 "id": "myDiPBoE9EE",
 "t": "BACK to WORK | Southampton prepare for Wolves trip"
-},
-{
-"c": "Southampton FC",
-"f": "2026-12-01",
-"id": "geZt8QIMKFk",
-"t": "The More the Merrier | A Christmas Story from Saints Foundation ❤️"
 }
 ],
 "Sparta Rotterdam": [
@@ -11931,6 +11931,12 @@
 "Stoke City": [
 {
 "c": "Stoke City FC",
+"f": "2027-01-02",
+"id": "Zr_dmWQwIPM",
+"t": "📺 Extended Highlights | West Bromwich Albion 1-0 Stoke City"
+},
+{
+"c": "Stoke City FC",
 "f": "2027-01-01",
 "id": "EkSRquKvgEk",
 "t": "‘Reflect, regroup and go again.’ | Luke Graham on defeat at West Brom"
@@ -12162,15 +12168,21 @@
 "f": "2026-12-08",
 "id": "EOi0_0_s1H8",
 "t": "🔄Stoke City Reverse Audio Battle! 🤣 #stokecity #shorts #challenge #funny #reverse #audio"
-},
-{
-"c": "Stoke City FC",
-"f": "2026-12-08",
-"id": "3vWfpeNmvW4",
-"t": "🇺🇸 'We had a special dressing room' 🫂 | Geoff Cameron joins Potters' Pod 🎙️"
 }
 ],
 "Swansea City": [
+{
+"c": "Swansea City AFC",
+"f": "2027-01-02",
+"id": "8Gpybm_WdSk",
+"t": "Swansea City v Charlton Athletic | Full Match"
+},
+{
+"c": "Swansea City AFC",
+"f": "2027-01-02",
+"id": "Z_MFkrURbxY",
+"t": "Swansea City v Charlton Athletic | Highlights"
+},
 {
 "c": "Swansea City AFC",
 "f": "2027-01-01",
@@ -12398,18 +12410,6 @@
 "f": "2026-12-06",
 "id": "kWR-PgmNtvo",
 "t": "Bristol City v Swansea City | Full Match"
-},
-{
-"c": "Swansea City AFC",
-"f": "2026-12-06",
-"id": "S1aiUkXMo6c",
-"t": "Bristol City v Swansea City | Highlights"
-},
-{
-"c": "Swansea City AFC",
-"f": "2026-12-06",
-"id": "dSYalXs6Fj8",
-"t": "Melker Widell on Bristol City | Reaction"
 }
 ],
 "São Paulo": [
